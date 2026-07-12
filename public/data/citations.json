@@ -1,0 +1,1105 @@
+{
+  "minoxidil_otc→sult1a1_activity": {
+    "a": "Pietrauszka K, Bergler-Czop B",
+    "t": "Sulfotransferase SULT1A1 activity in hair follicle, a prognostic marker of response to the minoxidil treatment in patients with androgenetic alopecia: a review (minoxidil is a prodrug requiring bio-activation into minoxidil sulfate by SULT1A1 in the hair follicle outer root sheath before it can trigger the vasodilation and K+ channel activity that drives regrowth; scalp sulfotransferase activity, measured directly in plucked follicles, predicted minoxidil response with 95.9% accuracy in identifying non-responders)",
+    "j": "Postepy Dermatol Alergol",
+    "y": 2022,
+    "p": "35950120"
+  },
+  "genetic→sult1a1_activity": {
+    "a": "Pietrauszka K, Bergler-Czop B",
+    "t": "Sulfotransferase SULT1A1 activity in hair follicle, a prognostic marker of response to the minoxidil treatment in patients with androgenetic alopecia: a review (SULT1A1 has several known genetic variants, and scalp sulfotransferase expression varies substantially between individuals, which is proposed as the primary explanation for why topical minoxidil produces robust regrowth in some patients and little to no response in others)",
+    "j": "Postepy Dermatol Alergol",
+    "y": 2022,
+    "p": "35950120"
+  },
+  "sult1a1_activity→telogen_effluvium": {
+    "a": "Ohyama M, Irisawa R, Uchiyama M, Mori M, Aoki K, Ueda Y, Fujita T",
+    "t": "Use of 5% Topical Minoxidil Application for Telogen Effluvium: An Open-Label Single-Arm Clinical Trial (small n=12 trial, ~70% improved on hair-wash test; authors note this is off-label use with no established evidence-based treatment for TE; effect is mediated by follicular sulfotransferase conversion to active minoxidil sulfate)",
+    "j": "J Dermatol",
+    "y": 2025,
+    "p": "40599040"
+  },
+  "semaglutide→telogen_effluvium": {
+    "a": "Godfrey H, Leibovit-Reiben Z, Jedlowski P, Thiede R",
+    "t": "Alopecia associated with the use of semaglutide and tirzepatide: a disproportionality analysis using the FDA Adverse Event Reporting System (FAERS) 2022–2023 (semaglutide reporting odds ratio 2.46, 95% CI 2.14–2.83; signal not seen with liraglutide)",
+    "j": "J Eur Acad Dermatol Venereol",
+    "y": 2025
+  },
+  "tirzepatide→telogen_effluvium": {
+    "a": "Godfrey H, Leibovit-Reiben Z, Jedlowski P, Thiede R",
+    "t": "Alopecia associated with the use of semaglutide and tirzepatide: a disproportionality analysis using the FDA Adverse Event Reporting System (FAERS) 2022–2023 (tirzepatide reporting odds ratio 1.73, 95% CI 1.42–2.09; mechanism likely mediated by rapid weight loss rather than direct follicle toxicity)",
+    "j": "J Eur Acad Dermatol Venereol",
+    "y": 2025
+  },
+  "phentermine_topiramate→dehydration": {
+    "a": "QSYMIA Prescribing Information (topiramate component); Drugs.com Monograph",
+    "t": "Oligohidrosis (decreased sweating) and hyperthermia reported with topiramate, which can lead to life-threatening dehydration, particularly in hot weather or with exercise",
+    "j": "FDA Label / Drugs.com",
+    "y": 2022
+  },
+  "dehydration→headache": {
+    "a": "Arca KN, Halker Singh RB",
+    "t": "Dehydration and Headache (dehydration alone may cause headache, but more often exacerbates underlying primary headache disorders; mechanism not fully understood)",
+    "j": "Curr Pain Headache Rep",
+    "y": 2021
+  },
+  "acetaminophen→pain": {
+    "a": "Machado GC, Maher CG, Ferreira PH, Pinheiro MB, Lin CW, Day RO, McLachlan AJ, Ferreira ML",
+    "t": "Efficacy and safety of paracetamol for spinal pain and osteoarthritis: systematic review and meta-analysis of randomised placebo controlled trials (high-quality evidence of only minimal, not clinically important, benefit for OA)",
+    "j": "BMJ",
+    "y": 2015,
+    "p": "25828856"
+  },
+  "ibuprofen→gout": {
+    "a": "FitzGerald JD, Dalbeth N, Mikuls T et al.",
+    "t": "2020 American College of Rheumatology Guideline for the Management of Gout (NSAIDs strongly recommended first-line for acute flares)",
+    "j": "Arthritis Care Res (Hoboken)",
+    "y": 2020
+  },
+  "antiseptic_mouthwash→halitosis": {
+    "a": "Araujo MWB, Charles CA, Weinstein RB, McGuire JA, Parikh-Das AM, Du Q, Zhang J, Berlin JA, Gunsolley JC",
+    "t": "Meta-analysis of the effect of an essential oil-containing mouthrinse on gingivitis and plaque",
+    "j": "J Am Dent Assoc",
+    "y": 2015,
+    "p": "26227646"
+  },
+  "antiseptic_mouthwash→bleeding_gums": {
+    "a": "Araujo MWB, Charles CA, Weinstein RB, McGuire JA, Parikh-Das AM, Du Q, Zhang J, Berlin JA, Gunsolley JC",
+    "t": "Meta-analysis of the effect of an essential oil-containing mouthrinse on gingivitis and plaque",
+    "j": "J Am Dent Assoc",
+    "y": 2015,
+    "p": "26227646"
+  },
+  "sult1a1_activity→thinning_hair": {
+    "a": "Suchonwanit P, Thammarucha S, Leerunyakul K",
+    "t": "Minoxidil and its use in hair disorders: a review (regrowth requires follicular sulfotransferase-mediated conversion of minoxidil into its active form, minoxidil sulfate)",
+    "j": "Drug Des Devel Ther",
+    "y": 2019,
+    "p": "31496654"
+  },
+  "retinol_otc→skin_elasticity": {
+    "a": "Comparative efficacy of topical interventions for facial photoaging: a network meta-analysis (retinol significantly improved fine wrinkles vs. placebo, though ranked below prescription tretinoin/isotretinoin)",
+    "t": "23 RCTs, 3905 participants",
+    "j": "Sci Rep",
+    "y": 2025
+  },
+  "melatonin_otc→insomnia": {
+    "a": "Buscemi N et al.",
+    "t": "Meta-analysis: melatonin for the treatment of primary sleep disorders (modest but consistent reduction in sleep onset latency)",
+    "j": "PLoS ONE",
+    "y": 2013,
+    "p": "23691095"
+  },
+  "phentermine→obesity": {
+    "a": "Lewis KH et al.",
+    "t": "Safety and Effectiveness of Longer-Term Phentermine Use: Clinical Outcomes from an Electronic Health Record Cohort",
+    "j": "Obesity (Silver Spring)",
+    "y": 2019,
+    "p": "30900410"
+  },
+  "setmelanotide→obesity": {
+    "a": "Clément K et al.",
+    "t": "Efficacy and safety of setmelanotide, an MC4R agonist, in individuals with severe obesity due to LEPR or POMC deficiency (narrow monogenic population)",
+    "j": "Lancet Diabetes Endocrinol",
+    "y": 2020,
+    "p": "33137293"
+  },
+  "apple_cider_vinegar→obesity": {
+    "a": "Castagna A et al.",
+    "t": "Effect of Apple Cider Vinegar Intake on Body Composition in Humans with Type 2 Diabetes and/or Overweight: Systematic Review and Meta-Analysis of RCTs (modest effect; a widely-publicized single trial behind ACV's viral claims was later found to have statistically improbable data)",
+    "j": "Nutrients",
+    "y": 2025
+  },
+  "apple_cider_vinegar→hyperglycemia": {
+    "a": "Castagna A et al.",
+    "t": "Effect of Apple Cider Vinegar Intake on Body Composition in Humans with Type 2 Diabetes and/or Overweight: Systematic Review and Meta-Analysis of RCTs",
+    "j": "Nutrients",
+    "y": 2025
+  },
+  "orlistat→obesity": {
+    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
+    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
+    "j": "Diabetes Metab Syndr Obes",
+    "y": 2023,
+    "p": "37337548"
+  },
+  "phentermine_topiramate→obesity": {
+    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
+    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
+    "j": "Diabetes Metab Syndr Obes",
+    "y": 2023,
+    "p": "37337548"
+  },
+  "naltrexone_bupropion→obesity": {
+    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
+    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
+    "j": "Diabetes Metab Syndr Obes",
+    "y": 2023,
+    "p": "37337548"
+  },
+  "berberine→insulin_resistance": {
+    "a": "Liu D, Zhao H, Zhang Y, Hu J, Xu H",
+    "t": "Efficacy and safety of berberine on the components of metabolic syndrome: systematic review and meta-analysis of RCTs",
+    "j": "Front Pharmacol",
+    "y": 2025,
+    "p": "40740996"
+  },
+  "berberine→visceral_fat": {
+    "a": "Liu D, Zhao H, Zhang Y, Hu J, Xu H",
+    "t": "Efficacy and safety of berberine on the components of metabolic syndrome: systematic review and meta-analysis of RCTs",
+    "j": "Front Pharmacol",
+    "y": 2025,
+    "p": "40740996"
+  },
+  "fiber_supplement→obesity": {
+    "a": "Thompson SV, Hannon BA, An R, Holscher HD",
+    "t": "Effects of isolated soluble fiber supplementation on body weight, glycemia, and insulinemia in adults with overweight and obesity: systematic review and meta-analysis of RCTs (glucomannan, psyllium, and other viscous fibers pooled; considerable between-study heterogeneity)",
+    "j": "Am J Clin Nutr",
+    "y": 2017,
+    "p": "29092878"
+  },
+  "fiber_supplement→hyperglycemia": {
+    "a": "Thompson SV, Hannon BA, An R, Holscher HD",
+    "t": "Effects of isolated soluble fiber supplementation on body weight, glycemia, and insulinemia in adults with overweight and obesity: systematic review and meta-analysis of RCTs",
+    "j": "Am J Clin Nutr",
+    "y": 2017,
+    "p": "29092878"
+  },
+  "green_tea_egcg→visceral_fat": {
+    "a": "Hursel R, Viechtbauer W, Westerterp-Plantenga MS",
+    "t": "The effects of green tea on weight loss and weight maintenance: a meta-analysis (small effect size)",
+    "j": "Int J Obes",
+    "y": 2009,
+    "p": "19597519"
+  },
+  "raas→hypertension": {
+    "a": "Muñoz-Durango N et al.",
+    "t": "Role of the Renin-Angiotensin-Aldosterone System beyond Blood Pressure Regulation: End-Organ Damage during Arterial Hypertension",
+    "j": "Int J Mol Sci",
+    "y": 2016,
+    "p": "27347925"
+  },
+  "raas→endothelial": {
+    "a": "Muñoz-Durango N et al.",
+    "t": "Role of the Renin-Angiotensin-Aldosterone System beyond Blood Pressure Regulation: End-Organ Damage during Arterial Hypertension",
+    "j": "Int J Mol Sci",
+    "y": 2016,
+    "p": "27347925"
+  },
+  "endothelial→cvd": {
+    "a": "Poredoš P",
+    "t": "Endothelial dysfunction in the pathogenesis of atherosclerosis",
+    "j": "Clin Appl Thromb Hemost",
+    "y": 2001,
+    "p": "11697708"
+  },
+  "endothelial→hypertension": {
+    "a": "Poredoš P",
+    "t": "Endothelial dysfunction in the pathogenesis of atherosclerosis",
+    "j": "Clin Appl Thromb Hemost",
+    "y": 2001,
+    "p": "11697708"
+  },
+  "dyslipidemia→cvd": {
+    "a": "Ference BA et al.",
+    "t": "Low-density lipoproteins cause atherosclerotic cardiovascular disease (EAS Consensus Panel statement)",
+    "j": "Eur Heart J",
+    "y": 2017,
+    "p": "28444290"
+  },
+  "antibiotic_overuse→gut_dysbiosis": {
+    "a": "Francino MP",
+    "t": "Antibiotics and the Human Gut Microbiome: Dysbioses and Accumulation of Resistances",
+    "j": "Front Microbiol",
+    "y": 2016,
+    "p": "26793178"
+  },
+  "gut_dysbiosis→leaky_gut": {
+    "a": "Fasano A",
+    "t": "All disease begins in the (leaky) gut: role of zonulin-mediated gut permeability in the pathogenesis of some chronic inflammatory diseases",
+    "j": "F1000Res",
+    "y": 2020,
+    "p": "32051759"
+  },
+  "leaky_gut→food_intolerance": {
+    "a": "Fasano A",
+    "t": "All disease begins in the (leaky) gut: role of zonulin-mediated gut permeability in the pathogenesis of some chronic inflammatory diseases",
+    "j": "F1000Res",
+    "y": 2020,
+    "p": "32051759"
+  },
+  "leaky_gut→nafld": {
+    "a": "Acharya C, Sahingur SE, Bajaj JS",
+    "t": "Microbiota, cirrhosis, and the emerging oral-gut-liver axis",
+    "j": "JCI Insight",
+    "y": 2017,
+    "p": "28978799"
+  },
+  "nutrient_deficiency→bone_density_loss": {
+    "a": "Capozzi A, Scambia G, Lello S",
+    "t": "Calcium, vitamin D, vitamin K2, and magnesium supplementation and skeletal health",
+    "j": "Maturitas",
+    "y": 2020,
+    "p": "32972636"
+  },
+  "sedentary→sarcopenia": {
+    "a": "Cruz-Jentoft AJ et al. (EWGSOP2)",
+    "t": "Sarcopenia: revised European consensus on definition and diagnosis",
+    "j": "Age Ageing",
+    "y": 2019,
+    "p": "30312372"
+  },
+  "mitochondrial→fatigue": {
+    "a": "Filler K, Lyon D, Bennett J, McCain N, Elswick R, Lukkahatai N, Saligan LN",
+    "t": "Association of mitochondrial dysfunction and fatigue: a review of the literature",
+    "j": "BBA Clin",
+    "y": 2014,
+    "p": "25147756"
+  },
+  "thyroid→fatigue": {
+    "a": "Chaker L, Bianco AC, Jonklaas J, Peeters RP",
+    "t": "Hypothyroidism",
+    "j": "Lancet",
+    "y": 2017,
+    "p": "28336049"
+  },
+  "social_isolation→depression": {
+    "a": "Mann F et al.",
+    "t": "Loneliness and the onset of new mental health problems in the general population (meta-analysis, longitudinal cohorts)",
+    "j": "Soc Psychiatry Psychiatr Epidemiol",
+    "y": 2022,
+    "p": "35583561"
+  },
+  "caloric_surplus→visceral_fat": {
+    "a": "Bays HE",
+    "t": "Pathogenic potential of adipose tissue and metabolic consequences of adipocyte hypertrophy and increased visceral adiposity",
+    "j": "Expert Rev Cardiovasc Ther",
+    "y": 2008,
+    "p": "18327995"
+  },
+  "visceral_fat→adipose_dysfunction": {
+    "a": "Tchernof A, Després JP",
+    "t": "Pathophysiology of human visceral obesity: an update",
+    "j": "Physiol Rev",
+    "y": 2013,
+    "p": "23303908"
+  },
+  "semaglutide→gallbladder_rx": {
+    "a": "Chiang CH et al.",
+    "t": "Glucagon-Like Peptide-1 Receptor Agonists and Gastrointestinal Adverse Events: Systematic Review and Meta-Analysis",
+    "j": "Gastroenterology",
+    "y": 2025,
+    "p": "40499738"
+  },
+  "tirzepatide→gallbladder_rx": {
+    "a": "Chiang CH et al.",
+    "t": "Glucagon-Like Peptide-1 Receptor Agonists and Gastrointestinal Adverse Events: Systematic Review and Meta-Analysis",
+    "j": "Gastroenterology",
+    "y": 2025,
+    "p": "40499738"
+  },
+  "liraglutide→gallbladder_rx": {
+    "a": "Chiang CH et al.",
+    "t": "Glucagon-Like Peptide-1 Receptor Agonists and Gastrointestinal Adverse Events: Systematic Review and Meta-Analysis",
+    "j": "Gastroenterology",
+    "y": 2025,
+    "p": "40499738"
+  },
+  "semaglutide→muscle_wasting": {
+    "a": "Sargeant JA et al.",
+    "t": "GLP-1 analogues and body composition in T2D",
+    "j": "Obes Rev",
+    "y": 2019,
+    "p": "31021503"
+  },
+  "tirzepatide→muscle_wasting": {
+    "a": "Sargeant JA et al.",
+    "t": "GLP-1 analogues and body composition in T2D",
+    "j": "Obes Rev",
+    "y": 2019,
+    "p": "31021503"
+  },
+  "uric_acid→gout": {
+    "a": "Skoczyńska M et al.",
+    "t": "Pathophysiology of hyperuricemia and its clinical significance — a narrative review",
+    "j": "Reumatologia",
+    "y": 2020,
+    "p": "33227090"
+  },
+  "circadian→sleep_disruption": {
+    "a": "Nobre B, Rocha I, Morin CM, Cruz MME",
+    "t": "Insomnia and circadian misalignment: an underexplored interaction towards cardiometabolic risk",
+    "j": "Sleep Sci",
+    "y": 2021,
+    "p": "34104338"
+  },
+  "blood_sugar_spikes→brain_fog": {
+    "a": "Watt C, Sanchez-Rangel E, Hwang JJ",
+    "t": "Glycemic Variability and CNS Inflammation: Reviewing the Connection",
+    "j": "Nutrients",
+    "y": 2020,
+    "p": "33371247"
+  },
+  "hyperglycemia→ages": {
+    "a": "Khalid M, Petroianu G, Adem A",
+    "t": "Advanced Glycation End Products and Diabetes Mellitus: Mechanisms and Perspectives",
+    "j": "Biomolecules",
+    "y": 2022,
+    "p": "35454131"
+  },
+  "ages→endothelial": {
+    "a": "Khalid M, Petroianu G, Adem A",
+    "t": "Advanced Glycation End Products and Diabetes Mellitus: Mechanisms and Perspectives",
+    "j": "Biomolecules",
+    "y": 2022,
+    "p": "35454131"
+  },
+  "insulin_resistance→beta_cell": {
+    "a": "Alejandro EU et al.",
+    "t": "Natural history of β-cell adaptation and failure in type 2 diabetes",
+    "j": "Mol Aspects Med",
+    "y": 2015,
+    "p": "25542976"
+  },
+  "beta_cell→t2d": {
+    "a": "Alejandro EU et al.",
+    "t": "Natural history of β-cell adaptation and failure in type 2 diabetes",
+    "j": "Mol Aspects Med",
+    "y": 2015,
+    "p": "25542976"
+  },
+  "upf→food_addiction": {
+    "a": "Gearhardt AN, DiFeliceantonio AG",
+    "t": "Highly processed foods can be considered addictive substances based on established scientific criteria",
+    "j": "Addiction",
+    "y": 2023,
+    "p": "36349900"
+  },
+  "leptin_resistance→obesity": {
+    "a": "Münzberg H, Björnholm M, Bates SH, Myers MG",
+    "t": "Leptin receptor action and mechanisms of leptin resistance",
+    "j": "Cell Mol Life Sci",
+    "y": 2005,
+    "p": "15770417"
+  },
+  "fructose→hepatic_lipogenesis": {
+    "a": "Softic S, Cohen DE, Kahn CR",
+    "t": "Role of Dietary Fructose and Hepatic De Novo Lipogenesis in Fatty Liver Disease",
+    "j": "Dig Dis Sci",
+    "y": 2016,
+    "p": "26856717"
+  },
+  "hepatic_lipogenesis→nafld": {
+    "a": "Softic S, Cohen DE, Kahn CR",
+    "t": "Role of Dietary Fructose and Hepatic De Novo Lipogenesis in Fatty Liver Disease",
+    "j": "Dig Dis Sci",
+    "y": 2016,
+    "p": "26856717"
+  },
+  "mitochondrial→oxidative_stress": {
+    "a": "Manojlovic M et al.",
+    "t": "Mitochondrial dysfunction, reactive oxygen species, and diabetes mellitus—a triangular relationship",
+    "j": "Biomol Biomed",
+    "y": 2025
+  },
+  "adipose_dysfunction→chronic_inflammation": {
+    "a": "Hotamisligil GS, Arner P, Caro JF, Atkinson RL, Spiegelman BM",
+    "t": "Increased adipose tissue expression of TNF-alpha in human obesity and insulin resistance",
+    "j": "J Clin Invest",
+    "y": 1995,
+    "p": "7738205"
+  },
+  "blood_sugar_spikes→mood_instability": {
+    "a": "Muijs LT et al.",
+    "t": "Glucose variability and mood in adults with diabetes: a systematic review",
+    "j": "Endocrinol Diab Metab",
+    "y": 2021,
+    "p": "33532604"
+  },
+  "sarcopenia→mobility_issues": {
+    "a": "Cruz-Jentoft AJ et al. (EWGSOP2)",
+    "t": "Sarcopenia: revised European consensus on definition and diagnosis",
+    "j": "Age Ageing",
+    "y": 2019,
+    "p": "30312372"
+  },
+  "mobility_issues→sedentary": {
+    "a": "Freiberger E, Sieber CC, Kob R",
+    "t": "Mobility in older community-dwelling persons: a narrative review",
+    "j": "Front Physiol",
+    "y": 2020,
+    "p": "33041836"
+  },
+  "chronic_stress→sns_activation": {
+    "a": "McEwen BS, Seeman T",
+    "t": "Protective and damaging effects of mediators of stress: allostasis and allostatic load",
+    "j": "Ann N Y Acad Sci",
+    "y": 1999,
+    "p": "10681886"
+  },
+  "sns_activation→hypertension": {
+    "a": "Grassi G, Mark A, Esler M",
+    "t": "The sympathetic nervous system alterations in human hypertension",
+    "j": "Circ Res",
+    "y": 2015,
+    "p": "25767284"
+  },
+  "semaglutide→gastroparesis_rx": {
+    "a": "Shankar A et al.",
+    "t": "GLP-1 receptor agonists and delayed gastric emptying: implications for invasive cardiac interventions and surgery",
+    "j": "Cardiovasc Endocrinol Metab",
+    "y": 2024,
+    "p": "39649679"
+  },
+  "tirzepatide→gastroparesis_rx": {
+    "a": "Shankar A et al.",
+    "t": "GLP-1 receptor agonists and delayed gastric emptying: implications for invasive cardiac interventions and surgery",
+    "j": "Cardiovasc Endocrinol Metab",
+    "y": 2024,
+    "p": "39649679"
+  },
+  "liraglutide→gastroparesis_rx": {
+    "a": "Shankar A et al.",
+    "t": "GLP-1 receptor agonists and delayed gastric emptying: implications for invasive cardiac interventions and surgery",
+    "j": "Cardiovasc Endocrinol Metab",
+    "y": 2024,
+    "p": "39649679"
+  },
+  "visceral_fat→t2d": {
+    "a": "Karlsson T et al.",
+    "t": "Contribution of genetics to visceral adiposity and its relation to cardiovascular and metabolic disease (UK Biobank genome-wide association study, n>450,000; Mendelian randomization analysis showed visceral fat to be a causal risk factor for type 2 diabetes, not merely correlated with it)",
+    "j": "Nat Med",
+    "y": 2019,
+    "p": "31501611"
+  },
+  "visceral_fat→cvd": {
+    "a": "Karlsson T et al.",
+    "t": "Contribution of genetics to visceral adiposity and its relation to cardiovascular and metabolic disease (Mendelian randomization showed visceral fat to be a causal risk factor for hypertension and heart attack/angina, independent of overall BMI)",
+    "j": "Nat Med",
+    "y": 2019,
+    "p": "31501611"
+  },
+  "oral_dysbiosis→chronic_inflammation": {
+    "a": "Hajishengallis G",
+    "t": "Periodontitis: from microbial immune subversion to systemic inflammation",
+    "j": "Nat Rev Immunol",
+    "y": 2015,
+    "p": "25534621"
+  },
+  "oral_dysbiosis→immune_dysfunction": {
+    "a": "Hajishengallis G",
+    "t": "Periodontitis: from microbial immune subversion to systemic inflammation",
+    "j": "Nat Rev Immunol",
+    "y": 2015,
+    "p": "25534621"
+  },
+  "oral_dysbiosis→endothelial": {
+    "a": "Koren O et al.",
+    "t": "Human oral, gut, and plaque microbiota in patients with atherosclerosis",
+    "j": "Proc Natl Acad Sci U S A",
+    "y": 2011,
+    "p": "20937873"
+  },
+  "oral_dysbiosis→alzheimers": {
+    "a": "Dominy SS et al.",
+    "t": "Porphyromonas gingivalis in Alzheimer's disease brains: evidence for disease causation",
+    "j": "Sci Adv",
+    "y": 2019,
+    "p": "30746447"
+  },
+  "oral_dysbiosis→cancer": {
+    "a": "Fan X et al.",
+    "t": "Human oral microbiome and prospective risk for pancreatic cancer",
+    "j": "Gut",
+    "y": 2018,
+    "p": "27742762"
+  },
+  "oral_hygiene_poor→oral_dysbiosis": {
+    "a": "Marsh PD",
+    "t": "Dental plaque as a biofilm and a microbial community",
+    "j": "BMC Oral Health",
+    "y": 2006,
+    "p": "16934115"
+  },
+  "hyperglycemia→periodontitis": {
+    "a": "Preshaw PM et al.",
+    "t": "Periodontitis and diabetes: a two-way relationship",
+    "j": "Diabetologia",
+    "y": 2012,
+    "p": "22057194"
+  },
+  "periodontitis→insulin_resistance": {
+    "a": "Preshaw PM et al.",
+    "t": "Periodontitis and diabetes: a two-way relationship",
+    "j": "Diabetologia",
+    "y": 2012,
+    "p": "22057194"
+  },
+  "periodontitis→chronic_inflammation": {
+    "a": "Paraskevas S et al.",
+    "t": "CRP in relation to periodontitis: systematic review and meta-analyses",
+    "j": "J Clin Periodontol",
+    "y": 2008,
+    "p": "18294231"
+  },
+  "periodontitis→endothelial": {
+    "a": "Tonetti MS et al.",
+    "t": "Treatment of periodontitis and endothelial function",
+    "j": "N Engl J Med",
+    "y": 2007,
+    "p": "17329698"
+  },
+  "periodontitis→cvd": {
+    "a": "Sanz M et al.",
+    "t": "Periodontitis and cardiovascular diseases: Consensus report",
+    "j": "J Clin Periodontol",
+    "y": 2020,
+    "p": "32011025"
+  },
+  "periodontitis→immune_dysfunction": {
+    "a": "Hajishengallis G",
+    "t": "Periodontitis: from microbial immune subversion to systemic inflammation",
+    "j": "Nat Rev Immunol",
+    "y": 2015,
+    "p": "25534621"
+  },
+  "oral_dysbiosis→gut_dysbiosis": {
+    "a": "Acharya C, Sahingur SE, Bajaj JS",
+    "t": "Microbiota, cirrhosis, and the emerging oral-gut-liver axis",
+    "j": "JCI Insight",
+    "y": 2017,
+    "p": "28978799"
+  },
+  "periodontitis→nafld": {
+    "a": "Acharya C, Sahingur SE, Bajaj JS",
+    "t": "Microbiota, cirrhosis, and the emerging oral-gut-liver axis",
+    "j": "JCI Insight",
+    "y": 2017,
+    "p": "28978799"
+  },
+  "semaglutide→xerostomia": {
+    "a": "Barać M, Roganović J",
+    "t": "GLP-1 receptor signaling and oral dysfunction: mechanistic basis of semaglutide-related oral adverse effects",
+    "j": "Biology (Basel)",
+    "y": 2025
+  },
+  "tirzepatide→xerostomia": {
+    "a": "Barać M, Roganović J",
+    "t": "GLP-1 receptor signaling and oral dysfunction: mechanistic basis of semaglutide-related oral adverse effects",
+    "j": "Biology (Basel)",
+    "y": 2025
+  },
+  "liraglutide→xerostomia": {
+    "a": "Barać M, Roganović J",
+    "t": "GLP-1 receptor signaling and oral dysfunction: mechanistic basis of semaglutide-related oral adverse effects",
+    "j": "Biology (Basel)",
+    "y": 2025
+  },
+  "tooth_loss→nutrient_deficiency": {
+    "a": "Zelig R et al.",
+    "t": "Association of tooth loss and nutritional status in adults: overview of systematic reviews",
+    "j": "BMC Oral Health",
+    "y": 2024,
+    "p": "39049002"
+  },
+  "caloric_surplus→hyperinsulinemia": {
+    "a": "Corkey BE",
+    "t": "Banting Lecture 2011: Hyperinsulinemia",
+    "j": "Diabetes",
+    "y": 2012,
+    "p": "21270256"
+  },
+  "upf→gut_dysbiosis": {
+    "a": "Zinöcker MK",
+    "t": "Western diet-microbiome-host interaction",
+    "j": "Nutrients",
+    "y": 2018,
+    "p": "29884757"
+  },
+  "upf→chronic_inflammation": {
+    "a": "Christ A et al.",
+    "t": "Western diet triggers NLRP3 innate immune reprogramming",
+    "j": "Cell",
+    "y": 2018,
+    "p": "29328911"
+  },
+  "sedentary→insulin_resistance": {
+    "a": "Hamilton MT et al.",
+    "t": "Low energy expenditure in metabolic syndrome",
+    "j": "Diabetes",
+    "y": 2007,
+    "p": "17827399"
+  },
+  "sleep_disruption→cortisol": {
+    "a": "Leproult R et al.",
+    "t": "Sleep loss elevates cortisol",
+    "j": "Sleep",
+    "y": 1997,
+    "p": "9415946"
+  },
+  "sleep_disruption→insulin_resistance": {
+    "a": "Van Cauter E et al.",
+    "t": "Metabolic consequences of sleep loss",
+    "j": "Sleep Med",
+    "y": 2008,
+    "p": "18929315"
+  },
+  "chronic_stress→cortisol": {
+    "a": "McEwen BS",
+    "t": "Protective and damaging effects of stress mediators",
+    "j": "N Engl J Med",
+    "y": 1998,
+    "p": "9428819"
+  },
+  "chronic_stress→chronic_inflammation": {
+    "a": "Cohen S et al.",
+    "t": "Chronic stress and inflammation",
+    "j": "PNAS",
+    "y": 2012,
+    "p": "22474371"
+  },
+  "chronic_stress→gut_dysbiosis": {
+    "a": "Bailey MT et al.",
+    "t": "Social stressor alters intestinal microbiota",
+    "j": "Brain Behav Immun",
+    "y": 2011,
+    "p": "20688137"
+  },
+  "fructose→uric_acid": {
+    "a": "Johnson RJ et al.",
+    "t": "Sugar, uric acid, and diabetes",
+    "j": "Diabetes",
+    "y": 2013,
+    "p": "23258903"
+  },
+  "insulin_resistance→hyperinsulinemia": {
+    "a": "DeFronzo RA",
+    "t": "From triumvirate to ominous octet",
+    "j": "Diabetes",
+    "y": 2009,
+    "p": "19017885"
+  },
+  "chronic_inflammation→insulin_resistance": {
+    "a": "Hotamisligil GS et al.",
+    "t": "TNF-alpha and insulin resistance",
+    "j": "Science",
+    "y": 1993,
+    "p": "7678183"
+  },
+  "chronic_inflammation→endothelial": {
+    "a": "Libby P",
+    "t": "Inflammation in atherosclerosis",
+    "j": "Nature",
+    "y": 2002,
+    "p": "12490960"
+  },
+  "chronic_inflammation→depression": {
+    "a": "Dowlati Y et al.",
+    "t": "Cytokines in major depression",
+    "j": "Biol Psychiatry",
+    "y": 2010,
+    "p": "19913199"
+  },
+  "chronic_inflammation→cancer": {
+    "a": "Coussens LM & Werb Z",
+    "t": "Inflammation and cancer",
+    "j": "Nature",
+    "y": 2002,
+    "p": "12490959"
+  },
+  "chronic_inflammation→alzheimers": {
+    "a": "Heneka MT et al.",
+    "t": "Neuroinflammation in Alzheimer's",
+    "j": "Lancet Neurol",
+    "y": 2015,
+    "p": "25792098"
+  },
+  "chronic_inflammation→brain_fog": {
+    "a": "Theoharides TC et al.",
+    "t": "Brain fog, inflammation, and obesity",
+    "j": "Front Neurosci",
+    "y": 2015,
+    "p": "26578886"
+  },
+  "gut_dysbiosis→chronic_inflammation": {
+    "a": "Ni J, Wu GD, Albenberg L, Tomov VT",
+    "t": "Gut microbiota and IBD: causation or correlation? (bidirectional dysbiosis-inflammation relationship; human causality not established)",
+    "j": "Nat Rev Gastroenterol Hepatol",
+    "y": 2017,
+    "p": "28743984"
+  },
+  "gut_dysbiosis→depression": {
+    "a": "Valles-Colomer M et al.",
+    "t": "Gut microbiota in depression",
+    "j": "Nat Microbiol",
+    "y": 2019,
+    "p": "30718848"
+  },
+  "gut_dysbiosis→bloating": {
+    "a": "Pimentel M et al.",
+    "t": "Methane slows intestinal transit",
+    "j": "Am J Physiol",
+    "y": 2006,
+    "p": "16109843"
+  },
+  "gut_dysbiosis→brain_fog": {
+    "a": "Cryan JF et al.",
+    "t": "The microbiota-gut-brain axis",
+    "j": "Physiol Rev",
+    "y": 2019,
+    "p": "31460832"
+  },
+  "obesity→insulin_resistance": {
+    "a": "Kahn SE et al.",
+    "t": "Obesity to insulin resistance and T2D",
+    "j": "Nature",
+    "y": 2006,
+    "p": "17167474"
+  },
+  "obesity→depression": {
+    "a": "Luppino FS et al.",
+    "t": "Obesity and depression",
+    "j": "Arch Gen Psychiatry",
+    "y": 2010,
+    "p": "20194822"
+  },
+  "hypertension→cvd": {
+    "a": "Lewington S et al.",
+    "t": "Blood pressure and vascular mortality",
+    "j": "Lancet",
+    "y": 2002,
+    "p": "12493255"
+  },
+  "t2d→cvd": {
+    "a": "Emerging Risk Factors Collaboration",
+    "t": "Diabetes and vascular disease",
+    "j": "Lancet",
+    "y": 2010,
+    "p": "20561675"
+  },
+  "semaglutide→obesity": {
+    "a": "Wilding JPH et al.",
+    "t": "Semaglutide in adults with overweight (STEP 1)",
+    "j": "N Engl J Med",
+    "y": 2021,
+    "p": "33567185"
+  },
+  "tirzepatide→obesity": {
+    "a": "Jastreboff AM et al.",
+    "t": "Tirzepatide for obesity (SURMOUNT-1)",
+    "j": "N Engl J Med",
+    "y": 2022,
+    "p": "35658024"
+  },
+  "metformin→insulin_resistance": {
+    "a": "Bailey CJ & Turner RC",
+    "t": "Metformin",
+    "j": "N Engl J Med",
+    "y": 1996,
+    "p": "8614422"
+  },
+  "metformin→gi_distress_met": {
+    "a": "McCreight LJ et al.",
+    "t": "Metformin and the GI tract",
+    "j": "Diabetologia",
+    "y": 2016,
+    "p": "27431258"
+  },
+  "metformin→b12_deficiency": {
+    "a": "Aroda VR et al.",
+    "t": "Metformin and vitamin B12 deficiency",
+    "j": "J Clin Endocrinol Metab",
+    "y": 2016,
+    "p": "26900641"
+  },
+  "b12_deficiency→fatigue": {
+    "a": "Stabler SP",
+    "t": "Vitamin B12 deficiency",
+    "j": "N Engl J Med",
+    "y": 2013,
+    "p": "23301732"
+  },
+  "b12_deficiency→brain_fog": {
+    "a": "Stabler SP",
+    "t": "Vitamin B12 deficiency",
+    "j": "N Engl J Med",
+    "y": 2013,
+    "p": "23301732"
+  },
+  "semaglutide→nausea_vomiting": {
+    "a": "Wilding JPH et al.",
+    "t": "STEP 1 adverse events",
+    "j": "N Engl J Med",
+    "y": 2021,
+    "p": "33567185"
+  },
+  "visceral_fat→sex_hormones": {
+    "a": "Tchernof A & Després JP",
+    "t": "Pathophysiology of human visceral obesity",
+    "j": "Physiol Rev",
+    "y": 2013,
+    "p": "23303908"
+  },
+  "vitamin_d_deficiency→osteopenia": {
+    "a": "Cannata-Andía JB et al.",
+    "t": "Vitamin D Deficiency, Osteoporosis and Effect on Autoimmune Diseases and Hematopoiesis: A Review (25(OH)D deficiency raises PTH, mobilizing calcium from bone and reducing mineral density)",
+    "j": "Int J Mol Sci",
+    "y": 2021,
+    "p": "34445373"
+  },
+  "vitamin_d_deficiency→osteoporosis": {
+    "a": "Cannata-Andía JB et al.",
+    "t": "Vitamin D Deficiency, Osteoporosis and Effect on Autoimmune Diseases and Hematopoiesis: A Review",
+    "j": "Int J Mol Sci",
+    "y": 2021,
+    "p": "34445373"
+  },
+  "bisphosphonate→osteoporosis": {
+    "a": "Lin T et al.",
+    "t": "The Efficacy of Bisphosphonates for Prevention of Osteoporotic Fracture: An Update Meta-analysis (24 RCTs; overall fracture OR 0.62)",
+    "j": "Kaohsiung J Med Sci",
+    "y": 2017,
+    "p": "28326300"
+  },
+  "bisphosphonate→fracture_risk": {
+    "a": "Lin T et al.",
+    "t": "The Efficacy of Bisphosphonates for Prevention of Osteoporotic Fracture: An Update Meta-analysis (vertebral fracture OR 0.55, non-vertebral OR 0.73)",
+    "j": "Kaohsiung J Med Sci",
+    "y": 2017,
+    "p": "28326300"
+  },
+  "protein_intake_low→sarcopenia": {
+    "a": "Chen C et al.",
+    "t": "Sarcopenia among the Elderly Population: Systematic Review and Meta-Analysis of RCTs (evidence on protein intake's effect on muscle mass/strength outcomes is notably mixed despite mechanistic rationale)",
+    "j": "unspecified",
+    "y": 2021,
+    "p": "34072617"
+  },
+  "protein_supplement→sarcopenia": {
+    "a": "Kang H et al.",
+    "t": "Improved Muscle Mass and Function With Protein Supplementation in Older Adults With Sarcopenia: A Meta-Analysis (significant gain in appendicular muscle mass, SMD 0.41; grip strength improvement not statistically significant)",
+    "j": "Ann Geriatr Med Res",
+    "y": 2023,
+    "p": "37907227"
+  },
+  "creatine→sarcopenia": {
+    "a": "Baxter BA et al.",
+    "t": "Effects of Creatine Supplementation and Resistance Training on Muscle Strength Gains in Adults <50 Years of Age: Systematic Review and Meta-Analysis",
+    "j": "Nutrients",
+    "y": 2024,
+    "p": "39519498"
+  },
+  "statin→ldl_cholesterol": {
+    "a": "Cholesterol Treatment Trialists' (CTT) Collaborators",
+    "t": "The effects of lowering LDL cholesterol with statin therapy in people at low risk of vascular disease: meta-analysis of individual data from 27 randomised trials",
+    "j": "Lancet",
+    "y": 2012,
+    "p": "22607822"
+  },
+  "statin→cvd": {
+    "a": "Cholesterol Treatment Trialists' (CTT) Collaborators",
+    "t": "The effects of lowering LDL cholesterol with statin therapy in people at low risk of vascular disease: meta-analysis of individual data from 27 randomised trials (each 1.0 mmol/L LDL-C reduction cut major vascular events regardless of baseline risk)",
+    "j": "Lancet",
+    "y": 2012,
+    "p": "22607822"
+  },
+  "sodium_intake_high→hypertension": {
+    "a": "He FJ, Li J, MacGregor GA",
+    "t": "Effect of longer-term modest salt reduction on blood pressure: Cochrane systematic review and meta-analysis of randomised trials (mean reduction -4.4g/day salt significantly lowered BP in both normotensive and hypertensive individuals)",
+    "j": "Cochrane Database Syst Rev / BMJ",
+    "y": 2013,
+    "p": "23633321"
+  },
+  "sleep_disruption→headache": {
+    "a": "Nobre B, Rocha I, Morin CM, Cruz MME",
+    "t": "Insomnia and circadian misalignment: an underexplored interaction towards cardiometabolic risk (also discusses headache as a correlate of sleep disruption)",
+    "j": "Sleep Sci",
+    "y": 2021,
+    "p": "34104338"
+  },
+  "igf1→sarcopenia": {
+    "a": "Ascenzi F et al.",
+    "t": "Effects of IGF-1 isoforms on muscle growth and sarcopenia (age-related decline in circulating IGF-1 implicated in sarcopenia pathogenesis; local IGF-1 overexpression protective against muscle loss in aged mice)",
+    "j": "Aging Cell",
+    "y": 2019,
+    "p": "30953403"
+  },
+  "potassium_deficiency→arrhythmia": {
+    "a": "Tse G et al.",
+    "t": "Arrhythmogenic Mechanisms in Hypokalaemia: Insights From Pre-clinical Models (hypokalaemia is the most common electrolyte abnormality in hospitalized patients and a well-established cause of ventricular and atrial arrhythmias)",
+    "j": "Front Cardiovasc Med",
+    "y": 2021,
+    "p": "33614751"
+  },
+  "hba1c_elevated→retinopathy": {
+    "a": "DCCT Research Group",
+    "t": "The relationship of glycemic exposure (HbA1c) to the risk of development and progression of retinopathy in the Diabetes Control and Complications Trial (mean HbA1c was the dominant predictor of retinopathy progression; a 10% lower HbA1c was associated with ~43-45% lower risk)",
+    "j": "Diabetes",
+    "y": 1995,
+    "p": "7622004"
+  },
+  "trans_fat_intake→crp_elevated": {
+    "a": "Oteng AB, Kersten S",
+    "t": "Mechanisms of Action of trans Fatty Acids (reviews human trials showing industrial trans fat intake at 8% of energy caused a 3.4-fold increase in CRP after 5 weeks vs. control diet, and raised TNFα, IL-1β and IL-6 in other trials)",
+    "j": "Adv Nutr",
+    "y": 2020
+  },
+  "curcumin→crp_elevated": {
+    "a": "Naghsh N, Musazadeh V, Nikpayam O et al.",
+    "t": "Profiling Inflammatory Biomarkers following Curcumin Supplementation: An Umbrella Meta-Analysis of Randomized Clinical Trials (significant reductions in CRP, IL-6, TNF-α across ~5,870 participants; note an earlier 2019 meta-analysis in chronic inflammatory disease populations specifically found no significant effect on CRP, so results vary by population and dose)",
+    "j": "Evid Based Complement Alternat Med",
+    "y": 2023
+  },
+  "insulin_resistance→acanthosis_nigricans": {
+    "a": "Hermanns-Lê T, Scheen A, Piérard GE",
+    "t": "Acanthosis nigricans associated with insulin resistance: pathophysiology and management (hyperinsulinemia directly activates IGF-1 receptors on keratinocytes and dermal fibroblasts, driving the hyperpigmented, velvety epidermal thickening; present in 85-95% of children with type 2 diabetes)",
+    "j": "Am J Clin Dermatol",
+    "y": 2004,
+    "p": "15186199"
+  },
+  "insulin_resistance→skin_tags": {
+    "a": "Hermanns-Lê T, Scheen A, Piérard GE",
+    "t": "Acanthosis nigricans associated with insulin resistance: pathophysiology and management (notes the well-defined syndrome linking acanthosis nigricans, skin tags, insulin-resistant diabetes, and obesity in adolescents and young adults)",
+    "j": "Am J Clin Dermatol",
+    "y": 2004,
+    "p": "15186199"
+  },
+  "sex_hormones→acne": {
+    "a": "Various (Cureus narrative review)",
+    "t": "Polycystic Ovary Syndrome-Associated Acne: The Interplay of Hyperandrogenism, Insulin Resistance, and Therapeutic Strategies (insulin resistance raises IGF-1, which amplifies ovarian/adrenal androgen synthesis and sebum production, driving acne; the same hyperandrogenic pathway also produces hirsutism and androgenic alopecia)",
+    "j": "Cureus",
+    "y": 2025
+  },
+  "oxidative_stress→premature_greying": {
+    "a": "Shi Y, Luo LF, Liu XM, Zhou Q, Xu SZ, Lei TC",
+    "t": "Premature Graying as a Consequence of Compromised Antioxidant Activity in Hair Bulb Melanocytes and Their Precursors (reactive oxygen species accumulate to millimolar concentrations in gray hair follicles, depleting oxidative-stress-sensitive melanocytes and their precursors)",
+    "j": "PLoS ONE",
+    "y": 2014,
+    "p": "24695442"
+  },
+  "sex_hormones→skin_sagging": {
+    "a": "Narrative review, J Cosmet Dermatol",
+    "t": "Managing Menopausal Skin Changes: skin quality changes, aesthetic impact, and the role of HRT (hypoestrogenism reduces type I/III collagen and elastin, decreasing structural integrity; ~30% of skin collagen is lost in the first 5 years post-menopause, then ~2.1%/year thereafter)",
+    "j": "J Cosmet Dermatol",
+    "y": 2025
+  },
+  "smoking→skin_elasticity": {
+    "a": "Yin L, Morita A, Tsuji T",
+    "t": "Skin aging induced by ultraviolet exposure and tobacco smoking: evidence from epidemiological and molecular studies (heavy smoking + high sun exposure carried an 11.4x higher risk of wrinkles vs. neither; tobacco smoke extract independently induced MMP-1 collagen-degrading enzyme expression in fibroblasts)",
+    "j": "Photodermatol Photoimmunol Photomed",
+    "y": 2001,
+    "p": "11499540"
+  },
+  "gut_dysbiosis→skin_dullness": {
+    "a": "Salem I, Ramser A, Isham N, Ghannoum MA",
+    "t": "Impact of gut microbiome on skin health: gut-skin axis observed through the lenses of therapeutics and skin diseases (gut dysbiosis increases intestinal permeability and systemic inflammation, disrupting skin barrier function and homeostasis)",
+    "j": "Gut Microbes / PMC review",
+    "y": 2021
+  },
+  "semaglutide→metabolic_adaptation": {
+    "a": "Martins C, Roekenes J, Salamati S, Gower BA, Hunter GR",
+    "t": "Metabolic adaptation is an illusion, only present when participants are in negative energy balance (RMR dropped ~92 kcal/d below predicted immediately after active weight loss, but this more than halved to ~38 kcal/d once weight stabilized -- the popular narrative of a large, persistent 'broken metabolism' after major weight loss is not well supported by the largest longitudinal studies to date, though a real, smaller effect during active loss is measurable)",
+    "j": "Am J Clin Nutr",
+    "y": 2020,
+    "p": "32844188"
+  },
+  "tirzepatide→metabolic_adaptation": {
+    "a": "Martins C, Roekenes J, Salamati S, Gower BA, Hunter GR",
+    "t": "Metabolic adaptation is an illusion, only present when participants are in negative energy balance (same mechanism applies to any therapy producing substantial weight loss; adaptation is largest during active loss and attenuates markedly once weight stabilizes)",
+    "j": "Am J Clin Nutr",
+    "y": 2020,
+    "p": "32844188"
+  },
+  "semaglutide→glucagon_dysregulation": {
+    "a": "Alorfi NM, Algarni AS",
+    "t": "Clinical Impact of Semaglutide, a Glucagon-Like Peptide-1 Receptor Agonist, on Obesity Management (semaglutide stimulates insulin release and suppresses glucagon secretion in a glucose-dependent manner, cutting both fasting and postprandial glucose)",
+    "j": "Clin Pharmacol",
+    "y": 2022
+  },
+  "tirzepatide→glucagon_dysregulation": {
+    "a": "Alorfi NM, Algarni AS",
+    "t": "Clinical Impact of Semaglutide, a Glucagon-Like Peptide-1 Receptor Agonist, on Obesity Management (glucose-dependent glucagon suppression is a core mechanism shared across GLP-1 receptor agonists)",
+    "j": "Clin Pharmacol",
+    "y": 2022
+  },
+  "obesity→fgf21_resistance": {
+    "a": "Multiple human studies, reviewed in Nutrients 2022",
+    "t": "Elevated serum FGF21 is a consistent hallmark of obesity and metabolic syndrome despite FGF21's normally beneficial metabolic effects, suggesting a state of tissue-level FGF21 resistance analogous to leptin resistance",
+    "j": "Nutrients (secondary analysis)",
+    "y": 2022
+  },
+  "fructose→fgf21_resistance": {
+    "a": "Dushay J et al.; multiple human fructose-challenge studies",
+    "t": "FGF21 is a liver-derived hormone acutely and robustly stimulated by fructose ingestion (up to ~4-fold rise); chronic high dietary sugar intake blunts this response in people with obesity and metabolic syndrome, consistent with acquired FGF21 resistance",
+    "j": "J Clin Endocrinol Metab / Cell Metab (multiple sources)",
+    "y": 2024
+  },
+  "gut_dysbiosis→serotonin_dysregulation": {
+    "a": "Yano JM, Yu K, Donaldson GP, Shastri GG, Ann P, Ma L, Nagler CR, Ismagilov RF, Mazmanian SK, Hsiao EY",
+    "t": "Indigenous Bacteria from the Gut Microbiota Regulate Host Serotonin Biosynthesis (specific spore-forming gut bacteria drive serotonin production from colonic enterochromaffin cells, which supply the majority of the body's serotonin)",
+    "j": "Cell",
+    "y": 2015
+  },
+  "serotonin_dysregulation→depression": {
+    "a": "Various; see Moncrieff J et al. 2022 systematic umbrella review",
+    "t": "Serotonin's role in depression is textbook but increasingly debated -- a widely-discussed 2022 umbrella review found no consistent evidence that depression is caused by lowered serotonin activity or concentration, complicating the simple 'chemical imbalance' framing even though SSRIs remain clinically effective for many patients",
+    "j": "Mol Psychiatry (commentary) / mixed evidence",
+    "y": 2022
+  },
+  "retatrutide→obesity": {
+    "a": "Eli Lilly and Company",
+    "t": "Phase 3 TRIUMPH-1 trial (NCT05929066, n=2339): retatrutide, a first-in-class GIP/GLP-1/glucagon triple hormone receptor agonist, produced 28.3% mean weight loss at 80 weeks on the 12 mg dose (vs. 2.2% placebo), with 45.3% of participants losing ≥30% of body weight -- the largest Phase 3 weight-loss signal reported for a GLP-1-class compound to date. Still investigational and not yet FDA-approved as of mid-2026; discontinuation due to adverse events (12-18%) was higher than for Lilly's other obesity candidates",
+    "j": "Company press release / Phase 3 topline data",
+    "y": 2026
+  },
+  "retatrutide→pain": {
+    "a": "Eli Lilly and Company",
+    "t": "Phase 3 TRIUMPH-4 trial in adults with obesity and knee osteoarthritis: retatrutide produced a 75.8% reduction in osteoarthritis pain at 68 weeks, with 12-14% of treated participants becoming completely pain-free versus 4.2% on placebo, alongside weight loss up to 71.2 lbs",
+    "j": "Company press release / Phase 3 topline data",
+    "y": 2025
+  },
+  "orforglipron→obesity": {
+    "a": "US Food and Drug Administration; Eli Lilly and Company",
+    "t": "Orforglipron (brand name Foundayo), a non-peptide oral GLP-1 receptor agonist, received FDA approval April 1, 2026 for chronic weight management -- the first oral GLP-1 pill requiring no fasting or water-timing restrictions, delivering 12.4% average weight loss at the highest dose in trials. Because orforglipron is not pharmacologically active in rodents, it did not produce the thyroid C-cell tumors seen with peptide GLP-1 drugs in rodent studies and does not carry that boxed warning",
+    "j": "FDA Prescribing Information / Company announcement",
+    "y": 2026
+  },
+  "cagrilintide_semaglutide→obesity": {
+    "a": "Novo Nordisk; REDEFINE 1 trial investigators",
+    "t": "Phase 3 REDEFINE 1 trial (NCT05567796): once-weekly CagriSema, a fixed-dose combination of the amylin analog cagrilintide and semaglutide, produced 20.4% mean weight loss at 68 weeks (vs. 3.0% placebo), with 60% of participants losing ≥20% of body weight. Still investigational; submitted to FDA for weight management in December 2025 with a decision expected late 2026. A subsequent head-to-head trial (REDEFINE 4) found CagriSema did not meet statistical noninferiority to tirzepatide 15mg, despite substantial weight loss in both arms",
+    "j": "N Engl J Med",
+    "y": 2025
+  },
+  "bimagrumab→muscle_wasting": {
+    "a": "Heymsfield SB, Coleman LA, Miller R, Rooks DS, Laurent D, Petricoul O, Praestgaard J, Swan T, Wade T, Perry RG, Goodpaster BH, Roubenoff R",
+    "t": "Effect of Bimagrumab vs Placebo on Body Fat Mass Among Adults With Type 2 Diabetes and Obesity (activin type II receptor antagonist blocking the same signaling pathway myostatin uses; over 48 weeks produced roughly 21% reduction in body fat mass versus under 1% with placebo, while increasing lean mass -- the inverse body-composition profile of GLP-1 drugs, which lose fat but also lose meaningful lean mass)",
+    "j": "JAMA Netw Open",
+    "y": 2021,
+    "p": "33439265"
+  },
+  "area_postrema_activation→nausea_vomiting": {
+    "a": "Frontiers in Endocrinology editorial team",
+    "t": "Do no harm: managing nausea and vomiting in GLP-1 based obesity therapies (the area postrema sits outside the blood-brain barrier and acts as a chemosensory trigger zone; GLP-1 receptor agonists directly activate it, independent of any gut effect — notably, GIP receptor co-agonism has been shown in preclinical models to blunt this emetic signaling while preserving weight loss, whereas glucagon receptor co-agonism does the opposite, which is why triple agonists like retatrutide are not spared this side effect despite also hitting GIP)",
+    "j": "Front Endocrinol",
+    "y": 2026
+  },
+  "gastric_emptying_delayed→gastroparesis_rx": {
+    "a": "Camilleri M, Kuo B, Nguyen L, et al. (ACG guidance); multiple mechanistic reviews",
+    "t": "Delayed gastric emptying is not a side effect of GLP-1 receptor agonists — it is the intended pharmacological mechanism (reduced antral motility, increased pyloric tone, and gastric fundus relaxation are what produce satiety and blunt post-meal glucose spikes). Symptomatic, clinically diagnosed gastroparesis occurs in fewer than 2% of patients and is generally reversible with dose reduction; motility specialists increasingly argue it should be distinguished from structural diabetic gastroparesis",
+    "j": "Multiple GI/endocrine reviews",
+    "y": 2026
+  },
+  "rapid_weight_loss→bile_supersaturation": {
+    "a": "Multiple clinical and surgical reviews",
+    "t": "Any sufficiently rapid weight loss — whether from GLP-1 therapy, bariatric surgery, or very-low-calorie diets — causes the liver to secrete disproportionately more cholesterol into bile as fat stores are mobilized, while bile salt production does not rise to match, producing cholesterol-supersaturated ('lithogenic') bile. This mechanism predates GLP-1 drugs by decades and explains why bariatric surgery, with faster weight loss, carries a much higher first-year gallstone rate (30-40%) than GLP-1 therapy (~0.27% absolute annual risk increase)",
+    "j": "Multiple clinical/surgical reviews",
+    "y": 2026
+  },
+  "gallbladder_motility_reduced→gallbladder_rx": {
+    "a": "Multiple pharmacological reviews",
+    "t": "Independent of the weight-loss-driven bile change, GLP-1 receptor agonism suppresses cholecystokinin (CCK) release, the hormone that normally triggers the gallbladder to contract and empty after a meal; reduced contraction frequency allows bile to stagnate in the gallbladder for longer, giving cholesterol crystals more time to form and aggregate into stones",
+    "j": "Multiple pharmacological reviews",
+    "y": 2026
+  }
+}

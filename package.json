@@ -1,0 +1,13 @@
+{
+  "name": "metabolic-health-map",
+  "version": "1.0.0",
+  "description": "Interactive causal graph of metabolic health: root causes, systems, symptoms, and therapeutics, with literature citations on every backed edge.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve public -l 3000",
+    "start": "npx serve public -l 3000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

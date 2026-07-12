@@ -1,0 +1,38 @@
+{
+  "MH_ROOT": {
+    "l": "Root Causes",
+    "cl": "#A8A8A8",
+    "g": "MHROOT",
+    "shape": "circle"
+  },
+  "SH_BIO": {
+    "l": "Systems",
+    "cl": "#6A40D4",
+    "g": "MHSYS",
+    "shape": "circle"
+  },
+  "MH_SX": {
+    "l": "Symptoms",
+    "cl": "#E63946",
+    "g": "SX",
+    "shape": "circle"
+  },
+  "SH_TX_RX": {
+    "l": "Prescription (Rx)",
+    "cl": "#00C9A7",
+    "g": "TXRX",
+    "shape": "square"
+  },
+  "SH_TX_OTC": {
+    "l": "Over-the-Counter (OTC)",
+    "cl": "#00C9A7",
+    "g": "TXOTC",
+    "shape": "square"
+  },
+  "SH_TX_SUPP": {
+    "l": "Supplements",
+    "cl": "#00C9A7",
+    "g": "TXSUPP",
+    "shape": "square"
+  }
+}

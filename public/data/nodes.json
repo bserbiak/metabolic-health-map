@@ -1,0 +1,1328 @@
+[
+  {
+    "i": "caloric_surplus",
+    "l": "Chronic Caloric\nSurplus",
+    "c": "MH_ROOT",
+    "s": 18
+  },
+  {
+    "i": "upf",
+    "l": "Ultra-Processed\nFood",
+    "c": "MH_ROOT",
+    "s": 22
+  },
+  {
+    "i": "sedentary",
+    "l": "Sedentary\nBehavior",
+    "c": "MH_ROOT",
+    "s": 20
+  },
+  {
+    "i": "sleep_disruption",
+    "l": "Sleep\nDisruption",
+    "c": "MH_ROOT",
+    "s": 18
+  },
+  {
+    "i": "chronic_stress",
+    "l": "Chronic\nStress",
+    "c": "MH_ROOT",
+    "s": 20
+  },
+  {
+    "i": "fructose",
+    "l": "Excess Fructose",
+    "c": "MH_ROOT",
+    "s": 16
+  },
+  {
+    "i": "alcohol",
+    "l": "Chronic Alcohol",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "endocrine_disruptors",
+    "l": "Endocrine\nDisruptors\n(BPA, PFAS)",
+    "c": "MH_ROOT",
+    "s": 16
+  },
+  {
+    "i": "antibiotic_overuse",
+    "l": "Antibiotic\nOveruse",
+    "c": "MH_ROOT",
+    "s": 13
+  },
+  {
+    "i": "circadian",
+    "l": "Circadian\nDisruption",
+    "c": "MH_ROOT",
+    "s": 16
+  },
+  {
+    "i": "smoking",
+    "l": "Smoking",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "nutrient_deficiency",
+    "l": "Micronutrient\nDeficiency\n(Mg, D, K2, Fe)",
+    "c": "MH_ROOT",
+    "s": 16
+  },
+  {
+    "i": "genetic",
+    "l": "Genetic\nPredisposition",
+    "c": "MH_ROOT",
+    "s": 16
+  },
+  {
+    "i": "social_isolation",
+    "l": "Social Isolation",
+    "c": "MH_ROOT",
+    "s": 13
+  },
+  {
+    "i": "linoleic_acid",
+    "l": "Excess n-6 PUFA",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "early_life",
+    "l": "Adverse Early\nLife Exposures",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "hyperinsulinemia",
+    "l": "Hyper-\ninsulinemia",
+    "c": "SH_BIO",
+    "s": 24
+  },
+  {
+    "i": "insulin_resistance",
+    "l": "Insulin\nResistance",
+    "c": "SH_BIO",
+    "s": 28
+  },
+  {
+    "i": "leptin_resistance",
+    "l": "Leptin\nResistance",
+    "c": "SH_BIO",
+    "s": 18
+  },
+  {
+    "i": "cortisol",
+    "l": "HPA Axis\nDysregulation\n(Cortisol ↑)",
+    "c": "SH_BIO",
+    "s": 20
+  },
+  {
+    "i": "thyroid",
+    "l": "Thyroid\nDysfunction",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "ghrelin",
+    "l": "Ghrelin\nDysregulation",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "adiponectin_low",
+    "l": "Adiponectin ↓",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "sex_hormones",
+    "l": "Sex Hormone\nImbalance",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "igf1",
+    "l": "IGF-1\nDysregulation",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "sns_activation",
+    "l": "Sympathetic NS\nOveractivation",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "raas",
+    "l": "RAAS Activation",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "glp1_impairment",
+    "l": "Incretin (GLP-1)\nImpairment",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "chronic_inflammation",
+    "l": "Chronic\nInflammation\n(CRP, IL-6, TNFα)",
+    "c": "SH_BIO",
+    "s": 28
+  },
+  {
+    "i": "oxidative_stress",
+    "l": "Oxidative\nStress (ROS ↑)",
+    "c": "SH_BIO",
+    "s": 22
+  },
+  {
+    "i": "mitochondrial",
+    "l": "Mitochondrial\nDysfunction",
+    "c": "SH_BIO",
+    "s": 20
+  },
+  {
+    "i": "gut_dysbiosis",
+    "l": "Gut Microbiome\nDysbiosis",
+    "c": "SH_BIO",
+    "s": 22
+  },
+  {
+    "i": "leaky_gut",
+    "l": "Intestinal\nPermeability",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "endothelial",
+    "l": "Endothelial\nDysfunction",
+    "c": "SH_BIO",
+    "s": 20
+  },
+  {
+    "i": "ages",
+    "l": "Advanced Glycation\nEnd Products",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "hepatic_lipogenesis",
+    "l": "De Novo Hepatic\nLipogenesis",
+    "c": "SH_BIO",
+    "s": 18
+  },
+  {
+    "i": "beta_cell",
+    "l": "β-Cell Exhaustion",
+    "c": "SH_BIO",
+    "s": 18
+  },
+  {
+    "i": "autophagy_impaired",
+    "l": "Impaired Autophagy",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "adipose_dysfunction",
+    "l": "Adipose Tissue\nDysfunction",
+    "c": "SH_BIO",
+    "s": 18
+  },
+  {
+    "i": "epigenetic",
+    "l": "Epigenetic\nModification",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "immune_dysfunction",
+    "l": "Immune\nDysfunction",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "ceramide",
+    "l": "Ceramide\nAccumulation",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "uric_acid",
+    "l": "Uric Acid ↑",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "iron_overload",
+    "l": "Iron Overload",
+    "c": "SH_BIO",
+    "s": 12
+  },
+  {
+    "i": "visceral_fat",
+    "l": "Visceral Adipose\nAccumulation",
+    "c": "SH_BIO",
+    "s": 26
+  },
+  {
+    "i": "nafld",
+    "l": "NAFLD / NASH",
+    "c": "SH_BIO",
+    "s": 22
+  },
+  {
+    "i": "dyslipidemia",
+    "l": "Atherogenic\nDyslipidemia",
+    "c": "SH_BIO",
+    "s": 22
+  },
+  {
+    "i": "hypertension",
+    "l": "Hypertension",
+    "c": "SH_BIO",
+    "s": 20
+  },
+  {
+    "i": "hyperglycemia",
+    "l": "Chronic\nHyperglycemia",
+    "c": "SH_BIO",
+    "s": 22
+  },
+  {
+    "i": "obesity",
+    "l": "Obesity (BMI>30)",
+    "c": "MH_SX",
+    "s": 24
+  },
+  {
+    "i": "sleep_apnea",
+    "l": "Obstructive\nSleep Apnea",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "hypercoag",
+    "l": "Hypercoagulable\nState",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "sarcopenia",
+    "l": "Sarcopenia",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "ckd_early",
+    "l": "Early Renal Damage",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "prediabetes",
+    "l": "Prediabetes",
+    "c": "SH_BIO",
+    "s": 18
+  },
+  {
+    "i": "t2d",
+    "l": "Type 2 Diabetes",
+    "c": "SH_BIO",
+    "s": 26
+  },
+  {
+    "i": "cvd",
+    "l": "Cardiovascular\nDisease",
+    "c": "SH_BIO",
+    "s": 26
+  },
+  {
+    "i": "alzheimers",
+    "l": "Alzheimer's /\nDementia",
+    "c": "MH_SX",
+    "s": 20
+  },
+  {
+    "i": "cancer",
+    "l": "Cancer",
+    "c": "SH_BIO",
+    "s": 18
+  },
+  {
+    "i": "ckd",
+    "l": "Chronic Kidney\nDisease",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "cirrhosis",
+    "l": "Cirrhosis",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "heart_failure",
+    "l": "Heart Failure",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "pad",
+    "l": "Peripheral Artery\nDisease",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "retinopathy",
+    "l": "Retinopathy",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "depression",
+    "l": "Depression",
+    "c": "MH_SX",
+    "s": 17
+  },
+  {
+    "i": "anxiety",
+    "l": "Anxiety",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "fatigue",
+    "l": "Low Energy /\nFatigue",
+    "c": "MH_SX",
+    "s": 17
+  },
+  {
+    "i": "pain",
+    "l": "Joint Pain /\nArthritis",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "bloating",
+    "l": "Bloating / Gas",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "food_intolerance",
+    "l": "Food Intolerance",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "blood_sugar_spikes",
+    "l": "Blood Sugar\nSpikes / Crashes",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "thinning_hair",
+    "l": "Thinning Hair",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "telogen_effluvium",
+    "l": "Telogen Effluvium\n(Diffuse Hair Shedding)",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "sult1a1_activity",
+    "l": "SULT1A1 Enzyme Activity\n(Minoxidil Activation)",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "skin_elasticity",
+    "l": "Skin Aging",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "insomnia",
+    "l": "Insomnia",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "brain_fog",
+    "l": "Brain Fog",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "bone_density_loss",
+    "l": "Bone Density Loss",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "mood_instability",
+    "l": "Mood Instability",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "food_addiction",
+    "l": "Food Cravings",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "gout",
+    "l": "Gout",
+    "c": "MH_SX",
+    "s": 12
+  },
+  {
+    "i": "ed",
+    "l": "Erectile\nDysfunction",
+    "c": "MH_SX",
+    "s": 12
+  },
+  {
+    "i": "constipation",
+    "l": "Constipation",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "diarrhea",
+    "l": "Diarrhea",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "mobility_issues",
+    "l": "Mobility Issues",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "muscle_wasting",
+    "l": "Muscle Wasting",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "semaglutide",
+    "l": "Semaglutide\n(Ozempic/Wegovy)",
+    "c": "SH_TX_RX",
+    "s": 22
+  },
+  {
+    "i": "tirzepatide",
+    "l": "Tirzepatide\n(Mounjaro/Zepbound)",
+    "c": "SH_TX_RX",
+    "s": 22
+  },
+  {
+    "i": "liraglutide",
+    "l": "Liraglutide\n(Saxenda)",
+    "c": "SH_TX_RX",
+    "s": 16
+  },
+  {
+    "i": "metformin",
+    "l": "Metformin",
+    "c": "SH_TX_RX",
+    "s": 18
+  },
+  {
+    "i": "orlistat",
+    "l": "Orlistat\n(Alli OTC / Xenical Rx)",
+    "c": "SH_TX_OTC",
+    "s": 15
+  },
+  {
+    "i": "phentermine_topiramate",
+    "l": "Phentermine-\nTopiramate (Qsymia)",
+    "c": "SH_TX_RX",
+    "s": 16
+  },
+  {
+    "i": "naltrexone_bupropion",
+    "l": "Naltrexone-\nBupropion (Contrave)",
+    "c": "SH_TX_RX",
+    "s": 16
+  },
+  {
+    "i": "berberine",
+    "l": "Berberine",
+    "c": "SH_TX_SUPP",
+    "s": 15
+  },
+  {
+    "i": "fiber_supplement",
+    "l": "Fiber Supplements\n(Glucomannan, Psyllium, etc.)",
+    "c": "SH_TX_SUPP",
+    "s": 15
+  },
+  {
+    "i": "green_tea_egcg",
+    "l": "Green Tea Extract\n/ EGCG",
+    "c": "SH_TX_SUPP",
+    "s": 14
+  },
+  {
+    "i": "phentermine",
+    "l": "Phentermine\n(Adipex-P, monotherapy)",
+    "c": "SH_TX_RX",
+    "s": 15
+  },
+  {
+    "i": "setmelanotide",
+    "l": "Setmelanotide\n(Imcivree, MC4R agonist)",
+    "c": "SH_TX_RX",
+    "s": 12
+  },
+  {
+    "i": "apple_cider_vinegar",
+    "l": "Apple Cider\nVinegar",
+    "c": "SH_TX_SUPP",
+    "s": 14
+  },
+  {
+    "i": "acetaminophen",
+    "l": "Acetaminophen\n(Tylenol)",
+    "c": "SH_TX_OTC",
+    "s": 17
+  },
+  {
+    "i": "ibuprofen",
+    "l": "Ibuprofen\n(Motrin)",
+    "c": "SH_TX_OTC",
+    "s": 17
+  },
+  {
+    "i": "loperamide",
+    "l": "Loperamide\n(Imodium)",
+    "c": "SH_TX_OTC",
+    "s": 15
+  },
+  {
+    "i": "famotidine",
+    "l": "Famotidine\n(Pepcid)",
+    "c": "SH_TX_OTC",
+    "s": 14
+  },
+  {
+    "i": "antiseptic_mouthwash",
+    "l": "Antiseptic Mouthwash\n(Listerine)",
+    "c": "SH_TX_OTC",
+    "s": 16
+  },
+  {
+    "i": "minoxidil_otc",
+    "l": "Minoxidil\n(Rogaine)",
+    "c": "SH_TX_OTC",
+    "s": 15
+  },
+  {
+    "i": "retinol_otc",
+    "l": "Retinol\n(Neutrogena)",
+    "c": "SH_TX_OTC",
+    "s": 15
+  },
+  {
+    "i": "melatonin_otc",
+    "l": "Melatonin\n(Zarbee's)",
+    "c": "SH_TX_OTC",
+    "s": 15
+  },
+  {
+    "i": "adhesive_bandage",
+    "l": "Adhesive Bandage\n(Band-Aid)",
+    "c": "SH_TX_OTC",
+    "s": 12
+  },
+  {
+    "i": "nausea_vomiting",
+    "l": "Nausea / Vomiting",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "gastroparesis_rx",
+    "l": "Gastroparesis",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "pancreatitis_risk",
+    "l": "Pancreatitis Risk",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "gallbladder_rx",
+    "l": "Gallbladder Disease",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "thyroid_tumor_risk",
+    "l": "Thyroid C-Cell\nTumor Risk",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "gi_distress_met",
+    "l": "GI Distress",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "b12_deficiency",
+    "l": "B12 Deficiency",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "injection_site",
+    "l": "Injection Site\nReactions",
+    "c": "MH_SX",
+    "s": 11
+  },
+  {
+    "i": "oral_hygiene_poor",
+    "l": "Poor Oral Hygiene /\nPlaque Biofilm",
+    "c": "MH_ROOT",
+    "s": 16
+  },
+  {
+    "i": "oral_dysbiosis",
+    "l": "Oral Microbiome\nDysbiosis",
+    "c": "SH_BIO",
+    "s": 18
+  },
+  {
+    "i": "gingivitis",
+    "l": "Gingivitis",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "periodontitis",
+    "l": "Periodontitis\n(Advanced Gum Disease)",
+    "c": "SH_BIO",
+    "s": 22
+  },
+  {
+    "i": "dental_caries",
+    "l": "Dental Caries /\nCavities",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "tooth_loss",
+    "l": "Tooth Loss /\nEdentulism",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "xerostomia",
+    "l": "Dry Mouth\n(Xerostomia)",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "bleeding_gums",
+    "l": "Bleeding /\nSwollen Gums",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "halitosis",
+    "l": "Bad Breath\n(Halitosis)",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "tooth_pain",
+    "l": "Tooth Pain /\nSensitivity",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "dehydration",
+    "l": "Dehydration",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "headache",
+    "l": "Headache",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "vitamin_d_deficiency",
+    "l": "Vitamin D\nDeficiency",
+    "c": "MH_ROOT",
+    "s": 16
+  },
+  {
+    "i": "osteopenia",
+    "l": "Osteopenia\n(Early Bone Loss)",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "osteoporosis",
+    "l": "Osteoporosis",
+    "c": "SH_BIO",
+    "s": 17
+  },
+  {
+    "i": "fracture_risk",
+    "l": "Fracture Risk",
+    "c": "MH_SX",
+    "s": 16
+  },
+  {
+    "i": "calcium_supplement",
+    "l": "Calcium\nSupplement",
+    "c": "SH_TX_SUPP",
+    "s": 13
+  },
+  {
+    "i": "vitamin_d_supplement",
+    "l": "Vitamin D\nSupplement",
+    "c": "SH_TX_SUPP",
+    "s": 14
+  },
+  {
+    "i": "bisphosphonate",
+    "l": "Bisphosphonate\n(Alendronate, etc.)",
+    "c": "SH_TX_RX",
+    "s": 14
+  },
+  {
+    "i": "vitamin_k2_supplement",
+    "l": "Vitamin K2\nSupplement",
+    "c": "SH_TX_SUPP",
+    "s": 12
+  },
+  {
+    "i": "protein_intake_low",
+    "l": "Inadequate\nProtein Intake",
+    "c": "MH_ROOT",
+    "s": 15
+  },
+  {
+    "i": "resistance_training_low",
+    "l": "Low Resistance\nTraining",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "myostatin",
+    "l": "Myostatin\n(Muscle Growth Inhibitor)",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "grip_strength_low",
+    "l": "Low Grip\nStrength",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "protein_supplement",
+    "l": "Protein Supplement\n(Whey/Casein)",
+    "c": "SH_TX_SUPP",
+    "s": 14
+  },
+  {
+    "i": "creatine",
+    "l": "Creatine",
+    "c": "SH_TX_SUPP",
+    "s": 15
+  },
+  {
+    "i": "falls_risk",
+    "l": "Falls Risk",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "osteoarthritis",
+    "l": "Osteoarthritis",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "cartilage_degradation",
+    "l": "Cartilage\nDegradation",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "glucosamine_chondroitin",
+    "l": "Glucosamine /\nChondroitin",
+    "c": "SH_TX_SUPP",
+    "s": 13
+  },
+  {
+    "i": "omega3_supplement",
+    "l": "Omega-3 /\nFish Oil",
+    "c": "SH_TX_SUPP",
+    "s": 15
+  },
+  {
+    "i": "collagen_supplement",
+    "l": "Collagen\nSupplement",
+    "c": "SH_TX_SUPP",
+    "s": 13
+  },
+  {
+    "i": "statin",
+    "l": "Statin\n(Atorvastatin, etc.)",
+    "c": "SH_TX_RX",
+    "s": 17
+  },
+  {
+    "i": "ldl_cholesterol",
+    "l": "LDL Cholesterol ↑",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "hdl_cholesterol_low",
+    "l": "HDL Cholesterol ↓",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "triglycerides_elevated",
+    "l": "Triglycerides ↑",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "sodium_intake_high",
+    "l": "High Sodium\nIntake",
+    "c": "MH_ROOT",
+    "s": 15
+  },
+  {
+    "i": "potassium_deficiency",
+    "l": "Potassium\nDeficiency",
+    "c": "MH_ROOT",
+    "s": 13
+  },
+  {
+    "i": "arterial_stiffness",
+    "l": "Arterial Stiffness",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "ace_inhibitor",
+    "l": "ACE Inhibitor /\nARB",
+    "c": "SH_TX_RX",
+    "s": 15
+  },
+  {
+    "i": "potassium_supplement",
+    "l": "Potassium\nSupplement",
+    "c": "SH_TX_SUPP",
+    "s": 12
+  },
+  {
+    "i": "arrhythmia",
+    "l": "Arrhythmia /\nPalpitations",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "homocysteine_elevated",
+    "l": "Elevated\nHomocysteine",
+    "c": "SH_BIO",
+    "s": 12
+  },
+  {
+    "i": "blue_light_exposure",
+    "l": "Evening Blue\nLight Exposure",
+    "c": "MH_ROOT",
+    "s": 13
+  },
+  {
+    "i": "sleep_debt",
+    "l": "Cumulative\nSleep Debt",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "ibs",
+    "l": "Irritable Bowel\nSyndrome",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "sibo",
+    "l": "Small Intestinal\nBacterial Overgrowth",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "probiotic_supplement",
+    "l": "Probiotic\nSupplement",
+    "c": "SH_TX_SUPP",
+    "s": 14
+  },
+  {
+    "i": "fiber_intake_low",
+    "l": "Low Fiber Intake",
+    "c": "MH_ROOT",
+    "s": 15
+  },
+  {
+    "i": "iron_deficiency",
+    "l": "Iron Deficiency",
+    "c": "MH_ROOT",
+    "s": 15
+  },
+  {
+    "i": "anemia",
+    "l": "Anemia",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "iron_supplement",
+    "l": "Iron Supplement",
+    "c": "SH_TX_SUPP",
+    "s": 14
+  },
+  {
+    "i": "b12_supplement",
+    "l": "Vitamin B12\nSupplement",
+    "c": "SH_TX_SUPP",
+    "s": 13
+  },
+  {
+    "i": "alcohol_intake_high",
+    "l": "Excess Alcohol\nIntake",
+    "c": "MH_ROOT",
+    "s": 15
+  },
+  {
+    "i": "liver_fibrosis",
+    "l": "Liver Fibrosis",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "alt_elevated",
+    "l": "Elevated Liver\nEnzymes (ALT/AST)",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "hba1c_elevated",
+    "l": "Elevated HbA1c",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "bariatric_surgery",
+    "l": "Bariatric Surgery",
+    "c": "SH_TX_RX",
+    "s": 15
+  },
+  {
+    "i": "thyroid_hormone_replacement",
+    "l": "Levothyroxine\n(Thyroid Hormone)",
+    "c": "SH_TX_RX",
+    "s": 13
+  },
+  {
+    "i": "testosterone_replacement",
+    "l": "Testosterone\nReplacement Therapy",
+    "c": "SH_TX_RX",
+    "s": 12
+  },
+  {
+    "i": "multivitamin",
+    "l": "Multivitamin",
+    "c": "SH_TX_SUPP",
+    "s": 13
+  },
+  {
+    "i": "magnesium_deficiency",
+    "l": "Magnesium\nDeficiency",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "zinc_deficiency",
+    "l": "Zinc Deficiency",
+    "c": "MH_ROOT",
+    "s": 12
+  },
+  {
+    "i": "skin_irritation",
+    "l": "Skin Irritation /\nDryness",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "trans_fat_intake",
+    "l": "Trans Fat Intake",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "polyphenol_intake_low",
+    "l": "Low Polyphenol\nIntake",
+    "c": "MH_ROOT",
+    "s": 13
+  },
+  {
+    "i": "nfkb_activation",
+    "l": "NF-κB Activation",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "crp_elevated",
+    "l": "Elevated CRP",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "il6_elevated",
+    "l": "Elevated IL-6",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "nlrp3_inflammasome",
+    "l": "NLRP3 Inflammasome\nActivation",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "edema",
+    "l": "Fluid Retention /\nSwelling",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "curcumin",
+    "l": "Curcumin / Turmeric",
+    "c": "SH_TX_SUPP",
+    "s": 15
+  },
+  {
+    "i": "quercetin",
+    "l": "Quercetin",
+    "c": "SH_TX_SUPP",
+    "s": 12
+  },
+  {
+    "i": "low_dose_aspirin",
+    "l": "Low-Dose Aspirin",
+    "c": "SH_TX_OTC",
+    "s": 14
+  },
+  {
+    "i": "corticosteroid",
+    "l": "Corticosteroids\n(Prednisone, etc.)",
+    "c": "SH_TX_RX",
+    "s": 15
+  },
+  {
+    "i": "acanthosis_nigricans",
+    "l": "Acanthosis Nigricans\n(Dark, Velvety Skin Patches)",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "skin_tags",
+    "l": "Skin Tags\n(Acrochordons)",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "acne",
+    "l": "Acne / Hormonal Acne",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "hirsutism",
+    "l": "Hirsutism\n(Excess Hair Growth)",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "premature_greying",
+    "l": "Premature Hair\nGreying",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "delayed_wound_healing",
+    "l": "Delayed Wound\nHealing",
+    "c": "MH_SX",
+    "s": 13
+  },
+  {
+    "i": "hyperpigmentation",
+    "l": "Hyperpigmentation /\nUneven Tone",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "skin_sagging",
+    "l": "Skin Sagging /\nLoss of Firmness",
+    "c": "MH_SX",
+    "s": 15
+  },
+  {
+    "i": "skin_dullness",
+    "l": "Skin Dullness /\nUneven Texture",
+    "c": "MH_SX",
+    "s": 14
+  },
+  {
+    "i": "vitamin_c_supplement",
+    "l": "Vitamin C\n(Topical/Oral)",
+    "c": "SH_TX_SUPP",
+    "s": 14
+  },
+  {
+    "i": "metabolic_adaptation",
+    "l": "Metabolic Adaptation\n(Adaptive Thermogenesis)",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "brown_adipose_low",
+    "l": "Reduced Brown/Beige\nAdipose Thermogenesis",
+    "c": "SH_BIO",
+    "s": 13
+  },
+  {
+    "i": "neat_reduced",
+    "l": "Low NEAT\n(Non-Exercise Activity)",
+    "c": "MH_ROOT",
+    "s": 14
+  },
+  {
+    "i": "pyy_impairment",
+    "l": "PYY (Peptide YY)\nImpairment",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "hedonic_eating",
+    "l": "Hedonic (Reward-Driven)\nEating",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "weight_set_point",
+    "l": "Elevated Body Weight\nSet Point",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "glucagon_dysregulation",
+    "l": "Glucagon Dysregulation\n(Hyperglucagonemia)",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "fgf21_resistance",
+    "l": "FGF21 Resistance",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "dopamine_dysregulation",
+    "l": "Dopamine Reward\nPathway Dysregulation",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "low_testosterone",
+    "l": "Low Testosterone\n(Hypogonadism)",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "serotonin_dysregulation",
+    "l": "Serotonin Dysregulation\n(Gut-Brain Axis)",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "retatrutide",
+    "l": "Retatrutide\n(Triple GIP/GLP-1/Glucagon Agonist)",
+    "c": "SH_TX_RX",
+    "s": 18
+  },
+  {
+    "i": "orforglipron",
+    "l": "Orforglipron\n(Foundayo, Oral GLP-1)",
+    "c": "SH_TX_RX",
+    "s": 17
+  },
+  {
+    "i": "cagrilintide_semaglutide",
+    "l": "CagriSema\n(Cagrilintide + Semaglutide)",
+    "c": "SH_TX_RX",
+    "s": 16
+  },
+  {
+    "i": "bimagrumab",
+    "l": "Bimagrumab\n(Activin Receptor Antagonist)",
+    "c": "SH_TX_RX",
+    "s": 14
+  },
+  {
+    "i": "area_postrema_activation",
+    "l": "Area Postrema Activation\n(CNS Emetic Trigger Zone)",
+    "c": "SH_BIO",
+    "s": 15
+  },
+  {
+    "i": "gastric_emptying_delayed",
+    "l": "Delayed Gastric Emptying\n(On-Target Mechanism)",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "rapid_weight_loss",
+    "l": "Rapid Weight Loss\n(>1.5kg/week)",
+    "c": "SH_BIO",
+    "s": 16
+  },
+  {
+    "i": "bile_supersaturation",
+    "l": "Biliary Cholesterol\nSupersaturation",
+    "c": "SH_BIO",
+    "s": 14
+  },
+  {
+    "i": "gallbladder_motility_reduced",
+    "l": "Reduced Gallbladder\nMotility (CCK Suppression)",
+    "c": "SH_BIO",
+    "s": 13
+  }
+]

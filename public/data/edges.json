@@ -1,0 +1,3784 @@
+[
+  {
+    "s": "caloric_surplus",
+    "t": "hyperinsulinemia",
+    "w": 3
+  },
+  {
+    "s": "caloric_surplus",
+    "t": "visceral_fat",
+    "w": 3
+  },
+  {
+    "s": "caloric_surplus",
+    "t": "hepatic_lipogenesis",
+    "w": 2
+  },
+  {
+    "s": "upf",
+    "t": "gut_dysbiosis",
+    "w": 3
+  },
+  {
+    "s": "upf",
+    "t": "chronic_inflammation",
+    "w": 3
+  },
+  {
+    "s": "upf",
+    "t": "hyperinsulinemia",
+    "w": 2
+  },
+  {
+    "s": "upf",
+    "t": "food_addiction",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "upf",
+    "t": "leptin_resistance",
+    "w": 2
+  },
+  {
+    "s": "upf",
+    "t": "glp1_impairment",
+    "w": 2
+  },
+  {
+    "s": "sedentary",
+    "t": "insulin_resistance",
+    "w": 3
+  },
+  {
+    "s": "sedentary",
+    "t": "mitochondrial",
+    "w": 2
+  },
+  {
+    "s": "sedentary",
+    "t": "sarcopenia",
+    "w": 2
+  },
+  {
+    "s": "sedentary",
+    "t": "visceral_fat",
+    "w": 2
+  },
+  {
+    "s": "sedentary",
+    "t": "bone_density_loss",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "cortisol",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "leptin_resistance",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "ghrelin",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "brain_fog",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "mood_instability",
+    "w": 2
+  },
+  {
+    "s": "chronic_stress",
+    "t": "cortisol",
+    "w": 3
+  },
+  {
+    "s": "chronic_stress",
+    "t": "sns_activation",
+    "w": 3
+  },
+  {
+    "s": "chronic_stress",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "chronic_stress",
+    "t": "gut_dysbiosis",
+    "w": 2
+  },
+  {
+    "s": "chronic_stress",
+    "t": "visceral_fat",
+    "w": 2
+  },
+  {
+    "s": "chronic_stress",
+    "t": "thinning_hair",
+    "w": 2
+  },
+  {
+    "s": "chronic_stress",
+    "t": "insomnia",
+    "w": 2
+  },
+  {
+    "s": "fructose",
+    "t": "hepatic_lipogenesis",
+    "w": 3
+  },
+  {
+    "s": "fructose",
+    "t": "uric_acid",
+    "w": 3
+  },
+  {
+    "s": "fructose",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "fructose",
+    "t": "ages",
+    "w": 2
+  },
+  {
+    "s": "fructose",
+    "t": "leptin_resistance",
+    "w": 2
+  },
+  {
+    "s": "alcohol",
+    "t": "nafld",
+    "w": 3
+  },
+  {
+    "s": "alcohol",
+    "t": "gut_dysbiosis",
+    "w": 2
+  },
+  {
+    "s": "alcohol",
+    "t": "oxidative_stress",
+    "w": 2
+  },
+  {
+    "s": "alcohol",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "endocrine_disruptors",
+    "t": "sex_hormones",
+    "w": 2
+  },
+  {
+    "s": "endocrine_disruptors",
+    "t": "thyroid",
+    "w": 2
+  },
+  {
+    "s": "endocrine_disruptors",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "endocrine_disruptors",
+    "t": "adipose_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "antibiotic_overuse",
+    "t": "gut_dysbiosis",
+    "w": 3
+  },
+  {
+    "s": "circadian",
+    "t": "cortisol",
+    "w": 2
+  },
+  {
+    "s": "circadian",
+    "t": "sleep_disruption",
+    "w": 3
+  },
+  {
+    "s": "circadian",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "circadian",
+    "t": "gut_dysbiosis",
+    "w": 1
+  },
+  {
+    "s": "smoking",
+    "t": "oxidative_stress",
+    "w": 3
+  },
+  {
+    "s": "smoking",
+    "t": "endothelial",
+    "w": 3
+  },
+  {
+    "s": "smoking",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "smoking",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "mitochondrial",
+    "w": 2
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "chronic_inflammation",
+    "w": 1
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "immune_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "thinning_hair",
+    "w": 2
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "bone_density_loss",
+    "w": 2
+  },
+  {
+    "s": "genetic",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "genetic",
+    "t": "obesity",
+    "w": 2
+  },
+  {
+    "s": "genetic",
+    "t": "beta_cell",
+    "w": 2
+  },
+  {
+    "s": "genetic",
+    "t": "dyslipidemia",
+    "w": 1
+  },
+  {
+    "s": "social_isolation",
+    "t": "chronic_stress",
+    "w": 2
+  },
+  {
+    "s": "social_isolation",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "linoleic_acid",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "linoleic_acid",
+    "t": "oxidative_stress",
+    "w": 2
+  },
+  {
+    "s": "early_life",
+    "t": "epigenetic",
+    "w": 2
+  },
+  {
+    "s": "early_life",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "early_life",
+    "t": "gut_dysbiosis",
+    "w": 1
+  },
+  {
+    "s": "early_life",
+    "t": "obesity",
+    "w": 2
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "hyperinsulinemia",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "hyperinsulinemia",
+    "t": "visceral_fat",
+    "w": 3
+  },
+  {
+    "s": "hyperinsulinemia",
+    "t": "hepatic_lipogenesis",
+    "w": 3
+  },
+  {
+    "s": "hyperinsulinemia",
+    "t": "sex_hormones",
+    "w": 2
+  },
+  {
+    "s": "hyperinsulinemia",
+    "t": "igf1",
+    "w": 2
+  },
+  {
+    "s": "hyperinsulinemia",
+    "t": "sns_activation",
+    "w": 2
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "hyperglycemia",
+    "w": 3
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "dyslipidemia",
+    "w": 3
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "beta_cell",
+    "w": 3
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "nafld",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "prediabetes",
+    "w": 3
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "blood_sugar_spikes",
+    "w": 2
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "brain_fog",
+    "w": 2
+  },
+  {
+    "s": "leptin_resistance",
+    "t": "obesity",
+    "w": 3
+  },
+  {
+    "s": "leptin_resistance",
+    "t": "food_addiction",
+    "w": 2
+  },
+  {
+    "s": "cortisol",
+    "t": "insulin_resistance",
+    "w": 3
+  },
+  {
+    "s": "cortisol",
+    "t": "visceral_fat",
+    "w": 3
+  },
+  {
+    "s": "cortisol",
+    "t": "hyperglycemia",
+    "w": 2
+  },
+  {
+    "s": "cortisol",
+    "t": "immune_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "cortisol",
+    "t": "sarcopenia",
+    "w": 2
+  },
+  {
+    "s": "cortisol",
+    "t": "bone_density_loss",
+    "w": 2
+  },
+  {
+    "s": "cortisol",
+    "t": "insomnia",
+    "w": 2
+  },
+  {
+    "s": "thyroid",
+    "t": "fatigue",
+    "w": 2
+  },
+  {
+    "s": "thyroid",
+    "t": "obesity",
+    "w": 2
+  },
+  {
+    "s": "thyroid",
+    "t": "thinning_hair",
+    "w": 2
+  },
+  {
+    "s": "ghrelin",
+    "t": "food_addiction",
+    "w": 2
+  },
+  {
+    "s": "adiponectin_low",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "adiponectin_low",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "sex_hormones",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "sex_hormones",
+    "t": "ed",
+    "w": 2
+  },
+  {
+    "s": "sex_hormones",
+    "t": "thinning_hair",
+    "w": 2
+  },
+  {
+    "s": "sex_hormones",
+    "t": "bone_density_loss",
+    "w": 2
+  },
+  {
+    "s": "sex_hormones",
+    "t": "mood_instability",
+    "w": 2
+  },
+  {
+    "s": "igf1",
+    "t": "cancer",
+    "w": 2
+  },
+  {
+    "s": "sns_activation",
+    "t": "hypertension",
+    "w": 3
+  },
+  {
+    "s": "sns_activation",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "sns_activation",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "raas",
+    "t": "hypertension",
+    "w": 3
+  },
+  {
+    "s": "raas",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "raas",
+    "t": "ckd_early",
+    "w": 2
+  },
+  {
+    "s": "glp1_impairment",
+    "t": "hyperglycemia",
+    "w": 2
+  },
+  {
+    "s": "glp1_impairment",
+    "t": "beta_cell",
+    "w": 2
+  },
+  {
+    "s": "glp1_impairment",
+    "t": "food_addiction",
+    "w": 1
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "insulin_resistance",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "endothelial",
+    "w": 3
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "oxidative_stress",
+    "w": 2,
+    "bi": 1
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "beta_cell",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "cancer",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "alzheimers",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "immune_dysfunction",
+    "w": 2,
+    "bi": 1
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "hypercoag",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "brain_fog",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "anxiety",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "mood_instability",
+    "w": 2
+  },
+  {
+    "s": "oxidative_stress",
+    "t": "endothelial",
+    "w": 3
+  },
+  {
+    "s": "oxidative_stress",
+    "t": "beta_cell",
+    "w": 2
+  },
+  {
+    "s": "mitochondrial",
+    "t": "oxidative_stress",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "mitochondrial",
+    "t": "fatigue",
+    "w": 3
+  },
+  {
+    "s": "mitochondrial",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "mitochondrial",
+    "t": "brain_fog",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "leaky_gut",
+    "w": 3
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "chronic_inflammation",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "immune_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "bloating",
+    "w": 3
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "constipation",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "diarrhea",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "food_intolerance",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "anxiety",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "mood_instability",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "brain_fog",
+    "w": 2
+  },
+  {
+    "s": "leaky_gut",
+    "t": "chronic_inflammation",
+    "w": 3
+  },
+  {
+    "s": "leaky_gut",
+    "t": "immune_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "leaky_gut",
+    "t": "nafld",
+    "w": 2
+  },
+  {
+    "s": "leaky_gut",
+    "t": "food_intolerance",
+    "w": 3
+  },
+  {
+    "s": "endothelial",
+    "t": "hypertension",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "endothelial",
+    "t": "cvd",
+    "w": 3
+  },
+  {
+    "s": "endothelial",
+    "t": "ed",
+    "w": 2
+  },
+  {
+    "s": "endothelial",
+    "t": "ckd_early",
+    "w": 2
+  },
+  {
+    "s": "endothelial",
+    "t": "pad",
+    "w": 2
+  },
+  {
+    "s": "ages",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "ages",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "ages",
+    "t": "oxidative_stress",
+    "w": 2,
+    "bi": 1
+  },
+  {
+    "s": "ages",
+    "t": "retinopathy",
+    "w": 2
+  },
+  {
+    "s": "ages",
+    "t": "alzheimers",
+    "w": 2
+  },
+  {
+    "s": "ages",
+    "t": "skin_elasticity",
+    "w": 2
+  },
+  {
+    "s": "hepatic_lipogenesis",
+    "t": "nafld",
+    "w": 3
+  },
+  {
+    "s": "hepatic_lipogenesis",
+    "t": "dyslipidemia",
+    "w": 3
+  },
+  {
+    "s": "hepatic_lipogenesis",
+    "t": "visceral_fat",
+    "w": 2
+  },
+  {
+    "s": "beta_cell",
+    "t": "t2d",
+    "w": 3
+  },
+  {
+    "s": "beta_cell",
+    "t": "hyperglycemia",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "beta_cell",
+    "t": "prediabetes",
+    "w": 2
+  },
+  {
+    "s": "autophagy_impaired",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "autophagy_impaired",
+    "t": "cancer",
+    "w": 2
+  },
+  {
+    "s": "autophagy_impaired",
+    "t": "alzheimers",
+    "w": 2
+  },
+  {
+    "s": "adipose_dysfunction",
+    "t": "chronic_inflammation",
+    "w": 3
+  },
+  {
+    "s": "adipose_dysfunction",
+    "t": "adiponectin_low",
+    "w": 3
+  },
+  {
+    "s": "adipose_dysfunction",
+    "t": "leptin_resistance",
+    "w": 2
+  },
+  {
+    "s": "adipose_dysfunction",
+    "t": "insulin_resistance",
+    "w": 2,
+    "bi": 1
+  },
+  {
+    "s": "epigenetic",
+    "t": "insulin_resistance",
+    "w": 1
+  },
+  {
+    "s": "epigenetic",
+    "t": "obesity",
+    "w": 1
+  },
+  {
+    "s": "immune_dysfunction",
+    "t": "cancer",
+    "w": 2
+  },
+  {
+    "s": "immune_dysfunction",
+    "t": "food_intolerance",
+    "w": 2
+  },
+  {
+    "s": "ceramide",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "ceramide",
+    "t": "mitochondrial",
+    "w": 2
+  },
+  {
+    "s": "uric_acid",
+    "t": "gout",
+    "w": 3
+  },
+  {
+    "s": "uric_acid",
+    "t": "hypertension",
+    "w": 2
+  },
+  {
+    "s": "uric_acid",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "uric_acid",
+    "t": "ckd_early",
+    "w": 2
+  },
+  {
+    "s": "iron_overload",
+    "t": "oxidative_stress",
+    "w": 2
+  },
+  {
+    "s": "iron_overload",
+    "t": "nafld",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "chronic_inflammation",
+    "w": 3
+  },
+  {
+    "s": "visceral_fat",
+    "t": "insulin_resistance",
+    "w": 3
+  },
+  {
+    "s": "visceral_fat",
+    "t": "adipose_dysfunction",
+    "w": 3
+  },
+  {
+    "s": "visceral_fat",
+    "t": "adiponectin_low",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "leptin_resistance",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "sleep_apnea",
+    "w": 2
+  },
+  {
+    "s": "nafld",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "nafld",
+    "t": "dyslipidemia",
+    "w": 2
+  },
+  {
+    "s": "nafld",
+    "t": "cirrhosis",
+    "w": 3
+  },
+  {
+    "s": "nafld",
+    "t": "t2d",
+    "w": 2
+  },
+  {
+    "s": "nafld",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "dyslipidemia",
+    "t": "cvd",
+    "w": 3
+  },
+  {
+    "s": "dyslipidemia",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "dyslipidemia",
+    "t": "pad",
+    "w": 2
+  },
+  {
+    "s": "hypertension",
+    "t": "cvd",
+    "w": 3
+  },
+  {
+    "s": "hypertension",
+    "t": "ckd",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "hypertension",
+    "t": "heart_failure",
+    "w": 2
+  },
+  {
+    "s": "hypertension",
+    "t": "retinopathy",
+    "w": 2
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "ages",
+    "w": 3
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "oxidative_stress",
+    "w": 3
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "t2d",
+    "w": 3
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "blood_sugar_spikes",
+    "w": 3
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "skin_elasticity",
+    "w": 2
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "prediabetes",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "insulin_resistance",
+    "w": 3
+  },
+  {
+    "s": "obesity",
+    "t": "visceral_fat",
+    "w": 3
+  },
+  {
+    "s": "obesity",
+    "t": "sleep_apnea",
+    "w": 3
+  },
+  {
+    "s": "obesity",
+    "t": "chronic_inflammation",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "pain",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "hypertension",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "cancer",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "mobility_issues",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "t2d",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "cancer",
+    "w": 1
+  },
+  {
+    "s": "sleep_apnea",
+    "t": "sleep_disruption",
+    "w": 3
+  },
+  {
+    "s": "sleep_apnea",
+    "t": "hypertension",
+    "w": 2
+  },
+  {
+    "s": "sleep_apnea",
+    "t": "oxidative_stress",
+    "w": 2
+  },
+  {
+    "s": "sleep_apnea",
+    "t": "cortisol",
+    "w": 2
+  },
+  {
+    "s": "sleep_apnea",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "hypercoag",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "sarcopenia",
+    "t": "insulin_resistance",
+    "w": 2
+  },
+  {
+    "s": "sarcopenia",
+    "t": "fatigue",
+    "w": 2
+  },
+  {
+    "s": "sarcopenia",
+    "t": "mobility_issues",
+    "w": 2
+  },
+  {
+    "s": "sarcopenia",
+    "t": "muscle_wasting",
+    "w": 3
+  },
+  {
+    "s": "ckd_early",
+    "t": "ckd",
+    "w": 3
+  },
+  {
+    "s": "ckd_early",
+    "t": "hypertension",
+    "w": 2
+  },
+  {
+    "s": "prediabetes",
+    "t": "t2d",
+    "w": 3
+  },
+  {
+    "s": "prediabetes",
+    "t": "blood_sugar_spikes",
+    "w": 2
+  },
+  {
+    "s": "t2d",
+    "t": "cvd",
+    "w": 3
+  },
+  {
+    "s": "t2d",
+    "t": "ckd",
+    "w": 3
+  },
+  {
+    "s": "t2d",
+    "t": "retinopathy",
+    "w": 3
+  },
+  {
+    "s": "t2d",
+    "t": "alzheimers",
+    "w": 2
+  },
+  {
+    "s": "t2d",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "t2d",
+    "t": "pad",
+    "w": 2
+  },
+  {
+    "s": "t2d",
+    "t": "ed",
+    "w": 2
+  },
+  {
+    "s": "cvd",
+    "t": "heart_failure",
+    "w": 3
+  },
+  {
+    "s": "ckd",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "cirrhosis",
+    "t": "cancer",
+    "w": 2
+  },
+  {
+    "s": "depression",
+    "t": "chronic_stress",
+    "w": 2
+  },
+  {
+    "s": "depression",
+    "t": "sedentary",
+    "w": 2
+  },
+  {
+    "s": "depression",
+    "t": "food_addiction",
+    "w": 2
+  },
+  {
+    "s": "depression",
+    "t": "sleep_disruption",
+    "w": 2
+  },
+  {
+    "s": "depression",
+    "t": "insomnia",
+    "w": 2
+  },
+  {
+    "s": "anxiety",
+    "t": "chronic_stress",
+    "w": 2
+  },
+  {
+    "s": "anxiety",
+    "t": "insomnia",
+    "w": 2
+  },
+  {
+    "s": "anxiety",
+    "t": "cortisol",
+    "w": 2
+  },
+  {
+    "s": "food_addiction",
+    "t": "caloric_surplus",
+    "w": 3
+  },
+  {
+    "s": "fatigue",
+    "t": "sedentary",
+    "w": 3
+  },
+  {
+    "s": "fatigue",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "pain",
+    "t": "sedentary",
+    "w": 3
+  },
+  {
+    "s": "pain",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "pain",
+    "t": "chronic_inflammation",
+    "w": 1
+  },
+  {
+    "s": "insomnia",
+    "t": "sleep_disruption",
+    "w": 3
+  },
+  {
+    "s": "mood_instability",
+    "t": "food_addiction",
+    "w": 2
+  },
+  {
+    "s": "mood_instability",
+    "t": "chronic_stress",
+    "w": 1
+  },
+  {
+    "s": "blood_sugar_spikes",
+    "t": "mood_instability",
+    "w": 2
+  },
+  {
+    "s": "blood_sugar_spikes",
+    "t": "brain_fog",
+    "w": 2
+  },
+  {
+    "s": "blood_sugar_spikes",
+    "t": "fatigue",
+    "w": 2
+  },
+  {
+    "s": "mobility_issues",
+    "t": "sedentary",
+    "w": 3
+  },
+  {
+    "s": "mobility_issues",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "bone_density_loss",
+    "t": "mobility_issues",
+    "w": 2
+  },
+  {
+    "s": "bone_density_loss",
+    "t": "pain",
+    "w": 1
+  },
+  {
+    "s": "semaglutide",
+    "t": "obesity",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "visceral_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "insulin_resistance",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "hyperglycemia",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "food_addiction",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "nafld",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "chronic_inflammation",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "cvd",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "t2d",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "obesity",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "visceral_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "insulin_resistance",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "hyperglycemia",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "nafld",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "t2d",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "liraglutide",
+    "t": "obesity",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "liraglutide",
+    "t": "insulin_resistance",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "liraglutide",
+    "t": "hyperglycemia",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "liraglutide",
+    "t": "t2d",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "metformin",
+    "t": "insulin_resistance",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "metformin",
+    "t": "hyperglycemia",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "metformin",
+    "t": "hepatic_lipogenesis",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "metformin",
+    "t": "chronic_inflammation",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "metformin",
+    "t": "cancer",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "metformin",
+    "t": "t2d",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "semaglutide",
+    "t": "nausea_vomiting",
+    "w": 3
+  },
+  {
+    "s": "semaglutide",
+    "t": "gastroparesis_rx",
+    "w": 2
+  },
+  {
+    "s": "semaglutide",
+    "t": "pancreatitis_risk",
+    "w": 1
+  },
+  {
+    "s": "semaglutide",
+    "t": "gallbladder_rx",
+    "w": 2
+  },
+  {
+    "s": "semaglutide",
+    "t": "thyroid_tumor_risk",
+    "w": 1
+  },
+  {
+    "s": "semaglutide",
+    "t": "muscle_wasting",
+    "w": 2
+  },
+  {
+    "s": "tirzepatide",
+    "t": "nausea_vomiting",
+    "w": 3
+  },
+  {
+    "s": "tirzepatide",
+    "t": "gastroparesis_rx",
+    "w": 2
+  },
+  {
+    "s": "tirzepatide",
+    "t": "pancreatitis_risk",
+    "w": 1
+  },
+  {
+    "s": "tirzepatide",
+    "t": "gallbladder_rx",
+    "w": 2
+  },
+  {
+    "s": "tirzepatide",
+    "t": "muscle_wasting",
+    "w": 2
+  },
+  {
+    "s": "liraglutide",
+    "t": "nausea_vomiting",
+    "w": 3
+  },
+  {
+    "s": "liraglutide",
+    "t": "gastroparesis_rx",
+    "w": 2
+  },
+  {
+    "s": "liraglutide",
+    "t": "pancreatitis_risk",
+    "w": 1
+  },
+  {
+    "s": "liraglutide",
+    "t": "thyroid_tumor_risk",
+    "w": 1
+  },
+  {
+    "s": "metformin",
+    "t": "gi_distress_met",
+    "w": 3
+  },
+  {
+    "s": "metformin",
+    "t": "b12_deficiency",
+    "w": 2
+  },
+  {
+    "s": "gastroparesis_rx",
+    "t": "bloating",
+    "w": 2
+  },
+  {
+    "s": "gastroparesis_rx",
+    "t": "constipation",
+    "w": 2
+  },
+  {
+    "s": "gi_distress_met",
+    "t": "diarrhea",
+    "w": 2
+  },
+  {
+    "s": "gi_distress_met",
+    "t": "bloating",
+    "w": 2
+  },
+  {
+    "s": "b12_deficiency",
+    "t": "fatigue",
+    "w": 2
+  },
+  {
+    "s": "b12_deficiency",
+    "t": "brain_fog",
+    "w": 2
+  },
+  {
+    "s": "b12_deficiency",
+    "t": "thinning_hair",
+    "w": 1
+  },
+  {
+    "s": "visceral_fat",
+    "t": "sex_hormones",
+    "w": 2,
+    "bi": 1
+  },
+  {
+    "s": "semaglutide",
+    "t": "injection_site",
+    "w": 1
+  },
+  {
+    "s": "tirzepatide",
+    "t": "injection_site",
+    "w": 1
+  },
+  {
+    "s": "liraglutide",
+    "t": "injection_site",
+    "w": 1
+  },
+  {
+    "s": "antibiotic_overuse",
+    "t": "immune_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "antibiotic_overuse",
+    "t": "food_intolerance",
+    "w": 1
+  },
+  {
+    "s": "gout",
+    "t": "pain",
+    "w": 2
+  },
+  {
+    "s": "gout",
+    "t": "mobility_issues",
+    "w": 1
+  },
+  {
+    "s": "oral_hygiene_poor",
+    "t": "oral_dysbiosis",
+    "w": 3
+  },
+  {
+    "s": "oral_hygiene_poor",
+    "t": "gingivitis",
+    "w": 2
+  },
+  {
+    "s": "upf",
+    "t": "oral_dysbiosis",
+    "w": 2
+  },
+  {
+    "s": "fructose",
+    "t": "dental_caries",
+    "w": 3
+  },
+  {
+    "s": "smoking",
+    "t": "periodontitis",
+    "w": 3
+  },
+  {
+    "s": "smoking",
+    "t": "oral_dysbiosis",
+    "w": 2
+  },
+  {
+    "s": "chronic_stress",
+    "t": "periodontitis",
+    "w": 2
+  },
+  {
+    "s": "antibiotic_overuse",
+    "t": "oral_dysbiosis",
+    "w": 2
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "gingivitis",
+    "w": 2
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "xerostomia",
+    "w": 2
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "periodontitis",
+    "w": 3
+  },
+  {
+    "s": "semaglutide",
+    "t": "xerostomia",
+    "w": 1
+  },
+  {
+    "s": "tirzepatide",
+    "t": "xerostomia",
+    "w": 1
+  },
+  {
+    "s": "liraglutide",
+    "t": "xerostomia",
+    "w": 1
+  },
+  {
+    "s": "liraglutide",
+    "t": "gallbladder_rx",
+    "w": 2
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "gingivitis",
+    "w": 3
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "dental_caries",
+    "w": 2
+  },
+  {
+    "s": "gingivitis",
+    "t": "periodontitis",
+    "w": 3
+  },
+  {
+    "s": "periodontitis",
+    "t": "tooth_loss",
+    "w": 3
+  },
+  {
+    "s": "gingivitis",
+    "t": "bleeding_gums",
+    "w": 3
+  },
+  {
+    "s": "periodontitis",
+    "t": "bleeding_gums",
+    "w": 2
+  },
+  {
+    "s": "periodontitis",
+    "t": "halitosis",
+    "w": 2
+  },
+  {
+    "s": "dental_caries",
+    "t": "tooth_pain",
+    "w": 3
+  },
+  {
+    "s": "xerostomia",
+    "t": "dental_caries",
+    "w": 2
+  },
+  {
+    "s": "xerostomia",
+    "t": "halitosis",
+    "w": 2
+  },
+  {
+    "s": "xerostomia",
+    "t": "oral_dysbiosis",
+    "w": 1
+  },
+  {
+    "s": "periodontitis",
+    "t": "chronic_inflammation",
+    "w": 3
+  },
+  {
+    "s": "periodontitis",
+    "t": "insulin_resistance",
+    "w": 3,
+    "bi": 1
+  },
+  {
+    "s": "periodontitis",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "periodontitis",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "periodontitis",
+    "t": "immune_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "gut_dysbiosis",
+    "w": 2
+  },
+  {
+    "s": "periodontitis",
+    "t": "nafld",
+    "w": 1
+  },
+  {
+    "s": "tooth_loss",
+    "t": "nutrient_deficiency",
+    "w": 2
+  },
+  {
+    "s": "tooth_loss",
+    "t": "social_isolation",
+    "w": 1
+  },
+  {
+    "s": "periodontitis",
+    "t": "cancer",
+    "w": 1
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "chronic_inflammation",
+    "w": 2,
+    "bi": 1
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "immune_dysfunction",
+    "w": 2
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "alzheimers",
+    "w": 1
+  },
+  {
+    "s": "oral_dysbiosis",
+    "t": "cancer",
+    "w": 1
+  },
+  {
+    "s": "orlistat",
+    "t": "obesity",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "orlistat",
+    "t": "diarrhea",
+    "w": 2
+  },
+  {
+    "s": "phentermine_topiramate",
+    "t": "obesity",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "phentermine_topiramate",
+    "t": "food_addiction",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "phentermine_topiramate",
+    "t": "insomnia",
+    "w": 1
+  },
+  {
+    "s": "naltrexone_bupropion",
+    "t": "obesity",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "naltrexone_bupropion",
+    "t": "food_addiction",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "naltrexone_bupropion",
+    "t": "anxiety",
+    "w": 1
+  },
+  {
+    "s": "berberine",
+    "t": "insulin_resistance",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "berberine",
+    "t": "visceral_fat",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "berberine",
+    "t": "diarrhea",
+    "w": 1
+  },
+  {
+    "s": "fiber_supplement",
+    "t": "food_addiction",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "fiber_supplement",
+    "t": "obesity",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "fiber_supplement",
+    "t": "bloating",
+    "w": 1
+  },
+  {
+    "s": "fiber_supplement",
+    "t": "hyperglycemia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "green_tea_egcg",
+    "t": "visceral_fat",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "green_tea_egcg",
+    "t": "mitochondrial",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "phentermine",
+    "t": "obesity",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "phentermine",
+    "t": "food_addiction",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "phentermine",
+    "t": "insomnia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "setmelanotide",
+    "t": "obesity",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "apple_cider_vinegar",
+    "t": "obesity",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "apple_cider_vinegar",
+    "t": "hyperglycemia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "apple_cider_vinegar",
+    "t": "tooth_pain",
+    "w": 1
+  },
+  {
+    "s": "acetaminophen",
+    "t": "pain",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "acetaminophen",
+    "t": "tooth_pain",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "ibuprofen",
+    "t": "pain",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "ibuprofen",
+    "t": "gout",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "ibuprofen",
+    "t": "tooth_pain",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "loperamide",
+    "t": "diarrhea",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "famotidine",
+    "t": "gi_distress_met",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "antiseptic_mouthwash",
+    "t": "halitosis",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "antiseptic_mouthwash",
+    "t": "bleeding_gums",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "retinol_otc",
+    "t": "skin_elasticity",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "melatonin_otc",
+    "t": "insomnia",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "adhesive_bandage",
+    "t": "injection_site",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "nausea_vomiting",
+    "t": "dehydration",
+    "w": 2
+  },
+  {
+    "s": "diarrhea",
+    "t": "dehydration",
+    "w": 2
+  },
+  {
+    "s": "gastroparesis_rx",
+    "t": "dehydration",
+    "w": 1
+  },
+  {
+    "s": "phentermine_topiramate",
+    "t": "dehydration",
+    "w": 2
+  },
+  {
+    "s": "dehydration",
+    "t": "headache",
+    "w": 2
+  },
+  {
+    "s": "semaglutide",
+    "t": "telogen_effluvium",
+    "w": 2
+  },
+  {
+    "s": "tirzepatide",
+    "t": "telogen_effluvium",
+    "w": 2
+  },
+  {
+    "s": "telogen_effluvium",
+    "t": "thinning_hair",
+    "w": 2
+  },
+  {
+    "s": "vitamin_d_deficiency",
+    "t": "osteopenia",
+    "w": 2
+  },
+  {
+    "s": "vitamin_d_deficiency",
+    "t": "osteoporosis",
+    "w": 2
+  },
+  {
+    "s": "nutrient_deficiency",
+    "t": "osteopenia",
+    "w": 1
+  },
+  {
+    "s": "sedentary",
+    "t": "osteopenia",
+    "w": 1
+  },
+  {
+    "s": "osteopenia",
+    "t": "osteoporosis",
+    "w": 3
+  },
+  {
+    "s": "osteoporosis",
+    "t": "bone_density_loss",
+    "w": 3
+  },
+  {
+    "s": "osteoporosis",
+    "t": "fracture_risk",
+    "w": 3
+  },
+  {
+    "s": "magnesium_deficiency",
+    "t": "osteopenia",
+    "w": 1
+  },
+  {
+    "s": "calcium_supplement",
+    "t": "osteoporosis",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_d_supplement",
+    "t": "osteoporosis",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_d_supplement",
+    "t": "vitamin_d_deficiency",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "bisphosphonate",
+    "t": "osteoporosis",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "bisphosphonate",
+    "t": "fracture_risk",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_k2_supplement",
+    "t": "osteoporosis",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "protein_intake_low",
+    "t": "sarcopenia",
+    "w": 2
+  },
+  {
+    "s": "resistance_training_low",
+    "t": "sarcopenia",
+    "w": 2
+  },
+  {
+    "s": "resistance_training_low",
+    "t": "myostatin",
+    "w": 1
+  },
+  {
+    "s": "myostatin",
+    "t": "muscle_wasting",
+    "w": 2
+  },
+  {
+    "s": "sarcopenia",
+    "t": "grip_strength_low",
+    "w": 3
+  },
+  {
+    "s": "grip_strength_low",
+    "t": "falls_risk",
+    "w": 2
+  },
+  {
+    "s": "sarcopenia",
+    "t": "falls_risk",
+    "w": 2
+  },
+  {
+    "s": "mobility_issues",
+    "t": "falls_risk",
+    "w": 2
+  },
+  {
+    "s": "falls_risk",
+    "t": "fracture_risk",
+    "w": 3
+  },
+  {
+    "s": "protein_supplement",
+    "t": "sarcopenia",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "protein_supplement",
+    "t": "muscle_wasting",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "creatine",
+    "t": "sarcopenia",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "creatine",
+    "t": "muscle_wasting",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "magnesium_deficiency",
+    "t": "muscle_wasting",
+    "w": 1
+  },
+  {
+    "s": "testosterone_replacement",
+    "t": "sarcopenia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "cartilage_degradation",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "cartilage_degradation",
+    "w": 2
+  },
+  {
+    "s": "cartilage_degradation",
+    "t": "osteoarthritis",
+    "w": 3
+  },
+  {
+    "s": "osteoarthritis",
+    "t": "pain",
+    "w": 3
+  },
+  {
+    "s": "osteoarthritis",
+    "t": "mobility_issues",
+    "w": 2
+  },
+  {
+    "s": "glucosamine_chondroitin",
+    "t": "osteoarthritis",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "omega3_supplement",
+    "t": "chronic_inflammation",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "omega3_supplement",
+    "t": "pain",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "omega3_supplement",
+    "t": "triglycerides_elevated",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "collagen_supplement",
+    "t": "pain",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "collagen_supplement",
+    "t": "skin_elasticity",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "dyslipidemia",
+    "t": "ldl_cholesterol",
+    "w": 3
+  },
+  {
+    "s": "dyslipidemia",
+    "t": "hdl_cholesterol_low",
+    "w": 2
+  },
+  {
+    "s": "dyslipidemia",
+    "t": "triglycerides_elevated",
+    "w": 2
+  },
+  {
+    "s": "ldl_cholesterol",
+    "t": "cvd",
+    "w": 3
+  },
+  {
+    "s": "ldl_cholesterol",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "statin",
+    "t": "ldl_cholesterol",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "statin",
+    "t": "cvd",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "sodium_intake_high",
+    "t": "hypertension",
+    "w": 3
+  },
+  {
+    "s": "potassium_deficiency",
+    "t": "hypertension",
+    "w": 2
+  },
+  {
+    "s": "hypertension",
+    "t": "arterial_stiffness",
+    "w": 2,
+    "bi": 1
+  },
+  {
+    "s": "arterial_stiffness",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "ace_inhibitor",
+    "t": "hypertension",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "ace_inhibitor",
+    "t": "raas",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "potassium_supplement",
+    "t": "potassium_deficiency",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "potassium_supplement",
+    "t": "hypertension",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "sns_activation",
+    "t": "arrhythmia",
+    "w": 2
+  },
+  {
+    "s": "hypertension",
+    "t": "arrhythmia",
+    "w": 1
+  },
+  {
+    "s": "arrhythmia",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "b12_deficiency",
+    "t": "homocysteine_elevated",
+    "w": 2
+  },
+  {
+    "s": "homocysteine_elevated",
+    "t": "endothelial",
+    "w": 2
+  },
+  {
+    "s": "homocysteine_elevated",
+    "t": "cvd",
+    "w": 1
+  },
+  {
+    "s": "b12_supplement",
+    "t": "homocysteine_elevated",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "blue_light_exposure",
+    "t": "circadian",
+    "w": 2
+  },
+  {
+    "s": "blue_light_exposure",
+    "t": "sleep_disruption",
+    "w": 1
+  },
+  {
+    "s": "circadian",
+    "t": "sleep_debt",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "sleep_debt",
+    "w": 2
+  },
+  {
+    "s": "sleep_debt",
+    "t": "cortisol",
+    "w": 2
+  },
+  {
+    "s": "sleep_debt",
+    "t": "fatigue",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "ibs",
+    "w": 2
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "sibo",
+    "w": 2
+  },
+  {
+    "s": "sibo",
+    "t": "bloating",
+    "w": 2
+  },
+  {
+    "s": "sibo",
+    "t": "diarrhea",
+    "w": 2
+  },
+  {
+    "s": "ibs",
+    "t": "bloating",
+    "w": 3
+  },
+  {
+    "s": "ibs",
+    "t": "constipation",
+    "w": 2
+  },
+  {
+    "s": "ibs",
+    "t": "diarrhea",
+    "w": 2
+  },
+  {
+    "s": "probiotic_supplement",
+    "t": "gut_dysbiosis",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "probiotic_supplement",
+    "t": "ibs",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "probiotic_supplement",
+    "t": "bloating",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "fiber_intake_low",
+    "t": "gut_dysbiosis",
+    "w": 2
+  },
+  {
+    "s": "fiber_intake_low",
+    "t": "constipation",
+    "w": 2
+  },
+  {
+    "s": "fiber_intake_low",
+    "t": "hyperglycemia",
+    "w": 1
+  },
+  {
+    "s": "fiber_intake_low",
+    "t": "ldl_cholesterol",
+    "w": 1
+  },
+  {
+    "s": "iron_deficiency",
+    "t": "anemia",
+    "w": 3
+  },
+  {
+    "s": "anemia",
+    "t": "fatigue",
+    "w": 3
+  },
+  {
+    "s": "iron_supplement",
+    "t": "iron_deficiency",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "iron_supplement",
+    "t": "anemia",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "iron_supplement",
+    "t": "fatigue",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "multivitamin",
+    "t": "nutrient_deficiency",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "alcohol_intake_high",
+    "t": "liver_fibrosis",
+    "w": 2
+  },
+  {
+    "s": "alcohol_intake_high",
+    "t": "hypertension",
+    "w": 1
+  },
+  {
+    "s": "nafld",
+    "t": "liver_fibrosis",
+    "w": 2
+  },
+  {
+    "s": "nafld",
+    "t": "alt_elevated",
+    "w": 3
+  },
+  {
+    "s": "liver_fibrosis",
+    "t": "cirrhosis",
+    "w": 3
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "hba1c_elevated",
+    "w": 3
+  },
+  {
+    "s": "hba1c_elevated",
+    "t": "t2d",
+    "w": 2
+  },
+  {
+    "s": "bariatric_surgery",
+    "t": "obesity",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "bariatric_surgery",
+    "t": "t2d",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "bariatric_surgery",
+    "t": "telogen_effluvium",
+    "w": 1
+  },
+  {
+    "s": "thyroid_hormone_replacement",
+    "t": "thyroid",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "thyroid_hormone_replacement",
+    "t": "fatigue",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "testosterone_replacement",
+    "t": "sex_hormones",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "zinc_deficiency",
+    "t": "immune_dysfunction",
+    "w": 1
+  },
+  {
+    "s": "zinc_deficiency",
+    "t": "thinning_hair",
+    "w": 1
+  },
+  {
+    "s": "calcium_supplement",
+    "t": "bone_density_loss",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "protein_intake_low",
+    "t": "muscle_wasting",
+    "w": 2
+  },
+  {
+    "s": "protein_intake_low",
+    "t": "osteopenia",
+    "w": 1
+  },
+  {
+    "s": "glucosamine_chondroitin",
+    "t": "pain",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "hdl_cholesterol_low",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "sodium_intake_high",
+    "t": "gut_dysbiosis",
+    "w": 1
+  },
+  {
+    "s": "alt_elevated",
+    "t": "liver_fibrosis",
+    "w": 2
+  },
+  {
+    "s": "b12_supplement",
+    "t": "b12_deficiency",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "b12_supplement",
+    "t": "fatigue",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "multivitamin",
+    "t": "fatigue",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_k2_supplement",
+    "t": "arterial_stiffness",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "setmelanotide",
+    "t": "injection_site",
+    "w": 1
+  },
+  {
+    "s": "loperamide",
+    "t": "constipation",
+    "w": 1
+  },
+  {
+    "s": "famotidine",
+    "t": "headache",
+    "w": 1
+  },
+  {
+    "s": "retinol_otc",
+    "t": "skin_irritation",
+    "w": 1
+  },
+  {
+    "s": "melatonin_otc",
+    "t": "fatigue",
+    "w": 1
+  },
+  {
+    "s": "adhesive_bandage",
+    "t": "skin_irritation",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "headache",
+    "w": 2
+  },
+  {
+    "s": "chronic_stress",
+    "t": "headache",
+    "w": 2
+  },
+  {
+    "s": "headache",
+    "t": "brain_fog",
+    "w": 1
+  },
+  {
+    "s": "bariatric_surgery",
+    "t": "ghrelin",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "igf1",
+    "t": "sarcopenia",
+    "w": 2
+  },
+  {
+    "s": "sedentary",
+    "t": "igf1",
+    "w": 1
+  },
+  {
+    "s": "hepatic_lipogenesis",
+    "t": "ceramide",
+    "w": 2
+  },
+  {
+    "s": "iron_overload",
+    "t": "liver_fibrosis",
+    "w": 2
+  },
+  {
+    "s": "iron_overload",
+    "t": "t2d",
+    "w": 1
+  },
+  {
+    "s": "hypercoag",
+    "t": "pad",
+    "w": 2
+  },
+  {
+    "s": "heart_failure",
+    "t": "fatigue",
+    "w": 2
+  },
+  {
+    "s": "oral_hygiene_poor",
+    "t": "halitosis",
+    "w": 2
+  },
+  {
+    "s": "linoleic_acid",
+    "t": "adipose_dysfunction",
+    "w": 1
+  },
+  {
+    "s": "tirzepatide",
+    "t": "thyroid_tumor_risk",
+    "w": 2
+  },
+  {
+    "s": "calcium_supplement",
+    "t": "osteopenia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_d_supplement",
+    "t": "osteopenia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "statin",
+    "t": "pain",
+    "w": 1
+  },
+  {
+    "s": "resistance_training_low",
+    "t": "osteopenia",
+    "w": 1
+  },
+  {
+    "s": "triglycerides_elevated",
+    "t": "cvd",
+    "w": 2
+  },
+  {
+    "s": "orlistat",
+    "t": "nutrient_deficiency",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "green_tea_egcg",
+    "t": "alt_elevated",
+    "w": 1
+  },
+  {
+    "s": "setmelanotide",
+    "t": "food_addiction",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "acetaminophen",
+    "t": "headache",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "loperamide",
+    "t": "ibs",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "famotidine",
+    "t": "bloating",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "antiseptic_mouthwash",
+    "t": "oral_dysbiosis",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "minoxidil_otc",
+    "t": "skin_irritation",
+    "w": 1
+  },
+  {
+    "s": "melatonin_otc",
+    "t": "circadian",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "bisphosphonate",
+    "t": "gi_distress_met",
+    "w": 1
+  },
+  {
+    "s": "myostatin",
+    "t": "sarcopenia",
+    "w": 2
+  },
+  {
+    "s": "protein_intake_low",
+    "t": "grip_strength_low",
+    "w": 1
+  },
+  {
+    "s": "protein_supplement",
+    "t": "grip_strength_low",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "creatine",
+    "t": "grip_strength_low",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "glucosamine_chondroitin",
+    "t": "mobility_issues",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "collagen_supplement",
+    "t": "osteoarthritis",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "statin",
+    "t": "hdl_cholesterol_low",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "sodium_intake_high",
+    "t": "ckd_early",
+    "w": 1
+  },
+  {
+    "s": "potassium_deficiency",
+    "t": "arrhythmia",
+    "w": 2
+  },
+  {
+    "s": "ace_inhibitor",
+    "t": "heart_failure",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "potassium_supplement",
+    "t": "arrhythmia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "blue_light_exposure",
+    "t": "insomnia",
+    "w": 1
+  },
+  {
+    "s": "iron_deficiency",
+    "t": "thinning_hair",
+    "w": 1
+  },
+  {
+    "s": "alcohol_intake_high",
+    "t": "gut_dysbiosis",
+    "w": 1
+  },
+  {
+    "s": "alcohol_intake_high",
+    "t": "alt_elevated",
+    "w": 2
+  },
+  {
+    "s": "hba1c_elevated",
+    "t": "retinopathy",
+    "w": 2
+  },
+  {
+    "s": "thyroid_hormone_replacement",
+    "t": "mitochondrial",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "testosterone_replacement",
+    "t": "hypercoag",
+    "w": 1
+  },
+  {
+    "s": "vitamin_k2_supplement",
+    "t": "fracture_risk",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "multivitamin",
+    "t": "immune_dysfunction",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "magnesium_deficiency",
+    "t": "insomnia",
+    "w": 1
+  },
+  {
+    "s": "zinc_deficiency",
+    "t": "gut_dysbiosis",
+    "w": 1
+  },
+  {
+    "s": "trans_fat_intake",
+    "t": "nfkb_activation",
+    "w": 2
+  },
+  {
+    "s": "trans_fat_intake",
+    "t": "crp_elevated",
+    "w": 2
+  },
+  {
+    "s": "upf",
+    "t": "nlrp3_inflammasome",
+    "w": 1
+  },
+  {
+    "s": "visceral_fat",
+    "t": "nlrp3_inflammasome",
+    "w": 2
+  },
+  {
+    "s": "polyphenol_intake_low",
+    "t": "oxidative_stress",
+    "w": 1
+  },
+  {
+    "s": "polyphenol_intake_low",
+    "t": "chronic_inflammation",
+    "w": 1
+  },
+  {
+    "s": "nlrp3_inflammasome",
+    "t": "chronic_inflammation",
+    "w": 3
+  },
+  {
+    "s": "nfkb_activation",
+    "t": "chronic_inflammation",
+    "w": 3
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "nfkb_activation",
+    "w": 2
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "crp_elevated",
+    "w": 3
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "il6_elevated",
+    "w": 3
+  },
+  {
+    "s": "il6_elevated",
+    "t": "crp_elevated",
+    "w": 3
+  },
+  {
+    "s": "nlrp3_inflammasome",
+    "t": "insulin_resistance",
+    "w": 1
+  },
+  {
+    "s": "edema",
+    "t": "arterial_stiffness",
+    "w": 1
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "edema",
+    "w": 1
+  },
+  {
+    "s": "heart_failure",
+    "t": "edema",
+    "w": 2
+  },
+  {
+    "s": "ckd_early",
+    "t": "edema",
+    "w": 1
+  },
+  {
+    "s": "curcumin",
+    "t": "crp_elevated",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "curcumin",
+    "t": "il6_elevated",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "curcumin",
+    "t": "chronic_inflammation",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "quercetin",
+    "t": "chronic_inflammation",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "quercetin",
+    "t": "oxidative_stress",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "low_dose_aspirin",
+    "t": "crp_elevated",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "low_dose_aspirin",
+    "t": "cvd",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "corticosteroid",
+    "t": "chronic_inflammation",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "corticosteroid",
+    "t": "hyperglycemia",
+    "w": 1
+  },
+  {
+    "s": "corticosteroid",
+    "t": "obesity",
+    "w": 1
+  },
+  {
+    "s": "corticosteroid",
+    "t": "osteoporosis",
+    "w": 1
+  },
+  {
+    "s": "corticosteroid",
+    "t": "immune_dysfunction",
+    "w": 1
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "acanthosis_nigricans",
+    "w": 3
+  },
+  {
+    "s": "hyperinsulinemia",
+    "t": "acanthosis_nigricans",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "acanthosis_nigricans",
+    "w": 1
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "skin_tags",
+    "w": 2
+  },
+  {
+    "s": "obesity",
+    "t": "skin_tags",
+    "w": 1
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "sex_hormones",
+    "w": 2
+  },
+  {
+    "s": "sex_hormones",
+    "t": "acne",
+    "w": 2
+  },
+  {
+    "s": "sex_hormones",
+    "t": "hirsutism",
+    "w": 2
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "acne",
+    "w": 1
+  },
+  {
+    "s": "oxidative_stress",
+    "t": "premature_greying",
+    "w": 3
+  },
+  {
+    "s": "oxidative_stress",
+    "t": "thinning_hair",
+    "w": 1
+  },
+  {
+    "s": "chronic_stress",
+    "t": "premature_greying",
+    "w": 1
+  },
+  {
+    "s": "thyroid",
+    "t": "premature_greying",
+    "w": 1
+  },
+  {
+    "s": "b12_deficiency",
+    "t": "premature_greying",
+    "w": 1
+  },
+  {
+    "s": "hyperglycemia",
+    "t": "delayed_wound_healing",
+    "w": 2
+  },
+  {
+    "s": "ages",
+    "t": "delayed_wound_healing",
+    "w": 1
+  },
+  {
+    "s": "delayed_wound_healing",
+    "t": "injection_site",
+    "w": 1
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "hirsutism",
+    "w": 1
+  },
+  {
+    "s": "sex_hormones",
+    "t": "skin_sagging",
+    "w": 3
+  },
+  {
+    "s": "ages",
+    "t": "skin_sagging",
+    "w": 2
+  },
+  {
+    "s": "smoking",
+    "t": "skin_elasticity",
+    "w": 2
+  },
+  {
+    "s": "smoking",
+    "t": "hyperpigmentation",
+    "w": 1
+  },
+  {
+    "s": "chronic_inflammation",
+    "t": "hyperpigmentation",
+    "w": 2
+  },
+  {
+    "s": "oxidative_stress",
+    "t": "hyperpigmentation",
+    "w": 1
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "hyperpigmentation",
+    "w": 1
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "skin_dullness",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "skin_dullness",
+    "w": 1
+  },
+  {
+    "s": "dehydration",
+    "t": "skin_dullness",
+    "w": 1
+  },
+  {
+    "s": "retinol_otc",
+    "t": "skin_sagging",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "retinol_otc",
+    "t": "hyperpigmentation",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "collagen_supplement",
+    "t": "skin_sagging",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_c_supplement",
+    "t": "hyperpigmentation",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_c_supplement",
+    "t": "skin_sagging",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "vitamin_c_supplement",
+    "t": "skin_dullness",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "genetic",
+    "t": "sult1a1_activity",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "minoxidil_otc",
+    "t": "sult1a1_activity",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "sult1a1_activity",
+    "t": "thinning_hair",
+    "w": 3
+  },
+  {
+    "s": "sult1a1_activity",
+    "t": "telogen_effluvium",
+    "w": 1
+  },
+  {
+    "s": "semaglutide",
+    "t": "metabolic_adaptation",
+    "w": 2
+  },
+  {
+    "s": "tirzepatide",
+    "t": "metabolic_adaptation",
+    "w": 2
+  },
+  {
+    "s": "liraglutide",
+    "t": "metabolic_adaptation",
+    "w": 1
+  },
+  {
+    "s": "metabolic_adaptation",
+    "t": "weight_set_point",
+    "w": 2
+  },
+  {
+    "s": "metabolic_adaptation",
+    "t": "fatigue",
+    "w": 1
+  },
+  {
+    "s": "sedentary",
+    "t": "brown_adipose_low",
+    "w": 1
+  },
+  {
+    "s": "sedentary",
+    "t": "neat_reduced",
+    "w": 3
+  },
+  {
+    "s": "neat_reduced",
+    "t": "obesity",
+    "w": 2
+  },
+  {
+    "s": "brown_adipose_low",
+    "t": "visceral_fat",
+    "w": 1
+  },
+  {
+    "s": "obesity",
+    "t": "pyy_impairment",
+    "w": 2
+  },
+  {
+    "s": "bariatric_surgery",
+    "t": "pyy_impairment",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "pyy_impairment",
+    "t": "food_addiction",
+    "w": 1
+  },
+  {
+    "s": "chronic_stress",
+    "t": "hedonic_eating",
+    "w": 2
+  },
+  {
+    "s": "upf",
+    "t": "hedonic_eating",
+    "w": 2
+  },
+  {
+    "s": "hedonic_eating",
+    "t": "caloric_surplus",
+    "w": 2
+  },
+  {
+    "s": "leptin_resistance",
+    "t": "weight_set_point",
+    "w": 2
+  },
+  {
+    "s": "weight_set_point",
+    "t": "obesity",
+    "w": 3
+  },
+  {
+    "s": "brown_adipose_low",
+    "t": "metabolic_adaptation",
+    "w": 1
+  },
+  {
+    "s": "neat_reduced",
+    "t": "metabolic_adaptation",
+    "w": 2
+  },
+  {
+    "s": "insulin_resistance",
+    "t": "glucagon_dysregulation",
+    "w": 2
+  },
+  {
+    "s": "glucagon_dysregulation",
+    "t": "hyperglycemia",
+    "w": 3
+  },
+  {
+    "s": "semaglutide",
+    "t": "glucagon_dysregulation",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "glucagon_dysregulation",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "obesity",
+    "t": "fgf21_resistance",
+    "w": 2
+  },
+  {
+    "s": "fructose",
+    "t": "fgf21_resistance",
+    "w": 2
+  },
+  {
+    "s": "fgf21_resistance",
+    "t": "insulin_resistance",
+    "w": 1
+  },
+  {
+    "s": "fgf21_resistance",
+    "t": "food_addiction",
+    "w": 1
+  },
+  {
+    "s": "upf",
+    "t": "dopamine_dysregulation",
+    "w": 3
+  },
+  {
+    "s": "chronic_stress",
+    "t": "dopamine_dysregulation",
+    "w": 1
+  },
+  {
+    "s": "dopamine_dysregulation",
+    "t": "hedonic_eating",
+    "w": 3
+  },
+  {
+    "s": "dopamine_dysregulation",
+    "t": "food_addiction",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "low_testosterone",
+    "w": 2
+  },
+  {
+    "s": "sleep_disruption",
+    "t": "low_testosterone",
+    "w": 1
+  },
+  {
+    "s": "low_testosterone",
+    "t": "sarcopenia",
+    "w": 2
+  },
+  {
+    "s": "low_testosterone",
+    "t": "visceral_fat",
+    "w": 1
+  },
+  {
+    "s": "low_testosterone",
+    "t": "depression",
+    "w": 1
+  },
+  {
+    "s": "testosterone_replacement",
+    "t": "low_testosterone",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "gut_dysbiosis",
+    "t": "serotonin_dysregulation",
+    "w": 2
+  },
+  {
+    "s": "serotonin_dysregulation",
+    "t": "mood_instability",
+    "w": 2
+  },
+  {
+    "s": "serotonin_dysregulation",
+    "t": "depression",
+    "w": 1
+  },
+  {
+    "s": "serotonin_dysregulation",
+    "t": "food_addiction",
+    "w": 1
+  },
+  {
+    "s": "retatrutide",
+    "t": "obesity",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "retatrutide",
+    "t": "visceral_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "retatrutide",
+    "t": "pain",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "retatrutide",
+    "t": "crp_elevated",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "orforglipron",
+    "t": "obesity",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "orforglipron",
+    "t": "t2d",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "cagrilintide_semaglutide",
+    "t": "obesity",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "cagrilintide_semaglutide",
+    "t": "hedonic_eating",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "bimagrumab",
+    "t": "muscle_wasting",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "bimagrumab",
+    "t": "myostatin",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "bimagrumab",
+    "t": "sarcopenia",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "orforglipron",
+    "t": "nausea_vomiting",
+    "w": 2
+  },
+  {
+    "s": "cagrilintide_semaglutide",
+    "t": "nausea_vomiting",
+    "w": 2
+  },
+  {
+    "s": "semaglutide",
+    "t": "area_postrema_activation",
+    "w": 2
+  },
+  {
+    "s": "tirzepatide",
+    "t": "area_postrema_activation",
+    "w": 2
+  },
+  {
+    "s": "liraglutide",
+    "t": "area_postrema_activation",
+    "w": 1
+  },
+  {
+    "s": "area_postrema_activation",
+    "t": "nausea_vomiting",
+    "w": 3
+  },
+  {
+    "s": "semaglutide",
+    "t": "gastric_emptying_delayed",
+    "w": 3
+  },
+  {
+    "s": "tirzepatide",
+    "t": "gastric_emptying_delayed",
+    "w": 3
+  },
+  {
+    "s": "liraglutide",
+    "t": "gastric_emptying_delayed",
+    "w": 2
+  },
+  {
+    "s": "gastric_emptying_delayed",
+    "t": "nausea_vomiting",
+    "w": 2
+  },
+  {
+    "s": "gastric_emptying_delayed",
+    "t": "gastroparesis_rx",
+    "w": 3
+  },
+  {
+    "s": "gastric_emptying_delayed",
+    "t": "bloating",
+    "w": 1
+  },
+  {
+    "s": "semaglutide",
+    "t": "rapid_weight_loss",
+    "w": 2
+  },
+  {
+    "s": "tirzepatide",
+    "t": "rapid_weight_loss",
+    "w": 2
+  },
+  {
+    "s": "liraglutide",
+    "t": "rapid_weight_loss",
+    "w": 1
+  },
+  {
+    "s": "rapid_weight_loss",
+    "t": "bile_supersaturation",
+    "w": 3
+  },
+  {
+    "s": "rapid_weight_loss",
+    "t": "muscle_wasting",
+    "w": 2
+  },
+  {
+    "s": "rapid_weight_loss",
+    "t": "telogen_effluvium",
+    "w": 1
+  },
+  {
+    "s": "bile_supersaturation",
+    "t": "gallbladder_rx",
+    "w": 3
+  },
+  {
+    "s": "semaglutide",
+    "t": "gallbladder_motility_reduced",
+    "w": 1
+  },
+  {
+    "s": "tirzepatide",
+    "t": "gallbladder_motility_reduced",
+    "w": 1
+  },
+  {
+    "s": "gallbladder_motility_reduced",
+    "t": "gallbladder_rx",
+    "w": 2
+  },
+  {
+    "s": "bile_supersaturation",
+    "t": "pancreatitis_risk",
+    "w": 1
+  }
+]

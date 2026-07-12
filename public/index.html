@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metabolic Health — Interrelationship Map</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#eef0f3;color:#26262e;font-family:'JetBrains Mono','SF Mono',monospace;overflow:hidden;width:100vw;height:100vh}
+#canvas{width:100%;height:100%;display:block}
+#title{position:absolute;top:12px;left:20px;pointer-events:none;z-index:10}
+#edge-toggle-panel{position:absolute;top:12px;right:14px;z-index:11;background:#ffffff;border:1px solid #dcdde3;border-radius:6px;padding:7px 5px 6px;width:175px}
+.et-master{display:flex;align-items:center;gap:7px;cursor:pointer;user-select:none;padding:2px 5px 7px;border-bottom:1px solid #e8e9ee;margin-bottom:5px;transition:all .15s;position:relative}
+.et-master:hover .et-master-label{color:#17171d}
+.et-master-dot{width:10px;height:10px;border-radius:50%;background:#34343d;flex-shrink:0;transition:all .2s;box-shadow:0 0 5px rgba(52,52,61,.5)}
+.et-master.off .et-master-dot{background:#c4c5ce;box-shadow:none}
+.et-master-label{font-size:10px;font-weight:700;color:#34343d;letter-spacing:1.2px;flex:1;transition:all .15s}
+.et-master.off .et-master-label{color:#a8a8b2}
+.et-row{display:flex;align-items:center;gap:7px;padding:4px 5px;border-radius:4px;cursor:pointer;user-select:none;transition:all .15s;position:relative}
+.et-row:hover{background:#f4f5f8}
+.et-row .et-swatch{width:18px;height:3px;border-radius:2px;flex-shrink:0;transition:all .15s}
+.et-row .et-row-label{font-size:9.5px;color:#34343d;flex:1;letter-spacing:.2px;transition:all .15s}
+.et-row.off .et-row-label{color:#a8a8b2}
+.et-row.off .et-swatch{opacity:.25}
+.et-row .et-row-dot{font-size:9px;color:#34343d;transition:all .15s}
+.et-row.off .et-row-dot{color:#c4c5ce}
+#title h1{font-size:17px;font-weight:700;letter-spacing:2px;color:#17171d}
+#title .sub{font-size:11px;color:#74747e;margin-top:2px;letter-spacing:1px}
+#title .hint{font-size:9.5px;color:#9a9aa4;margin-top:5px;max-width:260px;line-height:1.4}
+#legend{display:flex;flex-direction:column;gap:1px}
+#legend::-webkit-scrollbar{width:3px}
+#legend::-webkit-scrollbar-thumb{background:#c6c7d0;border-radius:2px}
+.legend-item{display:flex;align-items:center;gap:6px;cursor:pointer;padding:2px 7px;border-radius:3px;border:1px solid transparent;transition:all .2s;user-select:none}
+.legend-item:hover{background:rgba(0,0,0,.045)}
+.legend-dot{width:9px;height:9px;border-radius:50%;transition:all .2s;flex-shrink:0}
+.legend-shape{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
+.legend-label{font-size:9.5px;color:#5c5c66;letter-spacing:.3px;transition:all .2s}
+.legend-item.hidden .legend-dot{opacity:.15}
+.legend-item.hidden .legend-shape{opacity:.15}
+.legend-item.hidden .legend-label{color:#9a9aa4;text-decoration:line-through}
+.legend-sep{height:1px;background:#e8e9ee;margin:3px 7px}
+.legend-header{font-size:10px;letter-spacing:1px;padding:6px 9px;font-weight:600;cursor:pointer;user-select:none;border-radius:4px;border:1px solid transparent;transition:all .2s;display:flex;align-items:center;gap:4px;margin:2px 0}
+.legend-header:hover{background:rgba(0,0,0,.045);border-color:rgba(0,0,0,.09)}
+.legend-header.off{opacity:.35}
+.legend-header .hdr-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;transition:all .2s}
+.legend-header .hdr-label{flex:1;display:flex;flex-direction:column;gap:1px;min-width:0}
+.legend-header .hdr-innov{font-size:8.5px;font-weight:500;letter-spacing:.3px;opacity:.68;text-transform:none;white-space:normal}
+.legend-header.off .hdr-innov{opacity:.35}
+.legend-header .hdr-toggle{font-size:11px;opacity:.5;transition:all .2s;flex-shrink:0;margin-right:2px}
+.legend-header.off .hdr-dot{opacity:.2}
+.legend-header.off .hdr-toggle{opacity:.3}
+.legend-header.sub{margin-left:14px;padding:4px 9px;font-size:9px;font-weight:500;letter-spacing:.6px;opacity:.92}
+.legend-header .hdr-shape{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
+.legend-header.off .hdr-shape{opacity:.3}
+#degree-legend{position:absolute;bottom:48px;left:18px;z-index:10;display:none;flex-direction:column;gap:2px;align-items:flex-start}
+.degree-item{display:flex;align-items:center;gap:7px;padding:2px 7px}
+.degree-ring{width:12px;height:12px;border-radius:50%;border:2px solid}
+.degree-label{font-size:8.5px;color:#6b6b75}
+#controls{position:absolute;top:78px;left:18px;z-index:10;display:flex;flex-direction:column;gap:5px;width:252px}
+.control-group{background:#ffffff;border:1px solid #dcdde3;border-radius:6px;padding:7px 10px;position:relative}
+.control-group-title{font-size:10px;font-weight:600;color:#74747e;letter-spacing:1px;margin-bottom:5px;text-transform:uppercase;display:flex;align-items:center}
+#platform-tray-toggle{margin-left:auto;width:16px;height:16px;border-radius:3px;background:#e8e9ee;border:1px solid #ced0d9;color:#62626c;font-size:12px;line-height:14px;text-align:center;cursor:pointer;user-select:none;flex-shrink:0;transition:all .15s;text-transform:none;letter-spacing:0}
+#platform-tray-toggle:hover{color:#17171d;border-color:#85858f;background:#d7d8e0}
+#platform-tray-body{overflow:hidden;transition:max-height .25s ease,opacity .2s ease;max-height:900px;opacity:1}
+#physics-tray-toggle{margin-left:auto;width:16px;height:16px;border-radius:3px;background:#e8e9ee;border:1px solid #ced0d9;color:#5c5c66;font-size:12px;line-height:14px;text-align:center;cursor:pointer;user-select:none;flex-shrink:0;transition:all .15s;text-transform:none;letter-spacing:0}
+#physics-tray-toggle:hover{color:#17171d;border-color:#9a9aa4;background:#dcdde3}
+#physics-tray-body{overflow:hidden;transition:max-height .25s ease,opacity .2s ease;max-height:500px;opacity:1}
+#physics-tray-body.collapsed{max-height:0;opacity:0;margin:0}
+.phys-row{margin:6px 0}
+.phys-label{display:flex;justify-content:space-between;align-items:center;font-size:9.5px;color:#5c5c66;margin-bottom:2px;letter-spacing:.2px}
+.phys-val{color:#34343d;font-weight:600;font-variant-numeric:tabular-nums}
+.phys-slider{width:100%;height:3px;-webkit-appearance:none;appearance:none;background:#ced0d9;border-radius:2px;outline:none;cursor:pointer;accent-color:#6A40D4}
+.phys-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:12px;height:12px;border-radius:50%;background:#6A40D4;cursor:pointer;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.phys-slider::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#6A40D4;cursor:pointer;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+#physics-reset-btn{margin-top:8px;padding:4px 0;font-size:9px;text-align:center;cursor:pointer;border-radius:4px;border:1px solid #ced0d9;background:#f4f5f8;color:#74747e;letter-spacing:.5px;transition:all .15s;user-select:none}
+#physics-reset-btn:hover{background:#e8e9ee;color:#34343d}
+#platform-tray-body.collapsed{max-height:0;opacity:0;margin:0}
+.search-input{background:#f4f5f8;border:1px solid #ced0d9;border-radius:4px;color:#34343d;font-family:inherit;font-size:11px;padding:5px 8px;width:100%;outline:none}
+.search-input:focus{border-color:#85858f}
+.search-input::placeholder{color:#a8a8b2}
+.search-dropdown{background:#ffffff;border:1px solid #ced0d9;border-top:none;border-radius:0 0 4px 4px;max-height:130px;overflow-y:auto;display:none;position:absolute;left:10px;right:10px;z-index:20}
+.search-dropdown-item{padding:4px 8px;font-size:9.5px;color:#5c5c66;cursor:pointer}
+.search-dropdown-item:hover{background:#e8e9ee;color:#17171d}
+.depth-row{display:flex;align-items:center;gap:6px;margin-top:4px}
+.depth-row label{font-size:9.5px;color:#74747e;white-space:nowrap}
+.depth-row input[type=range]{flex:1;accent-color:#E85D04;height:3px;cursor:pointer}
+.depth-value{font-size:12px;color:#E85D04;font-weight:600;min-width:14px;text-align:center}
+.direction-toggle{display:flex;gap:0;margin-top:4px;border-radius:4px;overflow:hidden;border:1px solid #ced0d9}
+.direction-btn{flex:1;padding:3px 0;font-size:9.5px;text-align:center;cursor:pointer;background:#f4f5f8;color:#85858f;border:none;font-family:inherit;transition:all .15s}
+.direction-btn.active{background:#e2e3ea;color:#34343d}
+.valence-toggle{display:flex;gap:0;margin-top:5px;border-radius:4px;overflow:hidden;border:1px solid #ced0d9;position:relative}
+.valence-btn{flex:1;padding:3px 0;font-size:9.5px;text-align:center;cursor:pointer;background:#f4f5f8;color:#85858f;border:none;font-family:inherit;transition:all .15s}
+.valence-btn[data-val="all"].active{background:#e2e3ea;color:#34343d}
+.valence-btn[data-val="pos"].active{background:#dcf0e2;color:#2f6b45}
+.valence-btn[data-val="neg"].active{background:#f7dcda;color:#8f3630}
+.territory-toggles{display:flex;gap:4px;margin-bottom:2px}
+.territory-btn{flex:1;padding:5px 0;font-size:9.5px;text-align:center;cursor:pointer;border-radius:4px;border:1px solid;font-family:inherit;font-weight:600;letter-spacing:.5px;transition:all .2s}
+.territory-btn.on{opacity:1}.territory-btn.off{opacity:.3}
+.platform-grid{display:flex;flex-direction:column;gap:3px}
+.platform-block{margin-bottom:9px}
+.platform-block:last-of-type{margin-bottom:0}
+.vertical-grid{display:flex;flex-direction:column;gap:2px;margin-top:3px;margin-left:12px;padding-left:7px;border-left:1px solid #dcdde3}
+.platform-btn{font-size:9.5px;padding:4px 7px;border-radius:4px;cursor:pointer;user-select:none;color:#5c5c66;background:#f4f5f8;border:1px solid #ced0d9;letter-spacing:.2px;transition:all .15s;position:relative;padding-left:16px}
+.platform-btn.platform-main{font-weight:600;font-size:9.5px}
+.platform-btn.platform-vert{font-size:8.5px;padding:3px 6px 3px 14px;font-weight:400;opacity:.92}
+.platform-btn::before{content:'';position:absolute;left:7px;top:50%;transform:translateY(-50%);width:7px;height:7px;border-radius:50%;background:var(--pf-color);opacity:.5;transition:all .15s}
+.platform-btn.platform-vert::before{width:5px;height:5px;left:6px}
+.platform-btn:hover{border-color:#9a9aa4;color:#34343d}
+.platform-btn.on{color:#17171d;border-color:var(--pf-color);background:color-mix(in srgb, var(--pf-color) 14%, #f4f5f8)}
+.platform-btn.on::before{opacity:1;box-shadow:0 0 6px var(--pf-color)}
+#platform-clear{font-size:9px;color:#85858f;cursor:pointer;margin-top:6px;text-decoration:underline;display:inline-block}
+#platform-clear:hover{color:#5c5c66}
+
+.tooltip-trigger{position:relative}
+.tooltip-trigger .tip{display:none;position:absolute;left:0;top:calc(100% + 4px);background:#e8e9ee;border:1px solid #ced0d9;border-radius:5px;padding:7px 10px;font-size:9.5px;color:#5c5c66;line-height:1.5;width:230px;max-width:calc(100vw - 24px);z-index:30;pointer-events:none;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.tip-icon:hover + .tip{display:block}
+.tooltip-trigger .tip-icon{display:inline-block;width:13px;height:13px;border-radius:50%;border:1px solid #c6c7d0;color:#85858f;font-size:10px;text-align:center;line-height:13px;cursor:help;margin-left:6px;flex-shrink:0}
+.tooltip-trigger:hover .tip-icon{border-color:#74747e;color:#5c5c66}
+#reset-btn:hover{color:#34343d;border-color:#85858f;background:#e2e3ea}
+#path-result{margin-top:6px;display:none;max-height:30vh;overflow-y:auto}
+#path-result::-webkit-scrollbar{width:3px}
+#path-result::-webkit-scrollbar-thumb{background:#c6c7d0;border-radius:2px}
+.path-label{font-size:10px;color:#3A86FF;font-weight:600;margin-bottom:4px}
+.path-hop{margin-bottom:6px}
+.path-hop-header{display:flex;align-items:center;gap:0;margin-bottom:1px;flex-wrap:wrap}
+.path-hop-from,.path-hop-to{color:#17171d;font-size:10px;font-weight:600}
+.path-hop-arrow{color:#3A86FF;margin:0 4px;font-size:10px}
+.path-hop-cite{font-size:8.5px;color:#85858f;line-height:1.4;margin-top:1px;padding-left:6px;border-left:2px solid #dcdde3;margin-left:2px}
+.path-hop-cite a{color:#2f5f9e;text-decoration:none}
+.path-hop-cite a:hover{text-decoration:underline;color:#1e4470}
+#show-all-routes-btn{font-size:9px;text-align:center;cursor:pointer;padding:4px 0;margin-bottom:6px;border-radius:4px;border:1px solid #ced0d9;background:#f4f5f8;color:#5c5c66;letter-spacing:.3px;transition:all .15s;user-select:none}
+#show-all-routes-btn:hover{background:#e8e9ee;color:#34343d;border-color:#9a9aa4}
+#show-all-routes-btn.active{background:#3A86FF14;border-color:#3A86FF88;color:#3A86FF;font-weight:600}
+#path-clear{font-size:9px;color:#85858f;cursor:pointer;margin-top:4px;text-decoration:underline;display:inline-block}
+#path-clear:hover{color:#5c5c66}
+#path-swap{position:absolute;right:5px;top:13px;width:18px;height:18px;border-radius:50%;background:#e8e9ee;border:1px solid #ced0d9;color:#6b6b75;font-size:11px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .15s;user-select:none;z-index:5}
+#path-swap:hover{color:#17171d;border-color:#85858f;background:#d7d8e0}
+#info-panel{position:absolute;bottom:12px;right:18px;z-index:10;background:#ffffff;border-radius:6px;padding:9px 13px;max-width:380px;max-height:42vh;overflow-y:auto;color:#34343d;display:none}
+#info-panel::-webkit-scrollbar{width:3px}
+#info-panel::-webkit-scrollbar-thumb{background:#c6c7d0;border-radius:2px}
+#info-panel.collapsed{max-height:none;overflow:visible;padding-bottom:9px}
+#info-panel.collapsed #info-body{display:none}
+.node-title{display:flex;align-items:center;gap:6px;margin-bottom:5px}
+.node-title .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.node-title span{font-size:13px;font-weight:700;color:#17171d}
+#info-collapse-btn{margin-left:auto;width:16px;height:16px;border-radius:3px;background:#e8e9ee;border:1px solid #ced0d9;color:#62626c;font-size:12px;line-height:14px;text-align:center;cursor:pointer;user-select:none;flex-shrink:0;transition:all .15s}
+#info-collapse-btn:hover{color:#17171d;border-color:#85858f;background:#d7d8e0}
+.meta{font-size:8.5px;color:#6b6b75;margin-bottom:5px}
+.node-def{font-size:10px;line-height:1.5;color:#34343d;background:#f4f5f8;border-left:2px solid #ced0d9;padding:6px 9px;margin-bottom:8px;border-radius:0 4px 4px 0}
+.section-label{font-size:9.5px;font-weight:600;margin-bottom:2px}
+.edge-item{font-size:8.5px;color:#62626c;padding:1px 0}
+.edge-section{margin-bottom:5px}
+.lit-section{margin-top:2px;padding-top:5px;border-top:1px solid #e8e9ee}
+.lit-item{margin-bottom:6px;padding-bottom:5px;border-bottom:1px solid #e6e6eb}
+.lit-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.lit-edge{font-size:9.5px;color:#34343d;font-weight:600;margin-bottom:1px}
+.lit-cite{font-size:8.5px;color:#62626c;line-height:1.4}
+.lit-cite em{color:#5c5c66;font-style:italic}
+.lit-cite a{color:#2f5f9e;text-decoration:none}
+.lit-cite a:hover{text-decoration:underline;color:#1e4470}
+#stats{display:none}
+#node-hover-tip{display:none;position:fixed;z-index:60;background:#ffffff;border:1px solid #ced0d9;border-radius:5px;padding:6px 10px;font-size:10px;color:#26262e;font-weight:600;box-shadow:0 6px 16px rgba(0,0,0,.18);pointer-events:none;max-width:220px;line-height:1.4}
+#hover-toggle-btn{position:absolute;bottom:12px;left:18px;z-index:10;background:#ffffff;border:1px solid #dcdde3;border-radius:6px;padding:6px 10px;display:flex;align-items:center;gap:7px;cursor:pointer;user-select:none;font-size:9.5px;color:#5c5c66;transition:all .15s}
+#hover-toggle-btn:hover{border-color:#9a9aa4;color:#34343d}
+#hover-toggle-btn .hb-dot{width:9px;height:9px;border-radius:50%;background:#4cae6e;flex-shrink:0;transition:all .2s;box-shadow:0 0 5px rgba(76,174,110,.5)}
+#hover-toggle-btn.off .hb-dot{background:#c4c5ce;box-shadow:none}
+#hover-toggle-btn.off{color:#a8a8b2}
+</style></head><body>
+<div id="title"><h1>METABOLIC HEALTH</h1><div class="sub">INTEGRATED ROOT CAUSE & INTERRELATIONSHIP MAP</div><div class="hint" id="hint-text"></div></div>
+<div id="edge-toggle-panel">
+  <div class="et-master tooltip-trigger" id="et-master" onclick="if(event.target.closest('.tip-icon'))return;toggleEdgeMaster()">
+    <span class="et-master-dot" id="et-master-dot"></span>
+    <span class="et-master-label">EDGES</span>
+    <span class="tip-icon">?</span>
+    <div class="tip" style="right:0;left:auto;top:calc(100% + 2px);width:185px">Controls which relationships are drawn between nodes. Every edge is colored by valence — Positive (green), Negative (red), or Neutral (grey) — see the three rows below for exact definitions. Click EDGES to toggle everything at once; click a single row to toggle just that category.</div>
+  </div>
+  <div class="et-row tooltip-trigger" id="et-row-pos" onclick="if(event.target.closest('.tip-icon'))return;toggleEdgeCategory('pos')">
+    <span class="et-swatch" style="background:#4cae6e"></span>
+    <span class="et-row-label">Positive</span>
+    <span class="et-row-dot" id="et-dot-pos">●</span>
+    <span class="tip-icon">?</span>
+    <div class="tip" style="right:0;left:auto;top:calc(100% + 2px);width:185px">Green edges are therapeutic — a drug, OTC product, or supplement acting to treat, reduce, or improve the downstream node.</div>
+  </div>
+  <div class="et-row tooltip-trigger" id="et-row-neg" onclick="if(event.target.closest('.tip-icon'))return;toggleEdgeCategory('neg')">
+    <span class="et-swatch" style="background:#d9645f"></span>
+    <span class="et-row-label">Negative</span>
+    <span class="et-row-dot" id="et-dot-neg">●</span>
+    <span class="tip-icon">?</span>
+    <div class="tip" style="right:0;left:auto;top:calc(100% + 2px);width:185px">Red edges are causal drivers — a root cause, mechanism, or side effect that increases, worsens, or causes the downstream node.</div>
+  </div>
+  <div class="et-row tooltip-trigger" id="et-row-neutral" onclick="if(event.target.closest('.tip-icon'))return;toggleEdgeCategory('neutral')">
+    <span class="et-swatch" style="background:#a9aab3"></span>
+    <span class="et-row-label">Neutral</span>
+    <span class="et-row-dot" id="et-dot-neutral">●</span>
+    <span class="tip-icon">?</span>
+    <div class="tip" style="right:0;left:auto;top:calc(100% + 2px);width:185px">Grey edges are bidirectional feedback loops — the two nodes reinforce each other both ways, not a single one-way effect.</div>
+  </div>
+</div>
+<div id="legend-box" style="position:absolute;top:138px;right:14px;z-index:10;background:#ffffff;border:1px solid #dcdde3;border-radius:6px;padding:7px 4px 5px;max-height:calc(65vh - 126px);display:flex;flex-direction:column;width:175px">
+<div style="display:flex;align-items:center;padding:0 5px 5px;border-bottom:1px solid #e8e9ee;margin-bottom:3px">
+<span style="font-size:10px;font-weight:600;color:#6b6b75;letter-spacing:1px">NODE GROUPS</span>
+<span class="tooltip-trigger" style="margin-left:auto"><span class="tip-icon">?</span>
+<div class="tip" style="right:0;left:auto;top:calc(100% + 2px);width:185px">The four-part taxonomy behind every node: Root Causes (behavioral/environmental drivers), Systems (biological mechanisms), Symptoms & Side Effects (patient-perceivable outcomes), and Therapeutics (drugs, OTC products, supplements). Click a section heading to toggle that whole group on/off; click a category within Therapeutics to toggle just that layer.</div>
+</span>
+</div>
+<div id="legend" style="overflow-y:auto;flex:1"></div>
+</div><div id="degree-legend"></div>
+<div id="controls">
+  <div class="control-group"><div class="control-group-title tooltip-trigger">Map Physics<span class="tip-icon">?</span>
+<div class="tip" style="width:230px">Live-tune the force simulation. Changes apply immediately and gently reheat the layout. Reset Layout above will snap everything back to the default grid regardless of these settings.</div>
+<div id="physics-tray-toggle" title="Collapse" onclick="togglePhysicsTray()">–</div></div>
+    <div id="physics-tray-body">
+    <div class="phys-row"><div class="phys-label"><span>Stickiness</span><span class="phys-val" id="pv-stick">38%</span></div><input type="range" class="phys-slider" id="ps-stick" min="10" max="90" value="38" oninput="physUpdate('stick',this.value)"></div>
+    <div class="phys-row"><div class="phys-label"><span>Spread Apart ↔ Clumped</span><span class="phys-val" id="pv-charge">220</span></div><input type="range" class="phys-slider" id="ps-charge" min="20" max="500" value="220" oninput="physUpdate('charge',this.value)"></div>
+    <div class="phys-row"><div class="phys-label"><span>Node Group Positioning</span><span class="phys-val" id="pv-cluster">6%</span></div><input type="range" class="phys-slider" id="ps-cluster" min="0" max="20" value="6" oninput="physUpdate('cluster',this.value)"></div>
+    <div class="phys-row"><div class="phys-label"><span>Category Cohesion</span><span class="phys-val" id="pv-cohesion">6%</span></div><input type="range" class="phys-slider" id="ps-cohesion" min="0" max="30" value="6" oninput="physUpdate('cohesion',this.value)"></div>
+    <div class="phys-row"><div class="phys-label"><span>Node Spacing</span><span class="phys-val" id="pv-spread">14</span></div><input type="range" class="phys-slider" id="ps-spread" min="0" max="40" value="14" oninput="physUpdate('spread',this.value)"></div>
+    <div class="phys-row"><div class="phys-label"><span>Center Pull</span><span class="phys-val" id="pv-center">16%</span></div><input type="range" class="phys-slider" id="ps-center" min="0" max="100" value="16" oninput="physUpdate('center',this.value)"></div>
+    <div id="physics-reset-btn" onclick="physResetDefaults()">Reset to defaults</div>
+    </div>
+  </div>
+  <div class="control-group" style="padding:5px 10px">
+    <div id="reset-btn" style="margin-top:4px;padding:4px 0;font-size:9px;text-align:center;cursor:pointer;border-radius:4px;border:1px solid #ced0d9;background:#f4f5f8;color:#74747e;font-family:inherit;letter-spacing:.5px;transition:all .15s;user-select:none" title="Resets all nodes into a 3-column layout (MH left, Shared center, WH right), clears all searches and paths, and re-centers the view.">RESET LAYOUT</div></div>
+  <div class="control-group"><div class="control-group-title tooltip-trigger">Priority Platforms<span class="tip-icon">?</span>
+<div class="tip">Kenvue's 4 Opportunity Platforms with their underlying Metabolic Health Functional Needs (per the 07/09 Metabolic Health Catch-Up deck), each expanded one hop through the causal map. Click a platform to highlight its full territory; click a functional need underneath to zoom into that specific area. Bright glowing nodes are curated core; pale dashed-ring nodes are pulled in automatically. White rings mark bridge nodes shared by multiple active selections.</div>
+<div id="platform-tray-toggle" title="Collapse" onclick="togglePlatformTray()">–</div></div>
+    <div id="platform-tray-body">
+    <div class="platform-block">
+      <div class="platform-btn platform-main" data-pf="weight_mgmt" style="--pf-color:#EF476F">Taking Control of My Weight Management Journey</div>
+      <div class="vertical-grid">
+        <div class="platform-btn platform-vert" data-pf="weight_mgmt__weight" style="--pf-color:#EF476F">Weight</div>
+        <div class="platform-btn platform-vert" data-pf="weight_mgmt__obesity" style="--pf-color:#EF476F">Obesity</div>
+        <div class="platform-btn platform-vert" data-pf="weight_mgmt__appetite" style="--pf-color:#EF476F">Appetite</div>
+        <div class="platform-btn platform-vert" data-pf="weight_mgmt__metabolism" style="--pf-color:#EF476F">Metabolism</div>
+      </div>
+    </div>
+    <div class="platform-block">
+      <div class="platform-btn platform-main" data-pf="metabolic_fuel" style="--pf-color:#4361EE">Stabilizing My Metabolic Fuel Supply</div>
+      <div class="vertical-grid">
+        <div class="platform-btn platform-vert" data-pf="metabolic_fuel__sleep" style="--pf-color:#4361EE">Sleep</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_fuel__energy_levels" style="--pf-color:#4361EE">Energy Levels</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_fuel__stress_mental" style="--pf-color:#4361EE">Stress / Mental Health</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_fuel__digestive_health" style="--pf-color:#4361EE">Digestive Health</div>
+      </div>
+    </div>
+    <div class="platform-block">
+      <div class="platform-btn platform-main" data-pf="recovery_tissue" style="--pf-color:#E63946">Supporting My Metabolic Recovery &amp; Tissue Health</div>
+      <div class="vertical-grid">
+        <div class="platform-btn platform-vert" data-pf="recovery_tissue__inflammation" style="--pf-color:#E63946">Inflammation</div>
+        <div class="platform-btn platform-vert" data-pf="recovery_tissue__bone_health" style="--pf-color:#E63946">Bone Health</div>
+        <div class="platform-btn platform-vert" data-pf="recovery_tissue__joints" style="--pf-color:#E63946">Joints</div>
+        <div class="platform-btn platform-vert" data-pf="recovery_tissue__muscular_strength" style="--pf-color:#E63946">Muscular Strength</div>
+      </div>
+    </div>
+    <div class="platform-block">
+      <div class="platform-btn platform-main" data-pf="metabolic_markers" style="--pf-color:#7209B7">Managing the Metabolic Markers That Matter to Me</div>
+      <div class="vertical-grid">
+        <div class="platform-btn platform-vert" data-pf="metabolic_markers__blood_pressure" style="--pf-color:#7209B7">Blood Pressure</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_markers__cholesterol" style="--pf-color:#7209B7">Cholesterol</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_markers__blood_sugar" style="--pf-color:#7209B7">Blood Sugar</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_markers__triglycerides" style="--pf-color:#7209B7">Triglycerides</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_markers__heart_health" style="--pf-color:#7209B7">Heart Health</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_markers__insulin_resistance" style="--pf-color:#7209B7">Insulin Resistance</div>
+        <div class="platform-btn platform-vert" data-pf="metabolic_markers__liver_function" style="--pf-color:#7209B7">Liver Function</div>
+      </div>
+    </div>
+    <div id="platform-clear">Clear platforms</div>
+    </div>
+  </div>
+  <div class="control-group"><div class="control-group-title tooltip-trigger">Explore Node<span class="tip-icon">?</span>
+<div class="tip">Search for any node, then use the <b>Depth slider</b> (1–5) to expand outward through degrees of separation. Each degree gets a distinct ring color. <b>Direction</b> controls whether you see downstream effects, upstream causes, or both. Click any node directly on the graph to explore it.</div></div>
+    <input type="text" class="search-input" id="search-input" placeholder="Search nodes..." autocomplete="off">
+    <div class="search-dropdown" id="search-dropdown"></div>
+    <div class="depth-row"><label>Depth</label><input type="range" id="depth-slider" min="1" max="5" value="1" step="1"><span class="depth-value" id="depth-value">1</span></div>
+    <div class="direction-toggle"><button class="direction-btn active" data-dir="both">Both</button><button class="direction-btn" data-dir="downstream">Downstream →</button><button class="direction-btn" data-dir="upstream">← Upstream</button></div>
+    <div class="valence-toggle tooltip-trigger" id="valence-toggle">
+      <button class="valence-btn active" data-val="all">All Chains</button>
+      <button class="valence-btn" data-val="pos">Positive</button>
+      <button class="valence-btn" data-val="neg">Negative</button>
+      <div class="tip" style="width:235px">A chain is <b>positive</b> if its net effect, composed hop by hop, is a reduction in the far-end node — e.g. a drug (green) reducing a system, which in turn (grey/red) reduces something else. A chain is <b>negative</b> if the net effect is an increase. Each therapeutic (green) hop flips the running direction; causal and feedback (red/grey) hops preserve it.</div>
+    </div></div>
+  <div class="control-group"><div class="control-group-title tooltip-trigger">Pathfinder<span class="tip-icon">?</span>
+<div class="tip">Enter a <b>From</b> and <b>To</b> node to discover all causal routes between them (up to 10 paths, max 8 hops). Routes follow edge direction only — use the ⇅ button to reverse and see causality the other way. Clicking any node on the graph sets it as From whenever Pathfinder isn't already mid-query. <b>Shift+click</b> a second node to instantly route From → that node. Click any route card to highlight it on the graph and expand its hop-by-hop academic citations with PubMed links.</div></div>
+    <div style="position:relative">
+    <input type="text" class="search-input" id="path-from" placeholder="From node..." autocomplete="off" style="margin-bottom:4px;padding-right:26px;">
+    <div class="search-dropdown" id="from-dropdown"></div>
+    <input type="text" class="search-input" id="path-to" placeholder="To node..." autocomplete="off" style="padding-right:26px;">
+    <div class="search-dropdown" id="to-dropdown"></div>
+    <div id="path-swap" title="Swap From and To">⇅</div>
+    </div>
+    <div id="path-result"><div class="path-label" id="path-label"></div><div id="show-all-routes-btn" onclick="toggleShowAllRoutes()">Show All Routes</div><div id="path-routes"></div><div id="path-clear">Clear paths</div></div></div>
+</div>
+<div id="info-panel"></div>
+<div id="stats"><span id="sn"></span><span id="se"></span></div>
+<div id="hover-toggle-btn" onclick="toggleHoverTips()" title="Show a quick label when hovering over nodes"><span class="hb-dot" id="hb-dot"></span><span id="hb-label">Hover Tooltips: On</span></div>
+<div id="node-hover-tip"></div>
+<svg id="canvas"></svg>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/data-loader.js"></script>
+</body></html>
