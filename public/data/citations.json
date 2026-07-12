@@ -2200,5 +2200,796 @@
     "j": "Ann Saudi Med",
     "y": 2025,
     "p": "40189856"
+  },
+  "sedentary→mitochondrial": {
+    "a": "Figueiredo PA, Powers SK, Ferreira RM et al.",
+    "t": "Impact of lifelong sedentary behavior on mitochondrial function of mice skeletal muscle (Lifelong sedentary behavior exacerbates age-related decline in skeletal muscle mitochondrial state-3 respiratory function)",
+    "j": "J Gerontol A Biol Sci Med Sci",
+    "y": 2009,
+    "p": "19465709"
+  },
+  "sleep_disruption→leptin_resistance": {
+    "a": "Taheri S, Lin L, Austin D et al.",
+    "t": "Short sleep duration is associated with reduced leptin, elevated ghrelin, and increased body mass index (Short sleep duration associated with reduced leptin, elevated ghrelin, increased BMI)",
+    "j": "PLoS Med",
+    "y": 2004,
+    "p": "15602591"
+  },
+  "sleep_disruption→ghrelin": {
+    "a": "Spiegel K, Tasali E, Penev P, Van Cauter E",
+    "t": "Brief communication: Sleep curtailment in healthy young men is associated with decreased leptin levels, elevated ghrelin levels, and increased hunger and appetite (Sleep curtailment produced significantly elevated ghrelin levels alongside increased hunger/appetite)",
+    "j": "Ann Intern Med",
+    "y": 2004,
+    "p": "15583226"
+  },
+  "sleep_disruption→mood_instability": {
+    "a": "Bowen R, Balbuena L, Baetz M, Schwartz L",
+    "t": "Maintaining sleep and physical activity alleviate mood instability (Maintaining sleep and physical activity alleviate mood instability)",
+    "j": "Prev Med",
+    "y": 2013,
+    "p": "23827724"
+  },
+  "chronic_stress→thinning_hair": {
+    "a": "Malta M Jr, Corso G",
+    "t": "Understanding the Association Between Mental Health and Hair Loss (Chronic psychological stress activates HPA axis, disrupting hair growth cycle, prematurely pushing follicles into telogen phase)",
+    "j": "Cureus",
+    "y": 2025,
+    "p": "40557018"
+  },
+  "chronic_stress→insomnia": {
+    "a": "Dressle RJ, Feige B, Spiegelhalder K et al.",
+    "t": "HPA axis activity in patients with chronic insomnia: A systematic review and meta-analysis of case-control studies (Meta-analysis: HPA axis activity elevated/positively related to degree of sleep disturbance in chronic insomnia patients)",
+    "j": "Sleep Med Rev",
+    "y": 2022,
+    "p": "35091194"
+  },
+  "alcohol→oxidative_stress": {
+    "a": "Tan HK, Yates E, Lilly K, Dhanda AD",
+    "t": "Oxidative stress in alcohol-related liver disease (Chronic alcohol metabolism via CYP2E1 generates excess ROS, driving oxidative stress)",
+    "j": "World J Hepatol",
+    "y": 2020,
+    "p": "32821333"
+  },
+  "smoking→oxidative_stress": {
+    "a": "Seo YS, Park JM, Kim JH, Lee MY",
+    "t": "Cigarette Smoke-Induced Reactive Oxygen Species Formation: A Concise Review (Cigarette smoke contains intrinsic ROS/radicals and stimulates cellular ROS production while disrupting antioxidant defenses)",
+    "j": "Antioxidants (Basel)",
+    "y": 2023,
+    "p": "37760035"
+  },
+  "smoking→endothelial": {
+    "a": "Jia X, Zhang P, Meng L et al.",
+    "t": "The association between smoking exposure and endothelial function evaluated using flow-mediated dilation values: a meta-analysis (Meta-analysis: smoking is a major cause of endothelial dysfunction, pooled effect on FMD -3.15)",
+    "j": "BMC Cardiovasc Disord",
+    "y": 2024,
+    "p": "38840064"
+  },
+  "social_isolation→chronic_stress": {
+    "a": "Cacioppo JT, Cacioppo S, Capitanio JP, Cole SW",
+    "t": "The neuroendocrinology of social isolation (Chronic social isolation/loneliness increases HPA axis activation, elevating cortisol and catecholamines)",
+    "j": "Annu Rev Psychol",
+    "y": 2015,
+    "p": "25148851"
+  },
+  "leptin_resistance→food_addiction": {
+    "a": "Wittekind DA, Kratzsch J, Mergl R et al.",
+    "t": "Leptin, but not ghrelin, is associated with food addiction scores in a population-based subject sample (High leptin levels (indicative of leptin resistance) positively associated with food addiction scores)",
+    "j": "Front Psychiatry",
+    "y": 2023,
+    "p": "37559914"
+  },
+  "cortisol→sarcopenia": {
+    "a": "Priego T, Martín AI, González-Hedström D et al.",
+    "t": "Role of hormones in sarcopenia (Chronic HPA axis/glucocorticoid dysregulation and elevated cortisol accelerate muscle atrophy)",
+    "j": "Vitam Horm",
+    "y": 2021,
+    "p": "33706961"
+  },
+  "ghrelin→food_addiction": {
+    "a": "Al Massadi O, Nogueiras R, Dieguez C, Girault JA",
+    "t": "Ghrelin and food reward (Ghrelin acts on mesolimbic dopamine reward pathway to enhance food reward/motivation and increase cravings)",
+    "j": "Neuropharmacology",
+    "y": 2019,
+    "p": "30615902"
+  },
+  "sex_hormones→depression": {
+    "a": "Monteagudo PT, Falcão AA, Verreschi IT, Zanella MT",
+    "t": "The imbalance of sex-hormones related to depressive symptoms in obese men (In obese men, estradiol/testosterone imbalance correlated with higher depressive symptom scores)",
+    "j": "Aging Male",
+    "y": 2016,
+    "p": "26488864"
+  },
+  "sns_activation→endothelial": {
+    "a": "Hijmering ML, Stroes ES, Olijhoek J et al.",
+    "t": "Sympathetic activation markedly reduces endothelium-dependent, flow-mediated vasodilation (Experimentally induced sympathetic stimulation significantly attenuated flow-mediated dilation)",
+    "j": "J Am Coll Cardiol",
+    "y": 2002,
+    "p": "11849869"
+  },
+  "glp1_impairment→food_addiction": {
+    "a": "Madsbad S",
+    "t": "The role of glucagon-like peptide-1 impairment in obesity and potential therapeutic implications (GLP-1 action/effect is impaired in obese subjects, contributing to reduced satiety signaling)",
+    "j": "Diabetes Obes Metab",
+    "y": 2014,
+    "p": "23617798"
+  },
+  "oxidative_stress→endothelial": {
+    "a": "Incalza MA, D'Oria R, Natalicchio A et al.",
+    "t": "Oxidative stress and reactive oxygen species in endothelial dysfunction associated with cardiovascular and metabolic diseases (ROS directly inactivate nitric oxide and cause endothelial dysfunction)",
+    "j": "Vascul Pharmacol",
+    "y": 2018,
+    "p": "28579545"
+  },
+  "oxidative_stress→beta_cell": {
+    "a": "Kajimoto Y, Kaneto H",
+    "t": "Role of oxidative stress in pancreatic beta-cell dysfunction (Beta-cells have low antioxidative capacity; oxidative stress activates JNK pathway involved in progressive beta-cell dysfunction)",
+    "j": "Ann N Y Acad Sci",
+    "y": 2004,
+    "p": "15126294"
+  },
+  "endothelial→ed": {
+    "a": "Maas R, Schwedhelm E, Albsmeier J, Böger RH",
+    "t": "The pathophysiology of erectile dysfunction related to endothelial dysfunction and mediators of vascular function (Nitric oxide from endothelium is key mediator of penile erection; endothelial dysfunction impairs vasodilation needed for erection)",
+    "j": "Vasc Med",
+    "y": 2002,
+    "p": "12553745"
+  },
+  "endothelial→ckd_early": {
+    "a": "Malyszko J",
+    "t": "Mechanism of endothelial dysfunction in chronic kidney disease (Systemic endothelial dysfunction occurs in early-stage CKD; microalbuminuria correlates with systemic endothelial dysfunction)",
+    "j": "Clin Chim Acta",
+    "y": 2010,
+    "p": "20598675"
+  },
+  "endothelial→pad": {
+    "a": "Brevetti G, Schiano V, Chiariello M",
+    "t": "Endothelial dysfunction: a key to the pathophysiology and natural history of peripheral arterial disease? (Endothelial dysfunction contributes to lower-extremity ischemia in PAD by impairing blood flow responses)",
+    "j": "Atherosclerosis",
+    "y": 2008,
+    "p": "18076886"
+  },
+  "uric_acid→hypertension": {
+    "a": "Borghi C, Agnoletti D, Cicero AFG et al.",
+    "t": "Uric Acid and Hypertension: a Review of Evidence and Future Perspectives for the Management of Cardiovascular Risk (Elevated serum uric acid activates renin-angiotensin system; urate-lowering treatment significantly affects blood pressure)",
+    "j": "Hypertension",
+    "y": 2022,
+    "p": "35658505"
+  },
+  "uric_acid→endothelial": {
+    "a": "Kanellis J, Kang DH",
+    "t": "Uric acid as a mediator of endothelial dysfunction, inflammation, and vascular disease (Uric acid impairs nitric oxide production; higher serum uric acid independently associated with endothelial dysfunction)",
+    "j": "Semin Nephrol",
+    "y": 2005,
+    "p": "15660333"
+  },
+  "iron_overload→oxidative_stress": {
+    "a": "Karim A, Bajbouj K, Shafarin J et al.",
+    "t": "Iron Overload Induces Oxidative Stress, Cell Cycle Arrest and Apoptosis in Chondrocytes (Iron overload promotes ROS via Fenton reaction, causing oxidative damage to lipids/DNA/proteins)",
+    "j": "Front Cell Dev Biol",
+    "y": 2022,
+    "p": "35252185"
+  },
+  "iron_overload→nafld": {
+    "a": "Nelson JE, Klintworth H, Kowdley KV",
+    "t": "Iron metabolism in Nonalcoholic Fatty Liver Disease (Roughly one-third of NAFLD patients develop hepatic iron overload; iron potentiates disease progression via oxidative stress)",
+    "j": "Curr Gastroenterol Rep",
+    "y": 2012,
+    "p": "22124850"
+  },
+  "nafld→dyslipidemia": {
+    "a": "Martin A, Lang S, Goeser T et al.",
+    "t": "Management of Dyslipidemia in Patients with Non-Alcoholic Fatty Liver Disease (NAFLD patients frequently exhibit atherogenic dyslipidemia driven by hepatic/peripheral insulin resistance)",
+    "j": "Curr Atheroscler Rep",
+    "y": 2022,
+    "p": "35507279"
+  },
+  "nafld→cirrhosis": {
+    "a": "Loomba R, Wong R, Fraysse J et al.",
+    "t": "Nonalcoholic fatty liver disease progression rates to cirrhosis and progression of cirrhosis to decompensation and mortality: a real world analysis of Medicare data (Real-world Medicare cohort: NAFLD progresses to cirrhosis, decompensation, HCC with escalating mortality)",
+    "j": "Aliment Pharmacol Ther",
+    "y": 2020,
+    "p": "32372515"
+  },
+  "dyslipidemia→endothelial": {
+    "a": "Zaric B, Obradovic M, Trpkovic A et al.",
+    "t": "Endothelial Dysfunction in Dyslipidaemia: Molecular Mechanisms and Clinical Implications (Dyslipidemia impairs NO bioavailability and promotes monocyte adhesion/inflammation, producing endothelial dysfunction)",
+    "j": "Curr Med Chem",
+    "y": 2020,
+    "p": "31480995"
+  },
+  "hypertension→ckd": {
+    "a": "Ameer OZ",
+    "t": "Hypertension in chronic kidney disease: What lies behind the scene (Bidirectional: hypertension damages renal vasculature while declining renal function raises BP)",
+    "j": "Front Pharmacol",
+    "y": 2022,
+    "p": "36304157"
+  },
+  "hypertension→heart_failure": {
+    "a": "Himmelmann A",
+    "t": "Hypertension: an important precursor of heart failure (Hazard of incident heart failure ~2-fold in hypertensive men and ~3-fold in women vs normotensives)",
+    "j": "Blood Press",
+    "y": 1999,
+    "p": "10803484"
+  },
+  "hypertension→retinopathy": {
+    "a": "Harjasouliha A, Raiji V, Garcia Gonzalez JM",
+    "t": "Review of hypertensive retinopathy (Retinopathy is a well-established indicator of hypertensive target-organ damage)",
+    "j": "Dis Mon",
+    "y": 2017,
+    "p": "27931746"
+  },
+  "sleep_apnea→sleep_disruption": {
+    "a": "Kimoff RJ",
+    "t": "Sleep fragmentation in obstructive sleep apnea (OSA associated with sleep fragmentation from repeated end-apneic arousals)",
+    "j": "Sleep",
+    "y": 1996,
+    "p": "9122574"
+  },
+  "sleep_apnea→hypertension": {
+    "a": "Hou H, Zhao Y, Yu W et al.",
+    "t": "Association of obstructive sleep apnea with hypertension: A systematic review and meta-analysis (Dose-response relationship between OSA severity and hypertension odds, pooled OR 1.18-1.56)",
+    "j": "J Glob Health",
+    "y": 2018,
+    "p": "29497502"
+  },
+  "sleep_apnea→oxidative_stress": {
+    "a": "Lavie L",
+    "t": "Oxidative stress--a unifying paradigm in obstructive sleep apnea and comorbidities (Intermittent hypoxia/reoxygenation cycles in OSA generate ROS and systemic oxidative stress)",
+    "j": "Prog Cardiovasc Dis",
+    "y": 2009,
+    "p": "19110132"
+  },
+  "sarcopenia→fatigue": {
+    "a": "Patino-Hernandez D, David-Pardo DG, Borda MG et al.",
+    "t": "Association of Fatigue With Sarcopenia and its Elements: A Secondary Analysis of SABE-Bogotá (Sarcopenia and its components significantly associated with fatigue in population-based older-adult cohort)",
+    "j": "Gerontol Geriatr Med",
+    "y": 2017,
+    "p": "28474000"
+  },
+  "sarcopenia→muscle_wasting": {
+    "a": "Cruz-Jentoft AJ, Bahat G, Bauer J et al.",
+    "t": "Sarcopenia: revised European consensus on definition and diagnosis (EWGSOP2 consensus: sarcopenia defined by loss of muscle mass and function; muscle wasting is intrinsic to the diagnosis)",
+    "j": "Age Ageing",
+    "y": 2019,
+    "p": "30312372"
+  },
+  "ckd_early→hypertension": {
+    "a": "Ameer OZ",
+    "t": "Hypertension in chronic kidney disease: What lies behind the scene (Even early-stage CKD can cause/potentiate hypertension via volume expansion, sympathetic overactivity, RAAS upregulation)",
+    "j": "Front Pharmacol",
+    "y": 2022,
+    "p": "36304157"
+  },
+  "depression→chronic_stress": {
+    "a": "Liu RT, Alloy LB",
+    "t": "Stress generation in depression: A systematic review of the empirical literature and recommendations for future study (Liu RT, Alloy LB: stress-generation hypothesis -- depression causally contributes to generation of additional chronic stress)",
+    "j": "Clin Psychol Rev",
+    "y": 2010,
+    "p": "20478648"
+  },
+  "depression→sedentary": {
+    "a": "Schuch F, Vancampfort D, Firth J et al.",
+    "t": "Physical activity and sedentary behavior in people with major depressive disorder: A systematic review and meta-analysis (Systematic review meta-analysis: low physical activity and elevated sedentary behavior prevalent in and associated with MDD)",
+    "j": "J Affect Disord",
+    "y": 2017,
+    "p": "28033521"
+  },
+  "depression→food_addiction": {
+    "a": "Dakanalis A, Mentzelou M, Papadopoulou SK et al.",
+    "t": "The Association of Emotional Eating with Overweight/Obesity, Depression, Anxiety/Stress, and Dietary Patterns: A Review of the Current Clinical Evidence (Depression associated with increased emotional eating/food cravings, proposed as behavioral mechanism linking depression to obesity)",
+    "j": "Nutrients",
+    "y": 2023,
+    "p": "36904172"
+  },
+  "depression→sleep_disruption": {
+    "a": "Fang H, Tu S, Sheng J, Shao A",
+    "t": "Depression in sleep disturbance: A review on a bidirectional relationship, mechanisms and treatment (Fang H et al: sleep disturbance is near-universal feature of depression, bidirectional relationship)",
+    "j": "J Cell Mol Med",
+    "y": 2019,
+    "p": "30734486"
+  },
+  "anxiety→chronic_stress": {
+    "a": "Hussenoeder FS, Conrad I, Pabst A et al.",
+    "t": "Connecting chronic stress and anxiety: a multi-dimensional perspective (Review: bidirectional interplay -- primary anxiety can also be considered a type of stressor)",
+    "j": "Psychol Health Med",
+    "y": 2024,
+    "p": "36106349"
+  },
+  "food_addiction→caloric_surplus": {
+    "a": "Buscemi J, Rybak TM, Berlin KS et al.",
+    "t": "Impact of food craving and calorie intake on body mass index (BMI) changes during an 18-month behavioral weight loss trial (Higher food cravings associated with higher caloric intake and less BMI reduction during weight-loss trial)",
+    "j": "J Behav Med",
+    "y": 2017,
+    "p": "28083824"
+  },
+  "fatigue→depression": {
+    "a": "Skapinakis P, Lewis G, Mavreas V",
+    "t": "Temporal relations between unexplained fatigue and depression: longitudinal data from an international study in primary care (3,201 primary-care subjects, 14 countries: unexplained fatigue and depression act as independent risk factors for each other)",
+    "j": "Psychosom Med",
+    "y": 2004,
+    "p": "15184691"
+  },
+  "pain→sedentary": {
+    "a": "Zhaoyang R, Martire LM",
+    "t": "Daily Sedentary Behavior Predicts Pain and Affect in Knee Arthritis (Accelerometer study in 143 older adults with knee OA links sedentary time with pain/affect)",
+    "j": "Ann Behav Med",
+    "y": 2019,
+    "p": "30265286"
+  },
+  "pain→depression": {
+    "a": "Bair MJ, Robinson RL, Katon W, Kroenke K",
+    "t": "Depression and pain comorbidity: a literature review (Bair MJ, Robinson RL, Katon W, Kroenke K: classic review, 35-50% of depressed patients have chronic pain)",
+    "j": "Arch Intern Med",
+    "y": 2003,
+    "p": "14609780"
+  },
+  "mobility_issues→depression": {
+    "a": "Lampinen P, Heikkinen E",
+    "t": "Reduced mobility and physical activity as predictors of depressive symptoms among community-dwelling older adults: an eight-year follow-up study (8-year follow-up: reduced mobility/physical activity predicts subsequent depressive symptoms)",
+    "j": "Aging Clin Exp Res",
+    "y": 2003,
+    "p": "14582683"
+  },
+  "liraglutide→nausea_vomiting": {
+    "a": "Konwar M, Bose D, Jaiswal SK et al.",
+    "t": "Efficacy and Safety of Liraglutide 3.0 mg in Patients with Overweight and Obese with or without Diabetes: A Systematic Review and Meta-Analysis (Meta-analysis: proportion of patients experiencing adverse events including GI events significantly higher with liraglutide 3.0mg vs placebo)",
+    "j": "Int J Clin Pract",
+    "y": 2022,
+    "p": "35936066"
+  },
+  "gout→pain": {
+    "a": "Teng GG, Nair R, Saag KG",
+    "t": "Pathophysiology, clinical presentation and treatment of gout (Gout is a crystal-induced inflammatory arthritis driving NLRP3 inflammasome/IL-1beta activation and joint pain)",
+    "j": "Drugs",
+    "y": 2006,
+    "p": "16956303"
+  },
+  "smoking→periodontitis": {
+    "a": "Leite FRM, Nascimento GG, Scheutz F, López R",
+    "t": "Effect of Smoking on Periodontitis: A Systematic Review and Meta-regression (Systematic review meta-regression: smoking increased periodontitis risk by 85% (RR 1.85))",
+    "j": "Am J Prev Med",
+    "y": 2018,
+    "p": "29656920"
+  },
+  "smoking→oral_dysbiosis": {
+    "a": "Mohammed LI, Razali R, Zakaria ZZ et al.",
+    "t": "Smoking induced salivary microbiome dysbiosis and is correlated with lipid biomarkers (16S rRNA sequencing of 200 smokers vs 100 non-smokers: significantly reduced diversity and altered phylum abundance)",
+    "j": "BMC Oral Health",
+    "y": 2024,
+    "p": "38796419"
+  },
+  "chronic_stress→periodontitis": {
+    "a": "Hilgert JB, Hugo FN, Bandeira DR, Bozzetti MC",
+    "t": "Stress, cortisol, and periodontitis in a population aged 50 years and over (Salivary cortisol and stress scores positively associated with extent/severity of chronic periodontitis in adults 50+)",
+    "j": "J Dent Res",
+    "y": 2006,
+    "p": "16567552"
+  },
+  "antibiotic_overuse→oral_dysbiosis": {
+    "a": "Yuan X, Zhou F, Wang H et al.",
+    "t": "Systemic antibiotics increase microbiota pathogenicity and oral bone loss (Systemic antibiotics increase microbiota pathogenicity and oral bone loss, detectable within days)",
+    "j": "Int J Oral Sci",
+    "y": 2023,
+    "p": "36631439"
+  },
+  "oral_dysbiosis→gingivitis": {
+    "a": "Scannapieco FA, Dongari-Bagtzoglou A",
+    "t": "Dysbiosis revisited: Understanding the role of the oral microbiome in the pathogenesis of gingivitis and periodontitis: A critical assessment (Oral microbial dysbiosis is a key driver of onset of gingivitis and periodontitis)",
+    "j": "J Periodontol",
+    "y": 2021,
+    "p": "33902163"
+  },
+  "oral_dysbiosis→dental_caries": {
+    "a": "Liu R, Liu Y, Yi J et al.",
+    "t": "Imbalance of oral microbiome homeostasis: the relationship between microbiota and the occurrence of dental caries (Shift toward dysbiotic, acid-tolerant/cariogenic community promotes enamel demineralization and dental caries)",
+    "j": "BMC Microbiol",
+    "y": 2025,
+    "p": "39865249"
+  },
+  "gingivitis→periodontitis": {
+    "a": "Lang NP, Schätzle MA, Löe H",
+    "t": "Gingivitis as a risk factor in periodontal disease (Untreated gingivitis is a recognized risk factor/precursor stage for progression to periodontitis)",
+    "j": "J Clin Periodontol",
+    "y": 2009,
+    "p": "19432625"
+  },
+  "periodontitis→tooth_loss": {
+    "a": "Helal O, Göstemeyer G, Krois J et al.",
+    "t": "Predictors for tooth loss in periodontitis patients: Systematic review and meta-analysis (Meta-analysis of 20 studies (15,422 patients): periodontitis patients lost a mean of 0.12 teeth/year)",
+    "j": "J Clin Periodontol",
+    "y": 2019,
+    "p": "31025366"
+  },
+  "periodontitis→halitosis": {
+    "a": "De Geest S, Laleman I, Teughels W et al.",
+    "t": "Periodontal diseases as a source of halitosis: a review of the evidence and treatment approaches for dentists and dental hygienists (Anaerobic bacteria in periodontitis produce volatile sulfur compounds, a direct cause of oral malodor)",
+    "j": "Periodontol 2000",
+    "y": 2016,
+    "p": "27045438"
+  },
+  "xerostomia→oral_dysbiosis": {
+    "a": "Weng CT, Huang SL, Yang HW et al.",
+    "t": "Oral microbiota in xerostomia patients - A preliminary study (Reduced salivary flow disrupts oral microbial homeostasis leading to compositional shifts consistent with dysbiosis)",
+    "j": "J Dent Sci",
+    "y": 2022,
+    "p": "35028054"
+  },
+  "periodontitis→cancer": {
+    "a": "Wang Q, Gu WJ, Ning FL et al.",
+    "t": "Association between Periodontal Diseases and the Risk of Site-Specific Gastrointestinal Cancers: A Systematic Review and Meta-Analysis (Periodontitis associated with increased risk of GI cancers overall, HR 1.31)",
+    "j": "J Dent Res",
+    "y": 2024,
+    "p": "39185624"
+  },
+  "phentermine_topiramate→food_addiction": {
+    "a": "McElroy SL, Arnold LM, Shapira NA et al.",
+    "t": "Topiramate in the treatment of binge eating disorder associated with obesity: a randomized, placebo-controlled trial (McElroy SL et al: topiramate produced greater reduction in binge frequency (94% vs 46% placebo))",
+    "j": "Am J Psychiatry",
+    "y": 2003,
+    "p": "12562571"
+  },
+  "fiber_supplement→food_addiction": {
+    "a": "Fernandes ACS, Muxfeldt L, Motta NG et al.",
+    "t": "Gummies candy enriched with Konjac glucomannan reduces hunger intensity and waist circumference of overweight individuals (RCT: Konjac glucomannan gummies reduced hunger intensity in overweight individuals over 14 days)",
+    "j": "Int J Biol Macromol",
+    "y": 2023,
+    "p": "36435474"
+  },
+  "ibuprofen→pain": {
+    "a": "Trnavský K, Fischer M, Vögtle-Junkert U, Schreyger F",
+    "t": "Efficacy and safety of 5% ibuprofen cream treatment in knee osteoarthritis. Results of a randomized, double-blind, placebo-controlled study (RCT: 84.0% response rate with ibuprofen vs 40.0% placebo in knee osteoarthritis)",
+    "j": "J Rheumatol",
+    "y": 2004,
+    "p": "14994406"
+  },
+  "resistance_training_low→sarcopenia": {
+    "a": "Yasuda T",
+    "t": "Selected Methods of Resistance Training for Prevention and Treatment of Sarcopenia (Reviews identify resistance training as most effective countermeasure for sarcopenia; low RT is an established risk factor)",
+    "j": "Cells",
+    "y": 2022,
+    "p": "35563694"
+  },
+  "sarcopenia→grip_strength_low": {
+    "a": "Cruz-Jentoft AJ, Bahat G, Bauer J et al.",
+    "t": "Sarcopenia: revised European consensus on definition and diagnosis (EWGSOP2 consensus: low handgrip strength is a core diagnostic criterion for sarcopenia)",
+    "j": "Age Ageing",
+    "y": 2019,
+    "p": "30312372"
+  },
+  "sarcopenia→falls_risk": {
+    "a": "Yeung SSY, Reijnierse EM, Pham VK et al.",
+    "t": "Sarcopenia and its association with falls and fractures in older adults: A systematic review and meta-analysis (Meta-analysis (10 studies, 10,073 participants): sarcopenia significantly associated with higher fall risk, OR 1.52)",
+    "j": "J Cachexia Sarcopenia Muscle",
+    "y": 2019,
+    "p": "30993881"
+  },
+  "testosterone_replacement→sarcopenia": {
+    "a": "Atkinson RA, Srinivas-Shankar U, Roberts SA et al.",
+    "t": "Effects of testosterone on skeletal muscle architecture in intermediate-frail and frail elderly men (RCT: transdermal testosterone improved skeletal muscle architecture in intermediate-frail and frail elderly men)",
+    "j": "J Gerontol A Biol Sci Med Sci",
+    "y": 2010,
+    "p": "20601412"
+  },
+  "myostatin→sarcopenia": {
+    "a": "White TA, LeBrasseur NK",
+    "t": "Myostatin and sarcopenia: opportunities and challenges - a mini-review (White TA, LeBrasseur NK: myostatin is a negative regulator of skeletal muscle growth implicated in age-related sarcopenia)",
+    "j": "Gerontology",
+    "y": 2014,
+    "p": "24457615"
+  },
+  "polyphenol_intake_low→oxidative_stress": {
+    "a": "Rudrapal M, Khairnar SJ, Khan J et al.",
+    "t": "Dietary Polyphenols and Their Role in Oxidative Stress-Induced Human Diseases: Insights Into Protective Effects, Antioxidant Potentials and Mechanism(s) of Action (Rudrapal M et al: dietary polyphenols scavenge ROS and suppress oxidative stress; low intake removes this protective capacity)",
+    "j": "Front Pharmacol",
+    "y": 2022,
+    "p": "35237163"
+  },
+  "quercetin→oxidative_stress": {
+    "a": "Okselni T, Septama AW, Juliadmi D et al.",
+    "t": "Quercetin as a therapeutic agent for skin problems: a systematic review and meta-analysis on antioxidant effects, oxidative stress, inflammation, wound healing, hyperpigmentation, aging, and skin cancer (Meta-analysis of 65 studies: quercetin significantly lowered MDA, ROS, LPO and raised GSH/CAT/SOD)",
+    "j": "Naunyn Schmiedebergs Arch Pharmacol",
+    "y": 2025,
+    "p": "39738831"
+  },
+  "oxidative_stress→thinning_hair": {
+    "a": "Trüeb RM",
+    "t": "The impact of oxidative stress on hair (Trueb RM: oxidative stress/ROS damage hair follicle cells, implicated as pivotal mechanism in hair thinning)",
+    "j": "Int J Cosmet Sci",
+    "y": 2015,
+    "p": "26574302"
+  },
+  "chronic_stress→premature_greying": {
+    "a": "Zhang B, Ma S, Rachmin I et al.",
+    "t": "Hyperactivation of sympathetic nerves drives depletion of melanocyte stem cells (Zhang B, Ma S, Rachmin I et al: stress-induced noradrenaline release causes rapid, irreversible depletion of melanocyte stem cells (Nature))",
+    "j": "Nature",
+    "y": 2020,
+    "p": "31969699"
+  },
+  "oxidative_stress→hyperpigmentation": {
+    "a": "Kim NH, Lee AY",
+    "t": "Oxidative Stress Induces Skin Pigmentation in Melasma by Inhibiting Hedgehog Signaling (Oxidative stress inhibits Hedgehog signaling and downregulates NRF2 in keratinocytes, stimulating melanin synthesis)",
+    "j": "Antioxidants (Basel)",
+    "y": 2023,
+    "p": "38001823"
+  },
+  "sleep_disruption→skin_dullness": {
+    "a": "Matsubara A, Deng G, Gong L et al.",
+    "t": "Sleep Deprivation Increases Facial Skin Yellowness (Sleep deprivation significantly increased facial skin yellowness with reduced hydration)",
+    "j": "J Clin Med",
+    "y": 2023,
+    "p": "36675544"
+  },
+  "sedentary→neat_reduced": {
+    "a": "Feingold KR, Adler RA, Ahmed SF et al.",
+    "t": "Non-Exercise Activity Thermogenesis in Human Energy Homeostasis (Rising sedentary behavior parallels declining NEAT, major contributor to obesity epidemic)",
+    "j": "",
+    "y": 2000,
+    "p": "25905303"
+  },
+  "pyy_impairment→food_addiction": {
+    "a": "Karra E, Chandarana K, Batterham RL",
+    "t": "The role of peptide YY in appetite regulation and obesity (Karra E, Batterham RL: anorexigenic hormone PYY(3-36) is low in overweight individuals, removing satiety feedback)",
+    "j": "J Physiol",
+    "y": 2009,
+    "p": "19064614"
+  },
+  "chronic_stress→hedonic_eating": {
+    "a": "Adam TC, Epel ES",
+    "t": "Stress, eating and the reward system (Adam TC, Epel ES: chronic stress-induced cortisol promotes reward-driven eating of palatable food)",
+    "j": "Physiol Behav",
+    "y": 2007,
+    "p": "17543357"
+  },
+  "fgf21_resistance→food_addiction": {
+    "a": "Søberg S, Sandholt CH, Jespersen NZ et al.",
+    "t": "FGF21 Is a Sugar-Induced Hormone Associated with Sweet Intake and Preference in Humans (FGF21 normally suppresses sugar/sweet intake; loss of FGF21 signaling increases sucrose consumption)",
+    "j": "Cell Metab",
+    "y": 2017,
+    "p": "28467924"
+  },
+  "chronic_stress→dopamine_dysregulation": {
+    "a": "Baik JH",
+    "t": "Stress and the dopaminergic reward system (Baik JH: chronic stress dysregulates mesolimbic dopamine neurotransmission, perturbing reward sensitivity)",
+    "j": "Exp Mol Med",
+    "y": 2020,
+    "p": "33257725"
+  },
+  "dopamine_dysregulation→food_addiction": {
+    "a": "Blum K, Liu Y, Shriner R, Gold MS",
+    "t": "Reward circuitry dopaminergic activation regulates food and drug craving behavior (Dopaminergic mesolimbic reward circuitry dysregulation drives compulsive food-seeking/craving behavior)",
+    "j": "Curr Pharm Des",
+    "y": 2011,
+    "p": "21492092"
+  },
+  "sleep_disruption→low_testosterone": {
+    "a": "Su L, Zhang SZ, Zhu J et al.",
+    "t": "Effect of partial and total sleep deprivation on serum testosterone in healthy males: a systematic review and meta-analysis (Systematic review meta-analysis: total sleep deprivation reduces male serum testosterone)",
+    "j": "Sleep Med",
+    "y": 2021,
+    "p": "34801825"
+  },
+  "low_testosterone→sarcopenia": {
+    "a": "Shigehara K, Kato Y, Izumi K, Mizokami A",
+    "t": "Relationship between Testosterone and Sarcopenia in Older-Adult Men: A Narrative Review (Shigehara K, Kato Y, Izumi K, Mizokami A: low testosterone linked to reduced muscle mass/strength via androgen receptors)",
+    "j": "J Clin Med",
+    "y": 2022,
+    "p": "36294523"
+  },
+  "low_testosterone→depression": {
+    "a": "Zarrouf FA, Artz S, Griffith J et al.",
+    "t": "Testosterone and depression: systematic review and meta-analysis (Zarrouf FA, Artz S, Griffith J, Sirbu C, Kommor M: meta-analysis, testosterone therapy significantly improved depression response, z=4.04)",
+    "j": "J Psychiatr Pract",
+    "y": 2009,
+    "p": "19625884"
+  },
+  "serotonin_dysregulation→food_addiction": {
+    "a": "Wurtman RJ, Wurtman JJ",
+    "t": "Brain serotonin, carbohydrate-craving, obesity and depression (Wurtman RJ, Wurtman JJ: dysregulated brain serotonin signaling underlies carbohydrate-craving obesity)",
+    "j": "Obes Res",
+    "y": 1995,
+    "p": "8697046"
+  },
+  "bimagrumab→sarcopenia": {
+    "a": "Rooks D, Praestgaard J, Hariry S et al.",
+    "t": "Treatment of Sarcopenia with Bimagrumab: Results from a Phase II, Randomized, Controlled, Proof-of-Concept Study (Rooks D, Praestgaard J, Hariry S et al: 24-week RCT, bimagrumab significantly increased thigh muscle volume and improved gait speed)",
+    "j": "J Am Geriatr Soc",
+    "y": 2017,
+    "p": "28653345"
+  },
+  "liraglutide→area_postrema_activation": {
+    "a": "Kawatani M, Yamada Y, Kawatani M",
+    "t": "Glucagon-like peptide-1 (GLP-1) action in the mouse area postrema neurons (GLP-1 receptor agonists directly activate area postrema neurons, explaining CNS-mediated nausea effects)",
+    "j": "Peptides",
+    "y": 2018,
+    "p": "30081042"
+  },
+  "liraglutide→gastric_emptying_delayed": {
+    "a": "Camilleri M, Carlson P, Dilmaghani S",
+    "t": "Prevalence and variations in gastric emptying delay in response to GLP-1 receptor agonist liraglutide (Liraglutide delayed gastric emptying of solids; 57% of patients developed delayed gastric emptying)",
+    "j": "Obesity (Silver Spring)",
+    "y": 2024,
+    "p": "37927173"
+  },
+  "osteoarthritis→pain": {
+    "a": "Kidd B",
+    "t": "Mechanisms of pain in osteoarthritis (Malfait AM, Schnitzer TJ: OA pain arises from peripheral and central sensitization mechanisms)",
+    "j": "HSS J",
+    "y": 2012,
+    "p": "23372523"
+  },
+  "omega3_supplement→pain": {
+    "a": "Deng W, Yi Z, Yin E et al.",
+    "t": "Effect of omega-3 polyunsaturated fatty acids supplementation for patients with osteoarthritis: a meta-analysis (Meta-analysis of 9 RCTs (2070 patients): omega-3 significantly relieved OA pain, SMD -0.29)",
+    "j": "J Orthop Surg Res",
+    "y": 2023,
+    "p": "37226250"
+  },
+  "ldl_cholesterol→endothelial": {
+    "a": "Hermida N, Balligand JL",
+    "t": "Low-density lipoprotein-cholesterol-induced endothelial dysfunction and oxidative stress: the role of statins (Chronic LDL-C elevation drives oxidant stress, reduces NO bioavailability, impairs endothelial function)",
+    "j": "Antioxid Redox Signal",
+    "y": 2014,
+    "p": "23924077"
+  },
+  "potassium_deficiency→hypertension": {
+    "a": "Barri YM, Wingo CS",
+    "t": "The effects of potassium depletion and supplementation on blood pressure: a clinical review (Short-term potassium depletion increases mean arterial pressure in normotensive subjects)",
+    "j": "Am J Med Sci",
+    "y": 1997,
+    "p": "9216439"
+  },
+  "hypertension→arterial_stiffness": {
+    "a": "Saz-Lara A, Bruno RM, Cavero-Redondo I et al.",
+    "t": "Association Between Arterial Stiffness and Blood Pressure Progression With Incident Hypertension: A Systematic Review and Meta-Analysis (Saz-Lara A, Bruno RM, Cavero-Redondo I et al: systematic review meta-analysis confirms bidirectionality)",
+    "j": "Front Cardiovasc Med",
+    "y": 2022,
+    "p": "35224042"
+  },
+  "ace_inhibitor→hypertension": {
+    "a": "Peresuodei TS, Gill A, Orji C et al.",
+    "t": "A Comparative Study of the Safety and Efficacy Between Angiotensin-Converting Enzyme Inhibitors and Angiotensin Receptor Blockers on the Management of Hypertension: A Systematic Review (Peresuodei TS, Gill A, Orji C et al: ACE inhibitors and ARBs produce similar well-established BP reductions)",
+    "j": "Cureus",
+    "y": 2024,
+    "p": "38496070"
+  },
+  "potassium_supplement→hypertension": {
+    "a": "Filippini T, Violi F, D'Amico R, Vinceti M",
+    "t": "The effect of potassium supplementation on blood pressure in hypertensive subjects: A systematic review and meta-analysis (Potassium supplementation decreased SBP by 4.48 mmHg and DBP by 2.96 mmHg in hypertensive subjects)",
+    "j": "Int J Cardiol",
+    "y": 2017,
+    "p": "28024910"
+  },
+  "hypertension→arrhythmia": {
+    "a": "Aune D, Mahamat-Saleh Y, Kobeissi E et al.",
+    "t": "Blood pressure, hypertension and the risk of atrial fibrillation: a systematic review and meta-analysis of cohort studies (Hypertension is leading modifiable risk factor for AF, present in >70% of AF patients)",
+    "j": "Eur J Epidemiol",
+    "y": 2023,
+    "p": "36626102"
+  },
+  "homocysteine_elevated→endothelial": {
+    "a": "Lai WK, Kan MY",
+    "t": "Homocysteine-Induced Endothelial Dysfunction (Elevated homocysteine reduces NO bioavailability via eNOS uncoupling, oxidative stress, ER stress)",
+    "j": "Ann Nutr Metab",
+    "y": 2015,
+    "p": "26201664"
+  },
+  "blue_light_exposure→sleep_disruption": {
+    "a": "Chellappa SL, Steiner R, Oelhafen P et al.",
+    "t": "Acute exposure to evening blue-enriched light impacts on human sleep (Evening blue-enriched light exposure suppresses melatonin, delays circadian phase, impairs sleep)",
+    "j": "J Sleep Res",
+    "y": 2013,
+    "p": "23509952"
+  },
+  "sleep_disruption→sleep_debt": {
+    "a": "Dinges DF, Pack F, Williams K et al.",
+    "t": "Cumulative sleepiness, mood disturbance, and psychomotor vigilance performance decrements during a week of sleep restricted to 4-5 hours per night (Dinges DF, Pack F, Williams K et al: repeated nightly sleep restriction produces cumulative sleep debt effect)",
+    "j": "Sleep",
+    "y": 1997,
+    "p": "9231952"
+  },
+  "sleep_debt→fatigue": {
+    "a": "Dinges DF, Pack F, Williams K et al.",
+    "t": "Cumulative sleepiness, mood disturbance, and psychomotor vigilance performance decrements during a week of sleep restricted to 4-5 hours per night (Cumulative nocturnal sleep debt produced escalating subjective sleepiness/fatigue over week of restriction)",
+    "j": "Sleep",
+    "y": 1997,
+    "p": "9231952"
+  },
+  "anemia→fatigue": {
+    "a": "Sobrero A, Puglisi F, Guglielmi A et al.",
+    "t": "Fatigue: a main component of anemia symptomatology (Fatigue is most common clinical symptom of anemia; lower hemoglobin associated with increased fatigue)",
+    "j": "Semin Oncol",
+    "y": 2001,
+    "p": "11395847"
+  },
+  "iron_supplement→fatigue": {
+    "a": "Houston BL, Hurrie D, Graham J et al.",
+    "t": "Efficacy of iron supplementation on fatigue and physical capacity in non-anaemic iron-deficient adults: a systematic review of randomised controlled trials (Systematic review of RCTs: iron supplementation improved fatigue in non-anemic iron-deficient adults)",
+    "j": "BMJ Open",
+    "y": 2018,
+    "p": "29626044"
+  },
+  "alcohol_intake_high→hypertension": {
+    "a": "Di Federico S, Filippini T, Whelton PK et al.",
+    "t": "Alcohol Intake and Blood Pressure Levels: A Dose-Response Meta-Analysis of Nonexperimental Cohort Studies (Di Federico S, Filippini T, Whelton PK et al: linear positive dose-response between alcohol intake and BP change)",
+    "j": "Hypertension",
+    "y": 2023,
+    "p": "37522179"
+  },
+  "nafld→liver_fibrosis": {
+    "a": "Parola M, Pinzani M",
+    "t": "Liver fibrosis in NAFLD/NASH: from pathophysiology towards diagnostic and therapeutic strategies (NAFLD/NASH progresses through inflammation to liver fibrosis, strongest determinant of liver-related outcomes)",
+    "j": "Mol Aspects Med",
+    "y": 2024,
+    "p": "38056058"
+  },
+  "nafld→alt_elevated": {
+    "a": "Oh SY, Cho YK, Kang MS et al.",
+    "t": "The association between increased alanine aminotransferase activity and metabolic factors in nonalcoholic fatty liver disease (Oh SY, Cho YK, Kang MS et al: among 3,091 subjects with fatty liver, ~27% had elevated ALT)",
+    "j": "Metabolism",
+    "y": 2006,
+    "p": "17142131"
+  },
+  "thyroid_hormone_replacement→fatigue": {
+    "a": "Ruíz-Pacheco MG, Hernández I, Hernández-Estrella G et al.",
+    "t": "Severity of Fatigue and Its Relationship with TSH before and after Levothyroxine Replacement Therapy in Patients with Primary Hypothyroidism (After 6 months of levothyroxine, Fatigue Severity Scale scores dropped significantly (53 to 36, p=0.001))",
+    "j": "Biomedicines",
+    "y": 2023,
+    "p": "36979787"
+  },
+  "glucosamine_chondroitin→pain": {
+    "a": "Simental-Mendía M, Sánchez-García A, Vilchez-Cavazos F et al.",
+    "t": "Effect of glucosamine and chondroitin sulfate in symptomatic knee osteoarthritis: a systematic review and meta-analysis of randomized placebo-controlled trials (Systematic review meta-analysis: chondroitin significantly alleviated pain and improved function vs placebo)",
+    "j": "Rheumatol Int",
+    "y": 2018,
+    "p": "29947998"
+  },
+  "multivitamin→fatigue": {
+    "a": "Long SJ, Benton D",
+    "t": "Effects of vitamin and mineral supplementation on stress, mild psychiatric symptoms, and mood in nonclinical samples: a meta-analysis (Long SJ, Benton D: meta-analysis of 8 RCTs (n=1292), multivitamin significantly reduced fatigue, SMD 0.27)",
+    "j": "Psychosom Med",
+    "y": 2013,
+    "p": "23362497"
+  },
+  "melatonin_otc→fatigue": {
+    "a": "Foley HM, Steel AE",
+    "t": "Adverse events associated with oral administration of melatonin: A critical systematic review of clinical evidence (Critical systematic review: most common adverse events of oral melatonin included daytime sleepiness and fatigue)",
+    "j": "Complement Ther Med",
+    "y": 2019,
+    "p": "30670284"
+  },
+  "chronic_stress→headache": {
+    "a": "Sauro KM, Becker WJ",
+    "t": "The stress and migraine interaction (50-80% of patients report stress as precipitating factor for migraine/headache)",
+    "j": "Headache",
+    "y": 2009,
+    "p": "19619238"
+  },
+  "heart_failure→fatigue": {
+    "a": "Williams BA",
+    "t": "The clinical epidemiology of fatigue in newly diagnosed heart failure (Fatigue is most common and distressing symptom of heart failure, reported in >50% of patients)",
+    "j": "BMC Cardiovasc Disord",
+    "y": 2017,
+    "p": "28490326"
+  },
+  "statin→pain": {
+    "a": "Cholesterol Treatment Trialists' Collaboration",
+    "t": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials (Cholesterol Treatment Trialists Collaboration: statin therapy produced 7% relative increase in muscle pain/weakness in year 1)",
+    "j": "Lancet",
+    "y": 2022,
+    "p": "36049498"
+  },
+  "setmelanotide→food_addiction": {
+    "a": "Mifsud F, Chalopin S, Guillon E et al.",
+    "t": "Real-World Efficacy and Safety of Setmelanotide in Adults With Monogenic or Syndromic Obesity: A Prospective Cohort Study (Mifsud F et al: setmelanotide produced significant reductions in hunger (-62%) and food craving (-41%))",
+    "j": "Obesity (Silver Spring)",
+    "y": 2025,
+    "p": "40897637"
+  },
+  "antiseptic_mouthwash→oral_dysbiosis": {
+    "a": "Liu T, Chen YC, Jeng SL et al.",
+    "t": "Short-term effects of Chlorhexidine mouthwash and Listerine on oral microbiome in hospitalized patients (Listerine use produced significant shifts in oral microbiome composition/diversity in hospitalized patients)",
+    "j": "Front Cell Infect Microbiol",
+    "y": 2023,
+    "p": "36816590"
   }
 }
