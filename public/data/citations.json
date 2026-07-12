@@ -2991,5 +2991,47 @@
     "j": "Front Cell Infect Microbiol",
     "y": 2023,
     "p": "36816590"
+  },
+  "caloric_surplus→subcutaneous_fat": {
+    "a": "Cuthbertson DJ, Steele T, Wilding JP et al.",
+    "t": "What have human experimental overfeeding studies taught us about adipose tissue expansion and susceptibility to obesity and metabolic complications? (Human overfeeding studies show sustained positive energy balance drives adipose tissue expansion)",
+    "j": "Int J Obes (Lond)",
+    "y": 2017,
+    "p": "28077863"
+  },
+  "obesity→subcutaneous_fat": {
+    "a": "Wajchenberg BL",
+    "t": "Subcutaneous and visceral adipose tissue: their relation to the metabolic syndrome (Canonical review: subcutaneous adipose tissue is the predominant body fat depot expanded in obesity, alongside visceral fat)",
+    "j": "Endocr Rev",
+    "y": 2000,
+    "p": "11133069"
+  },
+  "subcutaneous_fat→leptin_resistance": {
+    "a": "van Harmelen V, Dicker A, Rydén M et al.",
+    "t": "Increased lipolysis and decreased leptin production by human omental as compared with subcutaneous preadipocytes (van Harmelen V et al: subcutaneous preadipocytes produce significantly more leptin than omental (visceral) preadipocytes; subcutaneous fat is the dominant depot driving circulating leptin levels)",
+    "j": "Diabetes",
+    "y": 2002,
+    "p": "12086930"
+  },
+  "subcutaneous_fat→sex_hormones": {
+    "a": "Nelson LR, Bulun SE",
+    "t": "Estrogen production and action (Nelson LR, Bulun SE: adipose tissue (predominantly peripheral/subcutaneous) is a major site of aromatase-mediated estrogen production, particularly significant postmenopause)",
+    "j": "J Am Acad Dermatol",
+    "y": 2001,
+    "p": "11511861"
+  },
+  "subcutaneous_fat→skin_sagging": {
+    "a": "García Hidalgo L",
+    "t": "Dermatological complications of obesity (Garcia Hidalgo L: dermatological complications of obesity review identifies striae (skin laxity) due to over-extension of subcutaneous adipose tissue)",
+    "j": "Am J Clin Dermatol",
+    "y": 2002,
+    "p": "12180897"
+  },
+  "subcutaneous_fat→visceral_fat": {
+    "a": "Virtue S, Vidal-Puig A",
+    "t": "Adipose tissue expandability, lipotoxicity and the Metabolic Syndrome--an allostatic perspective (Virtue S, Vidal-Puig A: adipose tissue expandability hypothesis -- when subcutaneous fat storage capacity is exceeded or its expansion is impaired, excess lipid is forced into visceral and ectopic depots)",
+    "j": "Biochim Biophys Acta",
+    "y": 2010,
+    "p": "20056169"
   }
 }

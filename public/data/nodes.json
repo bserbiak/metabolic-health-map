@@ -296,7 +296,7 @@
   {
     "i": "obesity",
     "l": "Obesity (BMI>30)",
-    "c": "MH_SX",
+    "c": "SH_BIO",
     "s": 24
   },
   {
@@ -1324,5 +1324,11 @@
     "l": "Reduced Gallbladder\nMotility (CCK Suppression)",
     "c": "SH_BIO",
     "s": 13
+  },
+  {
+    "i": "subcutaneous_fat",
+    "l": "Subcutaneous Adipose\nAccumulation",
+    "c": "SH_BIO",
+    "s": 22
   }
 ]

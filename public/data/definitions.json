@@ -89,5 +89,6 @@
   "xerostomia": "Chronic dry mouth from reduced saliva production — can be caused directly by high blood sugar or as a GLP-1 drug side effect, and itself raises the risk of cavities by removing saliva's protective buffering.",
   "oral_hygiene_poor": "Inadequate brushing, flossing, or dental care, allowing bacterial plaque to accumulate — the root behavioral driver of the entire oral-systemic inflammatory cascade.",
   "linoleic_acid": "Excess intake of omega-6 linoleic acid relative to omega-3 fats (common in many industrial seed oils), which shifts the body's inflammatory signaling machinery toward a more pro-inflammatory state.",
-  "genetic": "Inherited genetic variants that predispose an individual to a given condition, independent of behavior or environment — a background risk factor that other drivers act on top of."
+  "genetic": "Inherited genetic variants that predispose an individual to a given condition, independent of behavior or environment — a background risk factor that other drivers act on top of.",
+  "subcutaneous_fat": "Fat stored just beneath the skin, distinct from the metabolically dangerous visceral depot around the organs. Generally a protective \"buffer\" for excess energy, but a major source of circulating leptin and estrogen production — and when its storage capacity is exceeded, a driver of lipid overflow into visceral fat."
 }

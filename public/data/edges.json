@@ -3773,5 +3773,35 @@
     "s": "bile_supersaturation",
     "t": "pancreatitis_risk",
     "w": 1
+  },
+  {
+    "s": "caloric_surplus",
+    "t": "subcutaneous_fat",
+    "w": 3
+  },
+  {
+    "s": "obesity",
+    "t": "subcutaneous_fat",
+    "w": 3
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "leptin_resistance",
+    "w": 2
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "sex_hormones",
+    "w": 2
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "skin_sagging",
+    "w": 1
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "visceral_fat",
+    "w": 2
   }
 ]
