@@ -1983,8 +1983,7 @@
   {
     "s": "phentermine",
     "t": "insomnia",
-    "w": 1,
-    "x": "tx"
+    "w": 1
   },
   {
     "s": "setmelanotide",
@@ -2762,8 +2761,7 @@
   {
     "s": "adhesive_bandage",
     "t": "skin_irritation",
-    "w": 1,
-    "x": "tx"
+    "w": 1
   },
   {
     "s": "sleep_disruption",
@@ -2900,8 +2898,7 @@
   {
     "s": "antiseptic_mouthwash",
     "t": "oral_dysbiosis",
-    "w": 2,
-    "x": "tx"
+    "w": 2
   },
   {
     "s": "minoxidil_otc",
