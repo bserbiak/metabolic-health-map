@@ -206,12 +206,10 @@ body{background:#eef0f3;color:#26262e;font-family:'JetBrains Mono','SF Mono',mon
 <div id="controls">
   <div class="control-group"><div class="control-group-title tooltip-trigger">Map Physics<span class="tip-icon">?</span>
 <div class="tip" style="width:230px">Live-tune the force simulation. Changes apply immediately and gently reheat the layout. Reset Layout above will snap everything back to the default grid regardless of these settings.</div>
-<div id="physics-tray-toggle" title="Collapse" onclick="togglePhysicsTray()">–</div></div>
-    <div id="physics-tray-body">
+<div id="physics-tray-toggle" title="Expand" onclick="togglePhysicsTray()">+</div></div>
+    <div id="physics-tray-body" class="collapsed">
     <div class="phys-row"><div class="phys-label"><span>Stickiness</span><span class="phys-val" id="pv-stick">38%</span></div><input type="range" class="phys-slider" id="ps-stick" min="10" max="90" value="38" oninput="physUpdate('stick',this.value)"></div>
-    <div class="phys-row"><div class="phys-label"><span>Spread Apart ↔ Clumped</span><span class="phys-val" id="pv-charge">220</span></div><input type="range" class="phys-slider" id="ps-charge" min="20" max="500" value="220" oninput="physUpdate('charge',this.value)"></div>
     <div class="phys-row"><div class="phys-label"><span>Node Group Positioning</span><span class="phys-val" id="pv-cluster">6%</span></div><input type="range" class="phys-slider" id="ps-cluster" min="0" max="20" value="6" oninput="physUpdate('cluster',this.value)"></div>
-    <div class="phys-row"><div class="phys-label"><span>Category Cohesion</span><span class="phys-val" id="pv-cohesion">6%</span></div><input type="range" class="phys-slider" id="ps-cohesion" min="0" max="30" value="6" oninput="physUpdate('cohesion',this.value)"></div>
     <div class="phys-row"><div class="phys-label"><span>Node Spacing</span><span class="phys-val" id="pv-spread">14</span></div><input type="range" class="phys-slider" id="ps-spread" min="0" max="40" value="14" oninput="physUpdate('spread',this.value)"></div>
     <div class="phys-row"><div class="phys-label"><span>Center Pull</span><span class="phys-val" id="pv-center">16%</span></div><input type="range" class="phys-slider" id="ps-center" min="0" max="100" value="16" oninput="physUpdate('center',this.value)"></div>
     <div id="physics-reset-btn" onclick="physResetDefaults()">Reset to defaults</div>

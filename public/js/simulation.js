@@ -49,7 +49,7 @@ function createPlatformRepelForce(activePF, PF, nm, nodeToPF) {
   return force;
 }
 
-const PHYS_DEFAULTS = { stick: 38, charge: 220, cluster: 6, cohesion: 6, spread: 14, center: 16 };
+const PHYS_DEFAULTS = { stick: 38, cluster: 6, spread: 14, center: 16 };
 
 function createPhysUpdate(sim, phys) {
   return function physUpdate(param, rawVal) {
@@ -58,16 +58,9 @@ function createPhysUpdate(sim, phys) {
       phys.stick = v / 100;
       sim.velocityDecay(phys.stick);
       document.getElementById('pv-stick').textContent = v + '%';
-    } else if (param === 'charge') {
-      phys.charge = -v;
-      sim.force('charge').strength(phys.charge);
-      document.getElementById('pv-charge').textContent = v;
     } else if (param === 'cluster') {
       phys.cluster = v / 100;
       document.getElementById('pv-cluster').textContent = v + '%';
-    } else if (param === 'cohesion') {
-      phys.cohesion = v / 1000;
-      document.getElementById('pv-cohesion').textContent = v + '%';
     } else if (param === 'spread') {
       phys.spread = v;
       sim.force('collision').radius(d => d.size + phys.spread);

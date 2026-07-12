@@ -247,7 +247,7 @@ function togglePlatformTray(){
   if(btn){btn.textContent=platformTrayCollapsed?'+':'–';btn.title=platformTrayCollapsed?'Expand':'Collapse';}
 }
 
-let physicsTrayCollapsed=false;
+let physicsTrayCollapsed=true;
 function togglePhysicsTray(){
   physicsTrayCollapsed=!physicsTrayCollapsed;
   const body=document.getElementById('physics-tray-body');
