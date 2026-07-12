@@ -2866,8 +2866,7 @@
   {
     "s": "orlistat",
     "t": "nutrient_deficiency",
-    "w": 1,
-    "x": "tx"
+    "w": 1
   },
   {
     "s": "green_tea_egcg",
