@@ -41,24 +41,14 @@ const g=svg.append('g');
 const platG=g.append('g').attr('class','plat-layer');
 const zb=d3.zoom().scaleExtent([0.08,5]).on('zoom',e=>g.attr('transform',e.transform));
 svg.call(zb);svg.call(zb.transform,d3.zoomIdentity.translate(W/2,H/2).scale(0.35).translate(-W/2,-H/2));
-const sim=d3.forceSimulation(nodes).force('link',d3.forceLink(edges).id(d=>d.id).distance(d=>d.x==='tx'?140:115-d.w*10).strength(d=>d.x==='tx'?0.02:d.w*0.06)).force('charge',d3.forceManyBody().strength(-220)).force('center',d3.forceCenter(W/2,H/2)).force('collision',d3.forceCollide().radius(d=>d.size+14)).force('x',d3.forceX(W/2).strength(0.008)).force('y',d3.forceY(H/2).strength(0.008)).alphaDecay(0.01).velocityDecay(0.38);
+const sim=createSimulation(nodes,edges,W,H);
 
 // Clustering forces
-let physCluster=0.06,physCohesion=0.006,physSpread=14,physCenterPull=0.008,physCharge=-220,physStick=0.38;
-function clusterForce(){let ns;function force(alpha){const s=physCluster;for(const d of ns){const cp=catPos[d.cat];if(!cp)continue;const tx=W/2+cp.tx*W*0.55,ty=H/2+cp.ty*H*0.55;d.vx+=(tx-d.x)*s*alpha;d.vy+=(ty-d.y)*s*alpha;}}force.initialize=function(n){ns=n;};return force;}
-sim.force('cluster',clusterForce());
-function cohesionForce(){let ns;function force(alpha){const s=physCohesion;const cen={},cnt={};for(const d of ns){if(!cen[d.cat]){cen[d.cat]={x:0,y:0};cnt[d.cat]=0;}cen[d.cat].x+=d.x;cen[d.cat].y+=d.y;cnt[d.cat]++;}for(const k in cen){if(cnt[k]){cen[k].x/=cnt[k];cen[k].y/=cnt[k];}}for(const d of ns){const c=cen[d.cat];if(!c)continue;d.vx+=(c.x-d.x)*s*alpha;d.vy+=(c.y-d.y)*s*alpha;}}force.initialize=function(n){ns=n;};return force;}
-sim.force('cohesion',cohesionForce());
-// Platform pull: when platforms are toggled on, gently gather each platform's member
-// nodes toward their own live centroid so the territory pops into a legible pocket
-// without abandoning the underlying causal layout.
-function platformForce(){let ns;function force(alpha){if(!activePF.size)return;const cen={};activePF.forEach(pid=>{let sx=0,sy=0,c=0;PF[pid].nodes.forEach(nid=>{const nd=nm[nid];if(nd&&nd.x!=null){sx+=nd.x;sy+=nd.y;c++;}});if(c)cen[pid]={x:sx/c,y:sy/c};});const s=0.05;for(const d of ns){const memberships=(nodeToPF[d.id]||[]).filter(p=>activePF.has(p));if(!memberships.length)continue;let tx=0,ty=0,c=0;memberships.forEach(pid=>{const ce=cen[pid];if(ce){tx+=ce.x;ty+=ce.y;c++;}});if(!c)continue;tx/=c;ty/=c;d.vx+=(tx-d.x)*s*alpha;d.vy+=(ty-d.y)*s*alpha;}}force.initialize=function(n){ns=n;};return force;}
-sim.force('platform',platformForce());
-// Platform repel: push nodes that are NOT members of an active platform out from
-// inside that platform's territory, so the hull reads as a clean boundary rather
-// than something outside nodes drift through.
-function platformRepelForce(){let ns;function force(alpha){if(!activePF.size)return;const info={};activePF.forEach(pid=>{let sx=0,sy=0,c=0;const pts=[];PF[pid].nodes.forEach(nid=>{const nd=nm[nid];if(nd&&nd.x!=null){sx+=nd.x;sy+=nd.y;c++;pts.push(nd);}});if(!c)return;const cx=sx/c,cy=sy/c;let maxR=0;pts.forEach(p=>{const dx=p.x-cx,dy=p.y-cy;const r=Math.sqrt(dx*dx+dy*dy);if(r>maxR)maxR=r;});info[pid]={cx,cy,r:maxR+34};});const s=0.22;for(const d of ns){const memberships=new Set((nodeToPF[d.id]||[]).filter(p=>activePF.has(p)));activePF.forEach(pid=>{if(memberships.has(pid))return;const ip=info[pid];if(!ip)return;const dx=d.x-ip.cx,dy=d.y-ip.cy;const dist=Math.sqrt(dx*dx+dy*dy)||0.001;if(dist<ip.r){const pushPx=ip.r-dist;const ux=dx/dist,uy=dy/dist;d.vx+=ux*pushPx*s*alpha;d.vy+=uy*pushPx*s*alpha;}});}}force.initialize=function(n){ns=n;};return force;}
-sim.force('platformRepel',platformRepelForce());
+const phys={cluster:0.06,cohesion:0.006,spread:14,center:0.008,charge:-220,stick:0.38};
+sim.force('cluster',createClusterForce(catPos,W,H,phys));
+sim.force('cohesion',createCohesionForce(phys));
+sim.force('platform',createPlatformForce(activePF,PF,nm,nodeToPF));
+sim.force('platformRepel',createPlatformRepelForce(activePF,PF,nm,nodeToPF));
 
 const link=g.append('g').selectAll('line').data(edges).join('line').attr('stroke',d=>valenceColor(d)).attr('stroke-width',d=>d.w*.65).attr('stroke-opacity',.35).attr('stroke-dasharray','none').attr('marker-end',d=>d.x==='tx'?'url(#atx)':'url(#ar)').attr('marker-start',msMarker);
 function polyPoints(sides,r,rotDeg){const pts=[];for(let i=0;i<sides;i++){const a=(Math.PI*2*i/sides)+(rotDeg||0)*Math.PI/180;pts.push((r*Math.cos(a)).toFixed(2)+','+(r*Math.sin(a)).toFixed(2));}return pts.join(' ');}
@@ -266,42 +256,8 @@ function togglePhysicsTray(){
   if(btn){btn.textContent=physicsTrayCollapsed?'+':'–';btn.title=physicsTrayCollapsed?'Expand':'Collapse';}
 }
 
-const PHYS_DEFAULTS={stick:38,charge:220,cluster:6,cohesion:6,spread:14,center:16};
-function physUpdate(param,rawVal){
-  const v=+rawVal;
-  if(param==='stick'){
-    physStick=v/100;
-    sim.velocityDecay(physStick);
-    document.getElementById('pv-stick').textContent=v+'%';
-  }else if(param==='charge'){
-    physCharge=-v;
-    sim.force('charge').strength(physCharge);
-    document.getElementById('pv-charge').textContent=v;
-  }else if(param==='cluster'){
-    physCluster=v/100;
-    document.getElementById('pv-cluster').textContent=v+'%';
-  }else if(param==='cohesion'){
-    physCohesion=v/1000;
-    document.getElementById('pv-cohesion').textContent=v+'%';
-  }else if(param==='spread'){
-    physSpread=v;
-    sim.force('collision').radius(d=>d.size+physSpread);
-    document.getElementById('pv-spread').textContent=v;
-  }else if(param==='center'){
-    physCenterPull=v/2000;
-    sim.force('x').strength(physCenterPull);
-    sim.force('y').strength(physCenterPull);
-    document.getElementById('pv-center').textContent=v+'%';
-  }
-  sim.alpha(0.3).restart();
-}
-function physResetDefaults(){
-  Object.keys(PHYS_DEFAULTS).forEach(param=>{
-    const val=PHYS_DEFAULTS[param];
-    document.getElementById('ps-'+param).value=val;
-    physUpdate(param,val);
-  });
-}
+const physUpdate=createPhysUpdate(sim,phys);
+const physResetDefaults=createPhysResetDefaults(physUpdate);
 
 function updateEdgeToggleUI(){
   const anyOn=showEdgePos||showEdgeNeg||showEdgeNeutral;
