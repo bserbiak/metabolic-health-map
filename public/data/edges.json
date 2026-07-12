@@ -168,7 +168,7 @@
   },
   {
     "s": "alcohol",
-    "t": "nafld",
+    "t": "hepatic_lipogenesis",
     "w": 3
   },
   {
@@ -1965,8 +1965,7 @@
   {
     "s": "green_tea_egcg",
     "t": "mitochondrial",
-    "w": 1,
-    "x": "tx"
+    "w": 1
   },
   {
     "s": "phentermine",
@@ -2077,8 +2076,7 @@
   {
     "s": "adhesive_bandage",
     "t": "injection_site",
-    "w": 1,
-    "x": "tx"
+    "w": 1
   },
   {
     "s": "nausea_vomiting",
@@ -3006,8 +3004,7 @@
   {
     "s": "thyroid_hormone_replacement",
     "t": "mitochondrial",
-    "w": 1,
-    "x": "tx"
+    "w": 1
   },
   {
     "s": "testosterone_replacement",
