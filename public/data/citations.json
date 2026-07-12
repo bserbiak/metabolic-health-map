@@ -1101,5 +1101,1104 @@
     "t": "Independent of the weight-loss-driven bile change, GLP-1 receptor agonism suppresses cholecystokinin (CCK) release, the hormone that normally triggers the gallbladder to contract and empty after a meal; reduced contraction frequency allows bile to stagnate in the gallbladder for longer, giving cholesterol crystals more time to form and aggregate into stones",
     "j": "Multiple pharmacological reviews",
     "y": 2026
+  },
+  "sleep_disruption→chronic_inflammation": {
+    "a": "Irwin MR, Olmstead R, Carroll JE",
+    "t": "Sleep Disturbance, Sleep Duration, and Inflammation: A Systematic Review and Meta-Analysis of Cohort Studies and Experimental Sleep Deprivation (Meta-analysis of 72 studies (n>50,000): sleep disturbance associated with higher CRP and IL-6)",
+    "j": "Biol Psychiatry",
+    "y": 2016,
+    "p": "26140821"
+  },
+  "chronic_stress→visceral_fat": {
+    "a": "Drapeau V, Therrien F, Richard D, Tremblay A",
+    "t": "Is visceral obesity a physiological adaptation to stress? (High glucocorticoid receptor density in visceral adipocytes drives preferential cortisol-mediated visceral fat accumulation)",
+    "j": "Panminerva Med",
+    "y": 2003,
+    "p": "14618117"
+  },
+  "fructose→insulin_resistance": {
+    "a": "Ter Horst KW, Schene MR, Holman R et al.",
+    "t": "Effect of fructose consumption on insulin sensitivity in nondiabetic subjects: a systematic review and meta-analysis of diet-intervention trials (Energy-matched exchange of dietary carbohydrate for fructose promoted hepatic insulin resistance across intervention trials)",
+    "j": "Am J Clin Nutr",
+    "y": 2016,
+    "p": "27935520"
+  },
+  "alcohol→gut_dysbiosis": {
+    "a": "Qamar N, Castano D, Patt C et al.",
+    "t": "Meta-analysis of alcohol induced gut dysbiosis and the resulting behavioral impact (Chronic ethanol exposure reduces microbial diversity, depletes beneficial taxa, expands pro-inflammatory taxa)",
+    "j": "Behav Brain Res",
+    "y": 2019,
+    "p": "31476330"
+  },
+  "alcohol→chronic_inflammation": {
+    "a": "Moura HF, Hansen F, Galland F et al.",
+    "t": "Inflammatory cytokines and alcohol use disorder: systematic review and meta-analysis (Significantly higher IL-6 and CRP in alcohol use disorder vs healthy controls)",
+    "j": "Braz J Psychiatry",
+    "y": 2022,
+    "p": "35995431"
+  },
+  "endocrine_disruptors→insulin_resistance": {
+    "a": "Dagar M, Kumari P, Mirza AMW et al.",
+    "t": "The Hidden Threat: Endocrine Disruptors and Their Impact on Insulin Resistance (BPA exposure linked to altered insulin release, beta-cell dysfunction, and insulin resistance independent of BMI)",
+    "j": "Cureus",
+    "y": 2023,
+    "p": "38021644"
+  },
+  "circadian→insulin_resistance": {
+    "a": "Catalano F, De Vito F, Cassano V et al.",
+    "t": "Circadian Clock Desynchronization and Insulin Resistance (Desynchronization of central and peripheral circadian clocks associated with increased incidence of insulin resistance)",
+    "j": "Int J Environ Res Public Health",
+    "y": 2022,
+    "p": "36612350"
+  },
+  "circadian→gut_dysbiosis": {
+    "a": "Grasa-Ciria D, Couto S, Samatán E et al.",
+    "t": "Disrupted Rhythms, Disrupted Microbes: A Systematic Review of Shift Work and Gut Microbiota Alterations (Systematic review of shift work and gut microbiota: reduced diversity and increased pro-inflammatory genera in night shift workers (small evidence base))",
+    "j": "Nutrients",
+    "y": 2025,
+    "p": "40944282"
+  },
+  "smoking→chronic_inflammation": {
+    "a": "Levitzky YS, Guo CY, Rong J et al.",
+    "t": "Relation of smoking status to a panel of inflammatory markers: the framingham offspring (Framingham Offspring cohort (n=2944): current smokers had significantly elevated inflammatory markers vs never-smokers)",
+    "j": "Atherosclerosis",
+    "y": 2008,
+    "p": "18289552"
+  },
+  "smoking→insulin_resistance": {
+    "a": "Keith RJ, Al Rifai M, Carruba C et al.",
+    "t": "Tobacco Use, Insulin Resistance, and Risk of Type 2 Diabetes: Results from the Multi-Ethnic Study of Atherosclerosis (MESA cohort (n=5,931): tobacco use associated with higher HOMA-IR and increased incident diabetes risk)",
+    "j": "PLoS One",
+    "y": 2016,
+    "p": "27322410"
+  },
+  "nutrient_deficiency→insulin_resistance": {
+    "a": "Wan Nik WNFH, Zulkeflee HA, Ab Rahim SN, Tuan Ismail TS",
+    "t": "Association of vitamin D and magnesium with insulin sensitivity and their influence on glycemic control (Low vitamin D and magnesium status independently associated with reduced insulin sensitivity)",
+    "j": "World J Diabetes",
+    "y": 2023,
+    "p": "36684386"
+  },
+  "genetic→insulin_resistance": {
+    "a": "Brown AE, Walker M",
+    "t": "Genetics of Insulin Resistance and the Metabolic Syndrome (Heritability of insulin resistance ~40-50% after BMI adjustment)",
+    "j": "Curr Cardiol Rep",
+    "y": 2016,
+    "p": "27312935"
+  },
+  "genetic→obesity": {
+    "a": "Min J, Chiu DT, Wang Y",
+    "t": "Variation in the heritability of body mass index based on diverse twin studies: a systematic review (Systematic review of 32 twin studies; BMI heritability estimates 40-75%+)",
+    "j": "Obes Rev",
+    "y": 2013,
+    "p": "23980914"
+  },
+  "early_life→insulin_resistance": {
+    "a": "Jimenez V, Sanchez N, Clark ELM et al.",
+    "t": "Associations of adverse childhood experiences with stress physiology and insulin resistance in adolescents at risk for adult obesity (Adverse childhood experiences associated with higher BMI, waist circumference, fasting insulin, insulin resistance in at-risk adolescents)",
+    "j": "Dev Psychobiol",
+    "y": 2021,
+    "p": "33991342"
+  },
+  "early_life→gut_dysbiosis": {
+    "a": "Reid BM, Horne R, Donzella B et al.",
+    "t": "Microbiota-immune alterations in adolescents following early life adversity: A proof of concept study (Early life adversity associated with altered gut microbiota composition and immune markers (proof-of-concept study))",
+    "j": "Dev Psychobiol",
+    "y": 2021,
+    "p": "33249563"
+  },
+  "early_life→obesity": {
+    "a": "Zhou Y, Sun Y, Pan Y et al.",
+    "t": "Association between adverse childhood experiences and obesity, and sex differences: A systematic review and meta-analysis (Meta-analysis of 71 studies: pooled OR for ACE-obesity association 1.42 (95% CI 1.24-1.63))",
+    "j": "J Psychiatr Res",
+    "y": 2024,
+    "p": "39378571"
+  },
+  "hyperinsulinemia→visceral_fat": {
+    "a": "Templeman NM, Skovsø S, Page MM et al.",
+    "t": "A causal role for hyperinsulinemia in obesity (Chronic hyperinsulinemia is a major driver of ectopic/visceral fat deposition)",
+    "j": "J Endocrinol",
+    "y": 2017,
+    "p": "28052999"
+  },
+  "insulin_resistance→hyperglycemia": {
+    "a": "Sesti G",
+    "t": "Pathophysiology of insulin resistance (Compensatory beta-cell hyperfunction eventually fails, resulting in chronic hyperglycemia)",
+    "j": "Best Pract Res Clin Endocrinol Metab",
+    "y": 2006,
+    "p": "17161338"
+  },
+  "insulin_resistance→dyslipidemia": {
+    "a": "Grundy SM",
+    "t": "Atherogenic dyslipidemia associated with metabolic syndrome and insulin resistance (Insulin resistance is a primary cause of atherogenic dyslipidemia)",
+    "j": "Clin Cornerstone",
+    "y": 2006,
+    "p": "16903166"
+  },
+  "insulin_resistance→endothelial": {
+    "a": "Kim JA, Montagnani M, Koh KK, Quon MJ",
+    "t": "Reciprocal relationships between insulin resistance and endothelial dysfunction: molecular and pathophysiological mechanisms (Insulin resistance impairs PI3K-dependent endothelial signaling; literature frames this as reciprocal)",
+    "j": "Circulation",
+    "y": 2006,
+    "p": "16618833"
+  },
+  "insulin_resistance→prediabetes": {
+    "a": "Mayans L",
+    "t": "Metabolic Syndrome: Insulin Resistance and Prediabetes (Prediabetes defined pathophysiologically as insulin resistance plus beta-cell dysfunction)",
+    "j": "FP Essent",
+    "y": 2015,
+    "p": "26280340"
+  },
+  "insulin_resistance→blood_sugar_spikes": {
+    "a": "Lautt WW",
+    "t": "Postprandial insulin resistance as an early predictor of cardiovascular risk (Insulin resistance is a primary cause of exaggerated postprandial glucose excursions)",
+    "j": "Ther Clin Risk Manag",
+    "y": 2007,
+    "p": "18473001"
+  },
+  "insulin_resistance→brain_fog": {
+    "a": "Ma L, Wang J, Li Y",
+    "t": "Insulin resistance and cognitive dysfunction (Brain insulin resistance is an independent risk factor for cognitive impairment)",
+    "j": "Clin Chim Acta",
+    "y": 2015,
+    "p": "25661087"
+  },
+  "cortisol→insulin_resistance": {
+    "a": "Yokoyama K, Yamada T, Mitani H et al.",
+    "t": "Relationship between hypothalamic-pituitary-adrenal axis dysregulation and insulin resistance in elderly patients with depression (HPA-axis cortisol response correlated with HOMA-IR)",
+    "j": "Psychiatry Res",
+    "y": 2015,
+    "p": "25757913"
+  },
+  "cortisol→visceral_fat": {
+    "a": "Drapeau V, Therrien F, Richard D, Tremblay A",
+    "t": "Is visceral obesity a physiological adaptation to stress? (Same visceral-adipocyte glucocorticoid-receptor mechanism as chronic stress)",
+    "j": "Panminerva Med",
+    "y": 2003,
+    "p": "14618117"
+  },
+  "cortisol→hyperglycemia": {
+    "a": "Khani S, Tayek JA",
+    "t": "Cortisol increases gluconeogenesis in humans: its role in the metabolic syndrome (Cortisol elevates blood glucose by enhancing hepatic gluconeogenesis)",
+    "j": "Clin Sci (Lond)",
+    "y": 2001,
+    "p": "11724664"
+  },
+  "thyroid→obesity": {
+    "a": "Dharia A, Desai D, Desai K",
+    "t": "Exploring the Link Between Thyroid Disorders and Obesity: Mechanisms, Impacts, and Clinical Implications (Hypothyroidism associated with modest weight gain via reduced basal metabolic rate; relationship is bidirectionally complex)",
+    "j": "Endocr Pract",
+    "y": 2025,
+    "p": "39952472"
+  },
+  "adiponectin_low→insulin_resistance": {
+    "a": "Han SJ, Boyko EJ, Fujimoto WY et al.",
+    "t": "Low Plasma Adiponectin Concentrations Predict Increases in Visceral Adiposity and Insulin Resistance (Low plasma adiponectin independently predicted future visceral fat accumulation and insulin resistance)",
+    "j": "J Clin Endocrinol Metab",
+    "y": 2017,
+    "p": "29029184"
+  },
+  "adiponectin_low→chronic_inflammation": {
+    "a": "Villarreal-Molina MT, Antuna-Puente B",
+    "t": "Adiponectin: anti-inflammatory and cardioprotective effects (Adiponectin negatively regulates CRP/TNF-alpha expression and suppresses NF-kB activation)",
+    "j": "Biochimie",
+    "y": 2012,
+    "p": "22796520"
+  },
+  "sns_activation→insulin_resistance": {
+    "a": "Esler M, Rumantir M, Wiesner G et al.",
+    "t": "Sympathetic nervous system and insulin resistance: from obesity to diabetes (Sympathetic overactivity reduces skeletal muscle glucose uptake via vasoconstriction)",
+    "j": "Am J Hypertens",
+    "y": 2001,
+    "p": "11721888"
+  },
+  "glp1_impairment→hyperglycemia": {
+    "a": "Rabbani N, Thornalley PJ",
+    "t": "Unraveling the impaired incretin effect in obesity and type 2 diabetes: Key role of hyperglycemia-induced unscheduled glycolysis and glycolytic overload (Impaired incretin (GLP-1) effect linked to chronic hyperglycemia in T2D)",
+    "j": "Diabetes Res Clin Pract",
+    "y": 2024,
+    "p": "39447679"
+  },
+  "chronic_inflammation→oxidative_stress": {
+    "a": "Khansari N, Shakiba Y, Mahmoudi M",
+    "t": "Chronic inflammation and oxidative stress as a major cause of age-related diseases and cancer (ROS trigger pro-inflammatory cytokines which generate more ROS, a self-sustaining cycle)",
+    "j": "Recent Pat Inflamm Allergy Drug Discov",
+    "y": 2009,
+    "p": "19149749"
+  },
+  "chronic_inflammation→beta_cell": {
+    "a": "Ogihara T, Mirmira RG",
+    "t": "An islet in distress: β cell failure in type 2 diabetes (Inflammatory cytokines drive progressive beta-cell dysfunction via NF-kB and NLRP3 inflammasome)",
+    "j": "J Diabetes Investig",
+    "y": 2010,
+    "p": "24843420"
+  },
+  "chronic_inflammation→immune_dysfunction": {
+    "a": "Kanterman J, Sade-Feldman M, Baniyash M",
+    "t": "New insights into chronic inflammation-induced immunosuppression (Chronic inflammation drives accumulation of immune-suppressor cells and NK/T-cell dysfunction)",
+    "j": "Semin Cancer Biol",
+    "y": 2012,
+    "p": "22387003"
+  },
+  "chronic_inflammation→hypercoag": {
+    "a": "Krychtiuk KA, Kastl SP, Speidl WS, Wojta J",
+    "t": "Inflammation and coagulation in atherosclerosis (Tissue factor, thrombin, fibrinogen mechanistically linked to inflammatory disease; CRP promotes prothrombotic clot structure)",
+    "j": "Hamostaseologie",
+    "y": 2013,
+    "p": "24043155"
+  },
+  "chronic_inflammation→anxiety": {
+    "a": "Costello H, Gould RL, Abrol E, Howard R",
+    "t": "Systematic review and meta-analysis of the association between peripheral inflammatory cytokines and generalised anxiety disorder (Meta-analysis of 14 studies (1188 GAD patients vs 10,623 controls): significantly raised CRP, IFN-gamma, TNF-alpha)",
+    "j": "BMJ Open",
+    "y": 2019,
+    "p": "31326932"
+  },
+  "chronic_inflammation→mood_instability": {
+    "a": "Jones BDM, Daskalakis ZJ, Carvalho AF et al.",
+    "t": "Inflammation as a treatment target in mood disorders: review (Inflammatory cytokines reliably elevated in a significant proportion of patients with mood disorders)",
+    "j": "BJPsych Open",
+    "y": 2020,
+    "p": "32498754"
+  },
+  "mitochondrial→insulin_resistance": {
+    "a": "Montgomery MK, Turner N",
+    "t": "Mitochondrial dysfunction and insulin resistance: an update (Mitochondrial bioenergetic/biogenesis defects consistently found in insulin-resistant muscle/liver)",
+    "j": "Endocr Connect",
+    "y": 2015,
+    "p": "25385852"
+  },
+  "gut_dysbiosis→immune_dysfunction": {
+    "a": "Levy M, Kolodziejczyk AA, Thaiss CA, Elinav E",
+    "t": "Dysbiosis and the immune system (Dysbiosis compromises epithelial barrier integrity and triggers aberrant immune activation)",
+    "j": "Nat Rev Immunol",
+    "y": 2017,
+    "p": "28260787"
+  },
+  "gut_dysbiosis→insulin_resistance": {
+    "a": "Semo D, Reinecke H, Godfrey R",
+    "t": "Gut microbiome regulates inflammation and insulin resistance: a novel therapeutic target to improve insulin sensitivity (Gut microbiota metabolites linked to inflammatory cytokines and insulin resistance)",
+    "j": "Signal Transduct Target Ther",
+    "y": 2024,
+    "p": "38378663"
+  },
+  "gut_dysbiosis→constipation": {
+    "a": "Ohkusa T, Koido S, Nishikawa Y, Sato N",
+    "t": "Gut Microbiota and Chronic Constipation: A Review and Update (16S rRNA studies demonstrate gut microbiota dysbiosis associated with chronic constipation)",
+    "j": "Front Med (Lausanne)",
+    "y": 2019,
+    "p": "30809523"
+  },
+  "gut_dysbiosis→diarrhea": {
+    "a": "Li Y, Xia S, Jiang X et al.",
+    "t": "Gut Microbiota and Diarrhea: An Updated Review (Diarrheal patients show gut microbiota dysbiosis; pathogen infection and dysbiosis mutually reinforce)",
+    "j": "Front Cell Infect Microbiol",
+    "y": 2021,
+    "p": "33937093"
+  },
+  "gut_dysbiosis→food_intolerance": {
+    "a": "Crabtree D, Seidler K, Barrow M",
+    "t": "Pathophysiological mechanisms of gut dysbiosis and food allergy and an investigation of probiotics as an intervention for atopic disease (Gut dysbiosis mechanistically linked to food intolerance/allergy pathogenesis)",
+    "j": "Clin Nutr ESPEN",
+    "y": 2025,
+    "p": "39571752"
+  },
+  "gut_dysbiosis→mood_instability": {
+    "a": "Mohan A, Godugu S, Joshi SS et al.",
+    "t": "Gut-brain axis: altered microbiome and depression - review (Dysbiosis of gut commensals observed in depression/mood disorder patients)",
+    "j": "Ann Med Surg (Lond)",
+    "y": 2023,
+    "p": "37228982"
+  },
+  "leaky_gut→chronic_inflammation": {
+    "a": "Michielan A, D'Incà R",
+    "t": "Intestinal Permeability in Inflammatory Bowel Disease: Pathogenesis, Clinical Evaluation, and Therapy of Leaky Gut (Defective mucosal barrier increases intestinal permeability, triggering immune activation and inflammation)",
+    "j": "Mediators Inflamm",
+    "y": 2015,
+    "p": "26582965"
+  },
+  "ages→chronic_inflammation": {
+    "a": "Davis KE, Prasad C, Vijayagopal P et al.",
+    "t": "Advanced Glycation End Products, Inflammation, and Chronic Metabolic Diseases: Links in a Chain? (AGEs are proinflammatory; RAGE receptor binding amplifies inflammatory signaling)",
+    "j": "Crit Rev Food Sci Nutr",
+    "y": 2016,
+    "p": "25259686"
+  },
+  "beta_cell→hyperglycemia": {
+    "a": "Kaiser N, Leibowitz G, Nesher R",
+    "t": "Glucotoxicity and beta-cell failure in type 2 diabetes mellitus (Beta-cell failure impairs insulin secretion, worsening hyperglycemia; glucotoxicity worsens beta-cell function in turn)",
+    "j": "J Pediatr Endocrinol Metab",
+    "y": 2003,
+    "p": "12585335"
+  },
+  "autophagy_impaired→chronic_inflammation": {
+    "a": "Matsuzawa-Ishimoto Y, Hwang S, Cadwell K",
+    "t": "Autophagy and Inflammation (Autophagy normally controls inflammation via innate immune signaling regulation; impairment linked to elevated ER stress/inflammation)",
+    "j": "Annu Rev Immunol",
+    "y": 2018,
+    "p": "29144836"
+  },
+  "adipose_dysfunction→insulin_resistance": {
+    "a": "Mlinar B, Marc J",
+    "t": "New insights into adipose tissue dysfunction in insulin resistance (Bidirectional relationship: adipose tissue insulin resistance promotes metabolic syndrome and vice versa)",
+    "j": "Clin Chem Lab Med",
+    "y": 2011,
+    "p": "21892913"
+  },
+  "epigenetic→insulin_resistance": {
+    "a": "Klimczak S, Śliwińska A",
+    "t": "Epigenetic regulation of inflammation in insulin resistance (Hypomethylation of SOCS3 increases insulin-resistance risk; altered histone marks increase inflammatory phenotype)",
+    "j": "Semin Cell Dev Biol",
+    "y": 2024,
+    "p": "36109307"
+  },
+  "epigenetic→obesity": {
+    "a": "Ouni M, Schürmann A",
+    "t": "Epigenetic contribution to obesity (DNA methylation and microRNA changes documented in obese human/rodent models)",
+    "j": "Mamm Genome",
+    "y": 2020,
+    "p": "32279091"
+  },
+  "ceramide→insulin_resistance": {
+    "a": "Chavez JA, Summers SA",
+    "t": "A ceramide-centric view of insulin resistance (Ceramide activates PP2A, keeping Akt/PKB dephosphorylated, directly inhibiting insulin signal transduction)",
+    "j": "Cell Metab",
+    "y": 2012,
+    "p": "22560211"
+  },
+  "visceral_fat→chronic_inflammation": {
+    "a": "Alexopoulos N, Katritsis D, Raggi P",
+    "t": "Visceral adipose tissue as a source of inflammation and promoter of atherosclerosis (Visceral adipose tissue expansion leads to macrophage infiltration and sustained low-grade inflammation)",
+    "j": "Atherosclerosis",
+    "y": 2014,
+    "p": "24529130"
+  },
+  "visceral_fat→insulin_resistance": {
+    "a": "Zhang M, Hu T, Zhang S, Zhou L",
+    "t": "Associations of Different Adipose Tissue Depots with Insulin Resistance: A Systematic Review and Meta-analysis of Observational Studies (Meta-analysis of 40 studies: visceral fat mass had the strongest correlation with HOMA-IR (r=0.570))",
+    "j": "Sci Rep",
+    "y": 2015,
+    "p": "26686961"
+  },
+  "visceral_fat→adiponectin_low": {
+    "a": "Han SJ, Boyko EJ, Fujimoto WY et al.",
+    "t": "Low Plasma Adiponectin Concentrations Predict Increases in Visceral Adiposity and Insulin Resistance (Visceral abdominal fat negatively associated with adiponectin concentration)",
+    "j": "J Clin Endocrinol Metab",
+    "y": 2017,
+    "p": "29029184"
+  },
+  "visceral_fat→sleep_apnea": {
+    "a": "Harada Y, Oga T, Chihara Y et al.",
+    "t": "Differences in associations between visceral fat accumulation and obstructive sleep apnea by sex (OSA independently associated with visceral fat area in men)",
+    "j": "Ann Am Thorac Soc",
+    "y": 2014,
+    "p": "24471804"
+  },
+  "nafld→chronic_inflammation": {
+    "a": "Fontes-Cal TCM, Mattos RT, Medeiros NI et al.",
+    "t": "Crosstalk Between Plasma Cytokines, Inflammation, and Liver Damage as a New Strategy to Monitoring NAFLD Progression (CRP, IL-6, TNF-alpha elevated in NAFLD/NASH; IL-6 increases further with fibrosis severity)",
+    "j": "Front Immunol",
+    "y": 2021,
+    "p": "34447378"
+  },
+  "nafld→t2d": {
+    "a": "Mantovani A, Byrne CD, Bonora E, Targher G",
+    "t": "Nonalcoholic Fatty Liver Disease and Risk of Incident Type 2 Diabetes: A Meta-analysis (Meta-analysis: NAFLD roughly doubles the risk of incident type 2 diabetes)",
+    "j": "Diabetes Care",
+    "y": 2018,
+    "p": "29358469"
+  },
+  "nafld→cvd": {
+    "a": "Targher G, Byrne CD, Lonardo A et al.",
+    "t": "Non-alcoholic fatty liver disease and risk of incident cardiovascular disease: A meta-analysis (Meta-analysis of 16 studies (34,043 adults): NAFLD associated with increased CVD event risk)",
+    "j": "J Hepatol",
+    "y": 2016,
+    "p": "27212244"
+  },
+  "hyperglycemia→oxidative_stress": {
+    "a": "Yan LJ",
+    "t": "Pathogenesis of chronic hyperglycemia: from reductive stress to oxidative stress (Chronic hyperglycemia drives ROS production and oxidative stress as core pathogenic mechanism of diabetic complications)",
+    "j": "J Diabetes Res",
+    "y": 2014,
+    "p": "25019091"
+  },
+  "hyperglycemia→endothelial": {
+    "a": "Bakker W, Eringa EC, Sipkema P, van Hinsbergh VW",
+    "t": "Endothelial dysfunction and diabetes: roles of hyperglycemia, impaired insulin signaling and obesity (Hyperglycemia drives endothelial dysfunction via reduced NO bioavailability, oxidative stress, inflammatory signaling)",
+    "j": "Cell Tissue Res",
+    "y": 2009,
+    "p": "18941783"
+  },
+  "hyperglycemia→blood_sugar_spikes": {
+    "a": "Standl E, Schnell O, Ceriello A",
+    "t": "Postprandial hyperglycemia and glycemic variability: should we care? (Postprandial glucose spikes tied to oxidative stress/endothelial dysfunction; independent CV risk factor)",
+    "j": "Diabetes Care",
+    "y": 2011,
+    "p": "21525442"
+  },
+  "hyperglycemia→skin_elasticity": {
+    "a": "Gkogkolou P, Böhm M",
+    "t": "Advanced glycation end products: Key players in skin aging? (Chronic hyperglycemia accelerates AGE formation/crosslinking in dermal collagen, causing stiffness)",
+    "j": "Dermatoendocrinol",
+    "y": 2012,
+    "p": "23467327"
+  },
+  "obesity→visceral_fat": {
+    "a": "Revelo XS, Luck H, Winer S, Winer DA",
+    "t": "Morphological and inflammatory changes in visceral adipose tissue during obesity (Chronic nutrient excess in obesity drives VAT expansion, adipocyte hypertrophy, hypoxia and inflammation)",
+    "j": "Endocr Pathol",
+    "y": 2014,
+    "p": "24356782"
+  },
+  "obesity→sleep_apnea": {
+    "a": "Esmaeili N, Gell L, Imler T et al.",
+    "t": "The relationship between obesity and obstructive sleep apnea in four community-based cohorts: an individual participant data meta-analysis of 12,860 adults (Large IPD meta-analysis (12,860 adults): obesity is a well-established risk factor for OSA)",
+    "j": "EClinicalMedicine",
+    "y": 2025,
+    "p": "40330547"
+  },
+  "obesity→chronic_inflammation": {
+    "a": "Khanna D, Khanna S, Khanna P et al.",
+    "t": "Obesity: A Chronic Low-Grade Inflammation and Its Markers (Obesity drives elevated TNF-alpha, IL-6, CRP via hypertrophic adipocyte/macrophage crosstalk)",
+    "j": "Cureus",
+    "y": 2022,
+    "p": "35386146"
+  },
+  "obesity→pain": {
+    "a": "Zheng H, Chen C",
+    "t": "Body mass index and risk of knee osteoarthritis: systematic review and meta-analysis of prospective studies (Pooled OR for knee OA in obese vs normal-weight was 2.63 (95% CI 2.28-3.05))",
+    "j": "BMJ Open",
+    "y": 2015,
+    "p": "26656979"
+  },
+  "obesity→hypertension": {
+    "a": "Deng G, Yin L, Liu W et al.",
+    "t": "Associations of anthropometric adiposity indexes with hypertension risk: A systematic review and meta-analysis including PURE-China (BMI, waist circumference, WHR, WHtR all significantly associated with increased hypertension risk)",
+    "j": "Medicine (Baltimore)",
+    "y": 2018,
+    "p": "30508913"
+  },
+  "obesity→cancer": {
+    "a": "Lauby-Secretan B, Scoccianti C, Loomis D et al.",
+    "t": "Body Fatness and Cancer--Viewpoint of the IARC Working Group (IARC review of >1000 studies: convincing evidence excess body fat causes esophageal, pancreatic, colorectal and other cancers)",
+    "j": "N Engl J Med",
+    "y": 2016,
+    "p": "27557308"
+  },
+  "obesity→mobility_issues": {
+    "a": "Vincent HK, Vincent KR, Lamb KM",
+    "t": "Obesity and mobility disability in the older adult (BMI and waist circumference are consistent predictors of onset/worsening mobility disability)",
+    "j": "Obes Rev",
+    "y": 2010,
+    "p": "20059707"
+  },
+  "hyperglycemia→cvd": {
+    "a": "Zhang Y, Hu G, Yuan Z, Chen L",
+    "t": "Glycosylated hemoglobin in relationship to cardiovascular outcomes and death in patients with type 2 diabetes: a systematic review and meta-analysis (Each 1% increase in HbA1c associated with RR 1.17 (95% CI 1.12-1.23) for CVD)",
+    "j": "PLoS One",
+    "y": 2012,
+    "p": "22912709"
+  },
+  "hyperglycemia→cancer": {
+    "a": "Huang X, Li H, Zhao L et al.",
+    "t": "Prediabetes increases the risk of pancreatic cancer: A meta-analysis of longitudinal observational studies (Meta-analysis of 9 cohort studies (26.4M subjects): prediabetes/hyperglycemia associated with RR 1.42 for pancreatic cancer)",
+    "j": "PLoS One",
+    "y": 2024,
+    "p": "39405289"
+  },
+  "sleep_apnea→insulin_resistance": {
+    "a": "Adeva-Andany MM, Domínguez-Montero A, Castro-Quintela E et al.",
+    "t": "Hypoxia-Induced Insulin Resistance Mediates the Elevated Cardiovascular Risk in Patients with Obstructive Sleep Apnea: A Comprehensive Review (Intermittent hypoxia and sleep fragmentation in OSA activate HPA axis/sympathetic system, driving insulin resistance)",
+    "j": "Rev Cardiovasc Med",
+    "y": 2024,
+    "p": "39076340"
+  },
+  "prediabetes→t2d": {
+    "a": "Hu S, Ji W, Zhang Y et al.",
+    "t": "Risk factors for progression to type 2 diabetes in prediabetes: a systematic review and meta-analysis (Pooled incidence of progression from prediabetes to T2D was 42.3 per 1000 person-years)",
+    "j": "BMC Public Health",
+    "y": 2025,
+    "p": "40165126"
+  },
+  "t2d→ckd": {
+    "a": "Fenta ET, Eshetu HB, Kebede N et al.",
+    "t": "Prevalence and predictors of chronic kidney disease among type 2 diabetic patients worldwide, systematic review and meta-analysis (Pooled CKD prevalence among T2D patients was 27% (95% CI 21-33%))",
+    "j": "Diabetol Metab Syndr",
+    "y": 2023,
+    "p": "38012781"
+  },
+  "t2d→retinopathy": {
+    "a": "Cioana M, Deng J, Nadarajah A et al.",
+    "t": "Global Prevalence of Diabetic Retinopathy in Pediatric Type 2 Diabetes: A Systematic Review and Meta-analysis (Swedish registry study of 77,681 newly diagnosed T2D patients: 17.2% already had retinopathy at diagnosis)",
+    "j": "JAMA Netw Open",
+    "y": 2023,
+    "p": "36930156"
+  },
+  "t2d→alzheimers": {
+    "a": "Athanasaki A, Melanis K, Tsantzali I et al.",
+    "t": "Type 2 Diabetes Mellitus as a Risk Factor for Alzheimer's Disease: Review and Meta-Analysis (Meta-analysis of 14 prospective studies: T2DM associated with 60% higher risk of all-cause dementia)",
+    "j": "Biomedicines",
+    "y": 2022,
+    "p": "35453527"
+  },
+  "t2d→depression": {
+    "a": "Wang F, Wang S, Zong QQ et al.",
+    "t": "Prevalence of comorbid major depressive disorder in Type 2 diabetes: a meta-analysis of comparative and epidemiological studies (People with T2D had higher odds of major depressive disorder vs general population (OR 1.73))",
+    "j": "Diabet Med",
+    "y": 2019,
+    "p": "31127631"
+  },
+  "t2d→pad": {
+    "a": "Verma S, Leiter LA, Mangla KK et al.",
+    "t": "Epidemiology and Burden of Peripheral Artery Disease in People With Type 2 Diabetes: A Systematic Literature Review (T2D is a well-established risk factor for PAD)",
+    "j": "Diabetes Ther",
+    "y": 2024,
+    "p": "39023686"
+  },
+  "t2d→ed": {
+    "a": "Kouidrat Y, Pizzol D, Cosco T et al.",
+    "t": "High prevalence of erectile dysfunction in diabetes: a systematic review and meta-analysis of 145 studies (Meta-analysis of 145 studies (88,577 men): ED prevalence 66.3% in T2D, OR 3.62 vs healthy controls)",
+    "j": "Diabet Med",
+    "y": 2017,
+    "p": "28722225"
+  },
+  "cvd→heart_failure": {
+    "a": "Bakhshi H, Ambale-Venkatesh B, Yang X et al.",
+    "t": "Progression of Coronary Artery Calcium and Incident Heart Failure: The Multi-Ethnic Study of Atherosclerosis (Coronary artery calcium progression associated with increased heart failure risk, independent of overt coronary heart disease)",
+    "j": "J Am Heart Assoc",
+    "y": 2017,
+    "p": "28428195"
+  },
+  "ckd→cvd": {
+    "a": "Major RW, Cheng MRI, Grant RA et al.",
+    "t": "Cardiovascular disease risk factors in chronic kidney disease: A systematic review and meta-analysis (Review of 21 cohorts (27,465 individuals): CKD independently associated with increased cardiovascular risk)",
+    "j": "PLoS One",
+    "y": 2018,
+    "p": "29561894"
+  },
+  "pain→chronic_inflammation": {
+    "a": "Jin X, Beguerie JR, Zhang W et al.",
+    "t": "Circulating C reactive protein in osteoarthritis: a systematic review and meta-analysis (OA/joint pain associated with elevated circulating CRP; synovial fluid IL-6 correlates strongly with systemic CRP)",
+    "j": "Ann Rheum Dis",
+    "y": 2015,
+    "p": "24363360"
+  },
+  "semaglutide→visceral_fat": {
+    "a": "Kadowaki T, Nishida T, Ogawa W et al.",
+    "t": "Effect of once-weekly subcutaneous semaglutide on abdominal visceral fat area in Japanese adults with overweight and obesity: A post hoc analysis of the STEP 6 trial (STEP 6 post-hoc: abdominal visceral fat reduced 40.0% (2.4mg) vs 6.9% placebo over 68 weeks)",
+    "j": "Obes Res Clin Pract",
+    "y": 2025,
+    "p": "40189961"
+  },
+  "semaglutide→insulin_resistance": {
+    "a": "Fonseca VA, Capehorn MS, Garg SK et al.",
+    "t": "Reductions in Insulin Resistance are Mediated Primarily via Weight Loss in Subjects With Type 2 Diabetes on Semaglutide (SUSTAIN 1-3: semaglutide reduced HOMA-IR vs comparators (70-94% mediated via weight loss))",
+    "j": "J Clin Endocrinol Metab",
+    "y": 2019,
+    "p": "30938762"
+  },
+  "semaglutide→hyperglycemia": {
+    "a": "Sorli C, Harashima SI, Tsoukas GM et al.",
+    "t": "Efficacy and safety of once-weekly semaglutide monotherapy versus placebo in patients with type 2 diabetes (SUSTAIN 1): a double-blind, randomised, placebo-controlled, parallel-group, multinational, multicentre phase 3a trial (SUSTAIN 1 RCT: semaglutide produced clinically significant HbA1c reductions in treatment-naive T2D patients)",
+    "j": "Lancet Diabetes Endocrinol",
+    "y": 2017,
+    "p": "28110911"
+  },
+  "semaglutide→food_addiction": {
+    "a": "Blundell J, Finlayson G, Axelsen M et al.",
+    "t": "Effects of once-weekly semaglutide on appetite, energy intake, control of eating, food preference and body weight in subjects with obesity (RCT substudy: semaglutide produced less hunger, better control of eating, reduced food cravings vs placebo)",
+    "j": "Diabetes Obes Metab",
+    "y": 2017,
+    "p": "28266779"
+  },
+  "semaglutide→nafld": {
+    "a": "Newsome PN, Buchholtz K, Cusi K et al.",
+    "t": "A Placebo-Controlled Trial of Subcutaneous Semaglutide in Nonalcoholic Steatohepatitis (72-week phase 2 RCT: semaglutide produced significantly higher NASH resolution than placebo)",
+    "j": "N Engl J Med",
+    "y": 2021,
+    "p": "33185364"
+  },
+  "semaglutide→chronic_inflammation": {
+    "a": "Verma S, Bhatta M, Davies M et al.",
+    "t": "Effects of once-weekly semaglutide 2.4 mg on C-reactive protein in adults with overweight or obesity (STEP 1, 2, and 3): Exploratory analyses of three randomised, double-blind, placebo-controlled, phase 3 trials (STEP 1-3 exploratory analyses: semaglutide 2.4mg significantly reduced hs-CRP vs placebo)",
+    "j": "EClinicalMedicine",
+    "y": 2023,
+    "p": "36467859"
+  },
+  "semaglutide→cvd": {
+    "a": "Lincoff AM, Brown-Frandsen K, Colhoun HM et al.",
+    "t": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes (SELECT trial (17,604 patients): semaglutide reduced MACE (6.5% vs 8.0%; HR 0.80))",
+    "j": "N Engl J Med",
+    "y": 2023,
+    "p": "37952131"
+  },
+  "semaglutide→t2d": {
+    "a": "Sorli C, Harashima SI, Tsoukas GM et al.",
+    "t": "Efficacy and safety of once-weekly semaglutide monotherapy versus placebo in patients with type 2 diabetes (SUSTAIN 1): a double-blind, randomised, placebo-controlled, parallel-group, multinational, multicentre phase 3a trial (SUSTAIN 1 RCT)",
+    "j": "Lancet Diabetes Endocrinol",
+    "y": 2017,
+    "p": "28110911"
+  },
+  "tirzepatide→visceral_fat": {
+    "a": "Look M, Dunn JP, Kushner RF et al.",
+    "t": "Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study of adults with obesity or overweight (SURMOUNT-1 DXA substudy: tirzepatide significantly reduced visceral fat mass and waist circumference vs placebo)",
+    "j": "Diabetes Obes Metab",
+    "y": 2025,
+    "p": "39996356"
+  },
+  "tirzepatide→insulin_resistance": {
+    "a": "Lee CJ, Mao H, Thieu VT et al.",
+    "t": "Tirzepatide as Monotherapy Improved Markers of Beta-cell Function and Insulin Sensitivity in Type 2 Diabetes (SURPASS-1) (SURPASS-1: tirzepatide reduced fasting insulin (up to 12%) and HOMA2-IR (up to 23%) vs placebo)",
+    "j": "J Endocr Soc",
+    "y": 2023,
+    "p": "37153701"
+  },
+  "tirzepatide→hyperglycemia": {
+    "a": "Rosenstock J, Wysham C, Frías JP et al.",
+    "t": "Efficacy and safety of a novel dual GIP and GLP-1 receptor agonist tirzepatide in patients with type 2 diabetes (SURPASS-1): a double-blind, randomised, phase 3 trial (SURPASS-1: tirzepatide reduced HbA1c by up to 2.07% vs placebo)",
+    "j": "Lancet",
+    "y": 2021,
+    "p": "34186022"
+  },
+  "tirzepatide→nafld": {
+    "a": "Loomba R, Hartman ML, Lawitz EJ et al.",
+    "t": "Tirzepatide for Metabolic Dysfunction-Associated Steatohepatitis with Liver Fibrosis (Phase 2 SYNERGY-NASH: 62% of participants on 15mg tirzepatide achieved MASH resolution without worsening fibrosis vs 10% placebo)",
+    "j": "N Engl J Med",
+    "y": 2024,
+    "p": "38856224"
+  },
+  "tirzepatide→t2d": {
+    "a": "Rosenstock J, Wysham C, Frías JP et al.",
+    "t": "Efficacy and safety of a novel dual GIP and GLP-1 receptor agonist tirzepatide in patients with type 2 diabetes (SURPASS-1): a double-blind, randomised, phase 3 trial (SURPASS-1)",
+    "j": "Lancet",
+    "y": 2021,
+    "p": "34186022"
+  },
+  "liraglutide→obesity": {
+    "a": "Pi-Sunyer X, Astrup A, Fujioka K et al.",
+    "t": "A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management (SCALE Obesity and Prediabetes RCT (n=3731): liraglutide 3.0mg produced -8.4kg vs -2.8kg placebo over 56 weeks)",
+    "j": "N Engl J Med",
+    "y": 2015,
+    "p": "26132939"
+  },
+  "liraglutide→insulin_resistance": {
+    "a": "Mashayekhi M, Nian H, Mayfield D et al.",
+    "t": "Weight Loss-Independent Effect of Liraglutide on Insulin Sensitivity in Individuals With Obesity and Prediabetes (Liraglutide improved HOMA-IR, HOMA2, Matsuda index within 2 weeks, prior to significant weight loss)",
+    "j": "Diabetes",
+    "y": 2024,
+    "p": "37874653"
+  },
+  "liraglutide→hyperglycemia": {
+    "a": "Flint A, Kapitza C, Hindsberger C, Zdravkovic M",
+    "t": "The once-daily human glucagon-like peptide-1 (GLP-1) analog liraglutide improves postprandial glucose levels in type 2 diabetes patients (Fasting plasma glucose significantly decreased at all liraglutide doses vs placebo)",
+    "j": "Adv Ther",
+    "y": 2011,
+    "p": "21340616"
+  },
+  "liraglutide→t2d": {
+    "a": "Nauck M, Frid A, Hermansen K et al.",
+    "t": "Long-term efficacy and safety comparison of liraglutide, glimepiride and placebo, all in combination with metformin in type 2 diabetes: 2-year results from the LEAD-2 study (LEAD-2: liraglutide produced significant, durable HbA1c reductions over 2 years)",
+    "j": "Diabetes Obes Metab",
+    "y": 2013,
+    "p": "22985213"
+  },
+  "metformin→hyperglycemia": {
+    "a": "",
+    "t": "Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34). UK Prospective Diabetes Study (UKPDS) Group (UKPDS 34: intensive glucose control with metformin reduced diabetes-related endpoints)",
+    "j": "Lancet",
+    "y": 1998,
+    "p": "9742977"
+  },
+  "metformin→t2d": {
+    "a": "",
+    "t": "Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34). UK Prospective Diabetes Study (UKPDS) Group (UKPDS 34: landmark trial establishing metformin as first-line T2D therapy)",
+    "j": "Lancet",
+    "y": 1998,
+    "p": "9742977"
+  },
+  "semaglutide→thyroid_tumor_risk": {
+    "a": "Morales DR, Bu F, Viernes B et al.",
+    "t": "Risk of Thyroid Tumors With GLP-1 Receptor Agonists: A Retrospective Cohort Study (Retrospective cohort of 460,032 GLP-1RA users: no statistically significant increased thyroid tumor risk in humans (FDA boxed warning is rodent-based))",
+    "j": "Diabetes Care",
+    "y": 2025,
+    "p": "40465422"
+  },
+  "tirzepatide→nausea_vomiting": {
+    "a": "Mishra R, Raj R, Elshimy G et al.",
+    "t": "Adverse Events Related to Tirzepatide (Meta-analysis: nausea incidence 20.43% (tirzepatide) vs 10.47% (comparators), RR 2.90)",
+    "j": "J Endocr Soc",
+    "y": 2023,
+    "p": "36789109"
+  },
+  "semaglutide→injection_site": {
+    "a": "Frías JP, Davies MJ, Rosenstock J et al.",
+    "t": "Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes (SURPASS-2 head-to-head: injection site reactions 0.4% (semaglutide 1mg) vs 3.4-5.1% (tirzepatide))",
+    "j": "N Engl J Med",
+    "y": 2021,
+    "p": "34170647"
+  },
+  "tirzepatide→injection_site": {
+    "a": "Frías JP, Davies MJ, Rosenstock J et al.",
+    "t": "Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes (SURPASS-2 head-to-head trial)",
+    "j": "N Engl J Med",
+    "y": 2021,
+    "p": "34170647"
+  },
+  "hyperglycemia→xerostomia": {
+    "a": "Moore PA, Guggenheimer J, Etzel KR et al.",
+    "t": "Type 1 diabetes mellitus, xerostomia, and salivary flow rates (406 T1D subjects vs 268 controls: diabetic subjects had reduced salivary flow rates and more frequent dry-mouth symptoms)",
+    "j": "Oral Surg Oral Med Oral Pathol Oral Radiol Endod",
+    "y": 2001,
+    "p": "11552145"
+  },
+  "chronic_inflammation→cartilage_degradation": {
+    "a": "Sokolove J, Lepus CM",
+    "t": "Role of inflammation in the pathogenesis of osteoarthritis: latest findings and interpretations (Pro-inflammatory cytokines upregulate matrix metalloproteinases driving cartilage catabolism in OA)",
+    "j": "Ther Adv Musculoskelet Dis",
+    "y": 2013,
+    "p": "23641259"
+  },
+  "obesity→cartilage_degradation": {
+    "a": "Issa RI, Griffin TM",
+    "t": "Pathobiology of obesity and osteoarthritis: integrating biomechanics and inflammation (Obesity-OA link via both biomechanical loading and adipokine/inflammation-mediated pathways)",
+    "j": "Pathobiol Aging Age Relat Dis",
+    "y": 2012,
+    "p": "22662293"
+  },
+  "ldl_cholesterol→cvd": {
+    "a": "Ference BA, Ginsberg HN, Graham I et al.",
+    "t": "Low-density lipoproteins cause atherosclerotic cardiovascular disease. 1. Evidence from genetic, epidemiologic, and clinical studies. A consensus statement from the European Atherosclerosis Society Consensus Panel (EAS Consensus Panel: LDL-C is causally associated with atherosclerotic CVD; 1 mmol/L higher genetic LDL-C -> 50% higher CHD risk)",
+    "j": "Eur Heart J",
+    "y": 2017,
+    "p": "28444290"
+  },
+  "arterial_stiffness→cvd": {
+    "a": "Sequí-Domínguez I, Cavero-Redondo I, Álvarez-Bueno C et al.",
+    "t": "Accuracy of Pulse Wave Velocity Predicting Cardiovascular and All-Cause Mortality. A Systematic Review and Meta-Analysis (Carotid-femoral pulse wave velocity strongly predicts cardiovascular mortality (DOR 11.23))",
+    "j": "J Clin Med",
+    "y": 2020,
+    "p": "32630671"
+  },
+  "arrhythmia→cvd": {
+    "a": "Wolf PA, Abbott RD, Kannel WB",
+    "t": "Atrial fibrillation as an independent risk factor for stroke: the Framingham Study (Framingham Study: atrial fibrillation is an independent risk factor for stroke (~5-fold excess risk))",
+    "j": "Stroke",
+    "y": 1991,
+    "p": "1866765"
+  },
+  "gut_dysbiosis→ibs": {
+    "a": "Wang L, Alammar N, Singh R et al.",
+    "t": "Gut Microbial Dysbiosis in the Irritable Bowel Syndrome: A Systematic Review and Meta-Analysis of Case-Control Studies (Systematic review/meta-analysis of case-control studies: consistent gut microbiota dysbiosis patterns in IBS patients)",
+    "j": "J Acad Nutr Diet",
+    "y": 2020,
+    "p": "31473156"
+  },
+  "gut_dysbiosis→sibo": {
+    "a": "Banaszak M, Górna I, Woźniak D et al.",
+    "t": "Association between Gut Dysbiosis and the Occurrence of SIBO, LIBO, SIFO and IMO (SIBO characterized as a form of intestinal dysbiosis with disrupted commensal/pathogenic bacterial balance)",
+    "j": "Microorganisms",
+    "y": 2023,
+    "p": "36985147"
+  },
+  "fiber_intake_low→gut_dysbiosis": {
+    "a": "Vinelli V, Biscotti P, Martini D et al.",
+    "t": "Effects of Dietary Fibers on Short-Chain Fatty Acids and Gut Microbiota Composition in Healthy Adults: A Systematic Review (Low fiber intake reduces SCFA-producing bacteria and microbial diversity)",
+    "j": "Nutrients",
+    "y": 2022,
+    "p": "35807739"
+  },
+  "fiber_intake_low→hyperglycemia": {
+    "a": "Silva FM, Kramer CK, de Almeida JC et al.",
+    "t": "Fiber intake and glycemic control in patients with type 2 diabetes mellitus: a systematic review with meta-analysis of randomized controlled trials (Meta-analysis of RCTs: high-fiber diets reduced HbA1c by 0.55% and fasting plasma glucose by 9.97 mg/dL)",
+    "j": "Nutr Rev",
+    "y": 2013,
+    "p": "24180564"
+  },
+  "hyperglycemia→hba1c_elevated": {
+    "a": "Makris K, Spanou L",
+    "t": "Is there a relationship between mean blood glucose and glycated hemoglobin? (Correlation coefficients 0.71-0.86 between mean blood glucose and HbA1c)",
+    "j": "J Diabetes Sci Technol",
+    "y": 2011,
+    "p": "22226280"
+  },
+  "hba1c_elevated→t2d": {
+    "a": "Bonora E, Kiechl S, Mayr A et al.",
+    "t": "High-normal HbA1c is a strong predictor of type 2 diabetes in the general population (High-normal HbA1c (6.00-6.49%) associated with ~12.5-fold increased 15-year risk of developing T2D)",
+    "j": "Diabetes Care",
+    "y": 2011,
+    "p": "21307378"
+  },
+  "bariatric_surgery→obesity": {
+    "a": "Golzarand M, Toolabi K, Farid R",
+    "t": "The bariatric surgery and weight losing: a meta-analysis in the long- and very long-term effects of laparoscopic adjustable gastric banding, laparoscopic Roux-en-Y gastric bypass and laparoscopic sleeve gastrectomy on weight loss in adults (LRYGB achieved 62.58% excess weight loss at >=5 years, sustained at >=10 years)",
+    "j": "Surg Endosc",
+    "y": 2017,
+    "p": "28378086"
+  },
+  "bariatric_surgery→t2d": {
+    "a": "Sheng B, Truong K, Spitler H et al.",
+    "t": "The Long-Term Effects of Bariatric Surgery on Type 2 Diabetes Remission, Microvascular and Macrovascular Complications, and Mortality: a Systematic Review and Meta-Analysis (Bariatric surgery significantly increased diabetes remission (RR 5.90) vs non-surgical treatment)",
+    "j": "Obes Surg",
+    "y": 2017,
+    "p": "28801703"
+  },
+  "hdl_cholesterol_low→cvd": {
+    "a": "Jafri H, Alsheikh-Ali AA, Karas RH",
+    "t": "Meta-analysis: statin therapy does not alter the association between low levels of high-density lipoprotein cholesterol and increased cardiovascular risk (Every 10-mg/dL decrease in HDL-C associated with 7.1-8.3 more myocardial infarctions per 1000 person-years)",
+    "j": "Ann Intern Med",
+    "y": 2010,
+    "p": "21173414"
+  },
+  "sodium_intake_high→gut_dysbiosis": {
+    "a": "Smiljanec K, Lennon SL",
+    "t": "Sodium, hypertension, and the gut: does the gut microbiota go salty? (High-salt diets reduce Bacteroides, increase Prevotella, deplete SCFA-producing/Lactobacillus populations (mostly rodent evidence))",
+    "j": "Am J Physiol Heart Circ Physiol",
+    "y": 2019,
+    "p": "31585045"
+  },
+  "iron_overload→t2d": {
+    "a": "Bao W, Rong Y, Rong S, Liu L",
+    "t": "Dietary iron intake, body iron stores, and the risk of type 2 diabetes: a systematic review and meta-analysis (Meta-analysis: highest heme iron intake associated with 33% increased T2D risk)",
+    "j": "BMC Med",
+    "y": 2012,
+    "p": "23046549"
+  },
+  "triglycerides_elevated→cvd": {
+    "a": "Liu J, Zeng FF, Liu ZM et al.",
+    "t": "Effects of blood triglycerides on cardiovascular and all-cause mortality: a systematic review and meta-analysis of 61 prospective studies (Meta-analysis of 61 studies: per 1-mmol/L triglyceride increase, CVD mortality risk +13%)",
+    "j": "Lipids Health Dis",
+    "y": 2013,
+    "p": "24164719"
+  },
+  "alcohol_intake_high→gut_dysbiosis": {
+    "a": "Chen G, Shi F, Yin W et al.",
+    "t": "Gut microbiota dysbiosis: The potential mechanisms by which alcohol disrupts gut and brain functions (Chronic alcohol use disrupts gut barrier integrity and shifts microbiota composition)",
+    "j": "Front Microbiol",
+    "y": 2022,
+    "p": "35966709"
+  },
+  "zinc_deficiency→gut_dysbiosis": {
+    "a": "Chen X, Jiang Y, Wang Z et al.",
+    "t": "Alteration in Gut Microbiota Associated with Zinc Deficiency in School-Age Children (Zinc deficiency associated with altered microbial diversity and composition in 177 children)",
+    "j": "Nutrients",
+    "y": 2022,
+    "p": "35889856"
+  },
+  "visceral_fat→nlrp3_inflammasome": {
+    "a": "Wu KK, Cheung SW, Cheng KK",
+    "t": "NLRP3 Inflammasome Activation in Adipose Tissues and Its Implications on Metabolic Diseases (NLRP3 activity in visceral adipose tissue positively correlates with obesity and metabolic complications)",
+    "j": "Int J Mol Sci",
+    "y": 2020,
+    "p": "32545355"
+  },
+  "polyphenol_intake_low→chronic_inflammation": {
+    "a": "Dryer-Beers ER, Griffin J, Matthews PM, Frost GS",
+    "t": "Higher Dietary Polyphenol Intake Is Associated With Lower Blood Inflammatory Markers (UK Airwave cohort (n=9008): higher polyphenol intake significantly associated with lower CRP and fibrinogen)",
+    "j": "J Nutr",
+    "y": 2024,
+    "p": "38740187"
+  },
+  "nlrp3_inflammasome→chronic_inflammation": {
+    "a": "Wu KK, Cheung SW, Cheng KK",
+    "t": "NLRP3 Inflammasome Activation in Adipose Tissues and Its Implications on Metabolic Diseases (NLRP3 activation drives IL-1beta/IL-18 production, core drivers of chronic low-grade inflammation)",
+    "j": "Int J Mol Sci",
+    "y": 2020,
+    "p": "32545355"
+  },
+  "nlrp3_inflammasome→insulin_resistance": {
+    "a": "Wu KK, Cheung SW, Cheng KK",
+    "t": "NLRP3 Inflammasome Activation in Adipose Tissues and Its Implications on Metabolic Diseases (IL-1beta induced by NLRP3 activation impairs peripheral insulin sensitivity)",
+    "j": "Int J Mol Sci",
+    "y": 2020,
+    "p": "32545355"
+  },
+  "curcumin→chronic_inflammation": {
+    "a": "Kavyani Z, Najafi K, Naghsh N et al.",
+    "t": "The effects of curcumin supplementation on biomarkers of inflammation, oxidative stress, and endothelial function: A meta-analysis of meta-analyses (Meta-analysis of 21 meta-analyses: curcumin significantly reduced CRP, TNF-alpha, IL-6 (all P<0.001))",
+    "j": "Prostaglandins Other Lipid Mediat",
+    "y": 2024,
+    "p": "38945354"
+  },
+  "corticosteroid→chronic_inflammation": {
+    "a": "Barnes PJ",
+    "t": "Anti-inflammatory actions of glucocorticoids: molecular mechanisms (Glucocorticoids repress pro-inflammatory cytokine gene transcription via GR/NF-kB interactions)",
+    "j": "Clin Sci (Lond)",
+    "y": 1998,
+    "p": "9854452"
+  },
+  "corticosteroid→hyperglycemia": {
+    "a": "Clore JN, Thurby-Hay L",
+    "t": "Glucocorticoid-induced hyperglycemia (Glucocorticoids increase hepatic gluconeogenesis and reduce peripheral insulin sensitivity)",
+    "j": "Endocr Pract",
+    "y": 2009,
+    "p": "19454391"
+  },
+  "corticosteroid→obesity": {
+    "a": "Savas M, Wester VL, Staufenbiel SM et al.",
+    "t": "Systematic Evaluation of Corticosteroid Use in Obese and Non-obese Individuals: A Multi-cohort Study (Recent corticosteroid use nearly twice as prevalent in obese vs non-obese subjects (27.0% vs 11.9-14.8%))",
+    "j": "Int J Med Sci",
+    "y": 2017,
+    "p": "28824292"
+  },
+  "obesity→acanthosis_nigricans": {
+    "a": "Hermanns-Lê T, Scheen A, Piérard GE",
+    "t": "Acanthosis nigricans associated with insulin resistance : pathophysiology and management (Obesity-driven hyperinsulinemia stimulates IGF-1-mediated keratinocyte proliferation causing acanthosis nigricans)",
+    "j": "Am J Clin Dermatol",
+    "y": 2004,
+    "p": "15186199"
+  },
+  "obesity→skin_tags": {
+    "a": "Tripathy T, Singh BSTP, Kar BR",
+    "t": "Association of Skin Tag with Metabolic Syndrome and its Components: A Case-control Study from Eastern India (Case-control study: skin tags significantly associated with obesity, insulin resistance, metabolic syndrome components)",
+    "j": "Indian Dermatol Online J",
+    "y": 2019,
+    "p": "31149572"
+  },
+  "insulin_resistance→sex_hormones": {
+    "a": "Nestler JE",
+    "t": "Sex hormone-binding globulin: a marker for hyperinsulinemia and/or insulin resistance? (Insulin resistance/hyperinsulinemia inversely associated with SHBG, driving free-androgen imbalance)",
+    "j": "J Clin Endocrinol Metab",
+    "y": 1993,
+    "p": "8432767"
+  },
+  "insulin_resistance→acne": {
+    "a": "Kartal D, Yildiz H, Ertas R et al.",
+    "t": "Association between isolated female acne and insulin resistance: a prospective study (Female acne associated with insulin resistance independent of hyperandrogenemia)",
+    "j": "G Ital Dermatol Venereol",
+    "y": 2016,
+    "p": "26373866"
+  },
+  "hyperglycemia→delayed_wound_healing": {
+    "a": "Maksymova OS, German SM, Moskalenko PO et al.",
+    "t": "FEATURES OF SKIN WOUNDS HEALING UNDER CHRONIC HYPERGLYCEMIA AND IMPROVEMENT OF THEIR TREATMENT METHODS (Chronic hyperglycemia disrupts epithelialization, angiogenesis, dermal remodeling, delaying wound healing)",
+    "j": "Wiad Lek",
+    "y": 2021,
+    "p": "34090286"
+  },
+  "insulin_resistance→hirsutism": {
+    "a": "Amiri M, Mahmoudieh L, Sheidaei A et al.",
+    "t": "Insulin resistance and idiopathic hirsutism: A systematic review, meta-analysis, and meta-regression (Meta-analysis: insulin resistance parameters significantly elevated in idiopathic hirsutism vs controls)",
+    "j": "J Cosmet Dermatol",
+    "y": 2022,
+    "p": "35531788"
+  },
+  "chronic_inflammation→hyperpigmentation": {
+    "a": "Lawrence E, Syed HA, Al Aboud KM",
+    "t": "Postinflammatory Hyperpigmentation (Inflammatory cytokines secreted by keratinocytes/fibroblasts upregulate melanogenesis, driving postinflammatory hyperpigmentation)",
+    "j": "",
+    "y": 2026,
+    "p": "32644576"
+  },
+  "neat_reduced→obesity": {
+    "a": "Kotz CM, Levine JA",
+    "t": "Role of nonexercise activity thermogenesis (NEAT) in obesity (Low NEAT associated with, and mechanistically contributes to, obesity susceptibility)",
+    "j": "Minn Med",
+    "y": 2005,
+    "p": "16475414"
+  },
+  "brown_adipose_low→visceral_fat": {
+    "a": "Yoneshiro T, Matsushita M, Sakai J, Saito M",
+    "t": "Brown fat thermogenesis and cold adaptation in humans (Inverse correlation between BAT activity and visceral fat area/BMI)",
+    "j": "J Physiol Anthropol",
+    "y": 2025,
+    "p": "40259336"
+  },
+  "obesity→pyy_impairment": {
+    "a": "Hanusch-Enserer U, Roden M",
+    "t": "News in gut-brain communication: a role of peptide YY (PYY) in human obesity and following bariatric surgery? (Endogenous PYY levels are low in obese subjects, suggesting PYY deficiency contributes to obesity pathogenesis)",
+    "j": "Eur J Clin Invest",
+    "y": 2005,
+    "p": "16008543"
+  },
+  "weight_set_point→obesity": {
+    "a": "Ganipisetti VM, Bollimunta P",
+    "t": "Obesity and Set-Point Theory (Elevated body weight set point drives compensatory mechanisms that defend higher body weight)",
+    "j": "",
+    "y": 2026,
+    "p": "37276312"
+  },
+  "glucagon_dysregulation→hyperglycemia": {
+    "a": "Girard J",
+    "t": "Glucagon, a key factor in the pathophysiology of type 2 diabetes (Hyperglucagonemia contributes to fasting and postprandial hyperglycemia via increased hepatic glucose production)",
+    "j": "Biochimie",
+    "y": 2017,
+    "p": "29024725"
+  },
+  "fgf21_resistance→insulin_resistance": {
+    "a": "So WY, Cheng Q, Xu A et al.",
+    "t": "Loss of fibroblast growth factor 21 action induces insulin resistance, pancreatic islet hyperplasia and dysfunction in mice (Loss of FGF21 signaling causally induces insulin resistance in mouse models)",
+    "j": "Cell Death Dis",
+    "y": 2015,
+    "p": "25811804"
+  },
+  "visceral_fat→low_testosterone": {
+    "a": "Kapoor D, Aldred H, Clark S et al.",
+    "t": "Clinical and biochemical assessment of hypogonadism in men with type 2 diabetes: correlations with bioavailable testosterone and visceral adiposity (Visceral adiposity correlates strongly and independently with reduced bioavailable testosterone in men with T2D)",
+    "j": "Diabetes Care",
+    "y": 2007,
+    "p": "17392552"
+  },
+  "retatrutide→visceral_fat": {
+    "a": "Sanyal AJ, Kaplan LM, Frias JP et al.",
+    "t": "Triple hormone receptor agonist retatrutide for metabolic dysfunction-associated steatotic liver disease: a randomized phase 2a trial (Retatrutide produced dose-dependent visceral adipose tissue reductions of -13.8% to -48.3%)",
+    "j": "Nat Med",
+    "y": 2024,
+    "p": "38858523"
+  },
+  "orforglipron→t2d": {
+    "a": "Rosenstock J, Hsia S, Nevarez Ruiz L et al.",
+    "t": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist, in Early Type 2 Diabetes (ACHIEVE-1 phase 3: orforglipron significantly reduced HbA1c vs placebo in early T2D over 40 weeks)",
+    "j": "N Engl J Med",
+    "y": 2025,
+    "p": "40544435"
+  },
+  "semaglutide→area_postrema_activation": {
+    "a": "Zhang C, Kaye JA, Cai Z et al.",
+    "t": "Area Postrema Cell Types that Mediate Nausea-Associated Behaviors (GLP-1 receptor-expressing area postrema neurons mediate nausea-associated behaviors)",
+    "j": "Neuron",
+    "y": 2021,
+    "p": "33278342"
+  },
+  "tirzepatide→area_postrema_activation": {
+    "a": "Zhang C, Kaye JA, Cai Z et al.",
+    "t": "Area Postrema Cell Types that Mediate Nausea-Associated Behaviors (Shared GLP-1R mechanism; GIP component activates inhibitory neurons partially suppressing nausea signal)",
+    "j": "Neuron",
+    "y": 2021,
+    "p": "33278342"
+  },
+  "semaglutide→gastric_emptying_delayed": {
+    "a": "Hjerpsted JB, Flint A, Brooks A et al.",
+    "t": "Semaglutide improves postprandial glucose and lipid metabolism, and delays first-hour gastric emptying in subjects with obesity (Semaglutide significantly delayed first-hour gastric emptying vs placebo in obese subjects)",
+    "j": "Diabetes Obes Metab",
+    "y": 2018,
+    "p": "28941314"
+  },
+  "tirzepatide→gastric_emptying_delayed": {
+    "a": "Jalleh RJ, Plummer MP, Marathe CS et al.",
+    "t": "Clinical Consequences of Delayed Gastric Emptying With GLP-1 Receptor Agonists and Tirzepatide (Tirzepatide transiently delays gastric emptying similarly to GLP-1RAs, most pronounced after first dose)",
+    "j": "J Clin Endocrinol Metab",
+    "y": 2024,
+    "p": "39418085"
+  },
+  "semaglutide→rapid_weight_loss": {
+    "a": "Wilding JPH, Batterham RL, Calanna S et al.",
+    "t": "Once-Weekly Semaglutide in Adults with Overweight or Obesity (STEP 1: semaglutide 2.4mg produced 14.9% mean weight loss over 68 weeks vs 2.4% placebo)",
+    "j": "N Engl J Med",
+    "y": 2021,
+    "p": "33567185"
+  },
+  "tirzepatide→rapid_weight_loss": {
+    "a": "Jastreboff AM, Aronne LJ, Ahmad NN et al.",
+    "t": "Tirzepatide Once Weekly for the Treatment of Obesity (SURMOUNT-1: tirzepatide produced up to 22.5% weight loss (15mg) over 72 weeks)",
+    "j": "N Engl J Med",
+    "y": 2022,
+    "p": "35658024"
+  },
+  "semaglutide→gallbladder_motility_reduced": {
+    "a": "Safwan M, Bourgleh MS, Alotaibi SA et al.",
+    "t": "Gastrointestinal safety of semaglutide and tirzepatide vs. placebo in obese individuals without diabetes: a systematic review and meta analysis (Semaglutide increased gallbladder-related disorders (cholelithiasis) by over 2.6x vs placebo)",
+    "j": "Ann Saudi Med",
+    "y": 2025,
+    "p": "40189856"
   }
 }
