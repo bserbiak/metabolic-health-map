@@ -3244,8 +3244,8 @@
     "w": 1
   },
   {
-    "s": "metabolic_adaptation",
-    "t": "weight_set_point",
+    "s": "weight_set_point",
+    "t": "metabolic_adaptation",
     "w": 2
   },
   {

@@ -3026,5 +3026,12 @@
     "j": "Lancet Diabetes Endocrinol",
     "y": 2025,
     "p": "40609566"
+  },
+  "weight_set_point→metabolic_adaptation": {
+    "a": "Hall KD, Guo J",
+    "t": "Obesity Energetics: Body Weight Regulation and the Effects of Diet Composition (set-point model of body weight regulation is most commensurate with current data -- weight loss below the defended set point triggers counterbalancing adaptive thermogenesis to resist and reverse the loss, not the other way around)",
+    "j": "Gastroenterology",
+    "y": 2017,
+    "p": "28193517"
   }
 }
