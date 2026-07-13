@@ -238,7 +238,7 @@ function toggleInfoPanel(){
   if(btn){btn.textContent=infoPanelCollapsed?'+':'–';btn.title=infoPanelCollapsed?'Expand':'Collapse';}
 }
 
-let platformTrayCollapsed=false;
+let platformTrayCollapsed=true;
 function togglePlatformTray(){
   platformTrayCollapsed=!platformTrayCollapsed;
   const body=document.getElementById('platform-tray-body');

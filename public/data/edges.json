@@ -288,11 +288,6 @@
   },
   {
     "s": "genetic",
-    "t": "obesity",
-    "w": 2
-  },
-  {
-    "s": "genetic",
     "t": "beta_cell",
     "w": 2
   },
@@ -335,11 +330,6 @@
     "s": "early_life",
     "t": "gut_dysbiosis",
     "w": 1
-  },
-  {
-    "s": "early_life",
-    "t": "obesity",
-    "w": 2
   },
   {
     "s": "insulin_resistance",
@@ -415,11 +405,6 @@
   },
   {
     "s": "leptin_resistance",
-    "t": "obesity",
-    "w": 3
-  },
-  {
-    "s": "leptin_resistance",
     "t": "food_addiction",
     "w": 2
   },
@@ -461,11 +446,6 @@
   {
     "s": "thyroid",
     "t": "fatigue",
-    "w": 2
-  },
-  {
-    "s": "thyroid",
-    "t": "obesity",
     "w": 2
   },
   {
@@ -868,11 +848,6 @@
     "w": 1
   },
   {
-    "s": "epigenetic",
-    "t": "obesity",
-    "w": 1
-  },
-  {
     "s": "immune_dysfunction",
     "t": "cancer",
     "w": 2
@@ -1046,51 +1021,6 @@
   {
     "s": "hyperglycemia",
     "t": "prediabetes",
-    "w": 2
-  },
-  {
-    "s": "obesity",
-    "t": "insulin_resistance",
-    "w": 3
-  },
-  {
-    "s": "obesity",
-    "t": "visceral_fat",
-    "w": 3
-  },
-  {
-    "s": "obesity",
-    "t": "sleep_apnea",
-    "w": 3
-  },
-  {
-    "s": "obesity",
-    "t": "chronic_inflammation",
-    "w": 2
-  },
-  {
-    "s": "obesity",
-    "t": "pain",
-    "w": 2
-  },
-  {
-    "s": "obesity",
-    "t": "depression",
-    "w": 2
-  },
-  {
-    "s": "obesity",
-    "t": "hypertension",
-    "w": 2
-  },
-  {
-    "s": "obesity",
-    "t": "cancer",
-    "w": 2
-  },
-  {
-    "s": "obesity",
-    "t": "mobility_issues",
     "w": 2
   },
   {
@@ -1355,12 +1285,6 @@
   },
   {
     "s": "semaglutide",
-    "t": "obesity",
-    "w": 3,
-    "x": "tx"
-  },
-  {
-    "s": "semaglutide",
     "t": "visceral_fat",
     "w": 3,
     "x": "tx"
@@ -1409,12 +1333,6 @@
   },
   {
     "s": "tirzepatide",
-    "t": "obesity",
-    "w": 3,
-    "x": "tx"
-  },
-  {
-    "s": "tirzepatide",
     "t": "visceral_fat",
     "w": 3,
     "x": "tx"
@@ -1441,12 +1359,6 @@
     "s": "tirzepatide",
     "t": "t2d",
     "w": 3,
-    "x": "tx"
-  },
-  {
-    "s": "liraglutide",
-    "t": "obesity",
-    "w": 2,
     "x": "tx"
   },
   {
@@ -1873,20 +1785,8 @@
   },
   {
     "s": "orlistat",
-    "t": "obesity",
-    "w": 2,
-    "x": "tx"
-  },
-  {
-    "s": "orlistat",
     "t": "diarrhea",
     "w": 2
-  },
-  {
-    "s": "phentermine_topiramate",
-    "t": "obesity",
-    "w": 3,
-    "x": "tx"
   },
   {
     "s": "phentermine_topiramate",
@@ -1898,12 +1798,6 @@
     "s": "phentermine_topiramate",
     "t": "insomnia",
     "w": 1
-  },
-  {
-    "s": "naltrexone_bupropion",
-    "t": "obesity",
-    "w": 2,
-    "x": "tx"
   },
   {
     "s": "naltrexone_bupropion",
@@ -1941,12 +1835,6 @@
   },
   {
     "s": "fiber_supplement",
-    "t": "obesity",
-    "w": 1,
-    "x": "tx"
-  },
-  {
-    "s": "fiber_supplement",
     "t": "bloating",
     "w": 1
   },
@@ -1969,12 +1857,6 @@
   },
   {
     "s": "phentermine",
-    "t": "obesity",
-    "w": 2,
-    "x": "tx"
-  },
-  {
-    "s": "phentermine",
     "t": "food_addiction",
     "w": 1,
     "x": "tx"
@@ -1983,18 +1865,6 @@
     "s": "phentermine",
     "t": "insomnia",
     "w": 1
-  },
-  {
-    "s": "setmelanotide",
-    "t": "obesity",
-    "w": 1,
-    "x": "tx"
-  },
-  {
-    "s": "apple_cider_vinegar",
-    "t": "obesity",
-    "w": 1,
-    "x": "tx"
   },
   {
     "s": "apple_cider_vinegar",
@@ -2276,11 +2146,6 @@
   },
   {
     "s": "chronic_inflammation",
-    "t": "cartilage_degradation",
-    "w": 2
-  },
-  {
-    "s": "obesity",
     "t": "cartilage_degradation",
     "w": 2
   },
@@ -2624,12 +2489,6 @@
     "s": "hba1c_elevated",
     "t": "t2d",
     "w": 2
-  },
-  {
-    "s": "bariatric_surgery",
-    "t": "obesity",
-    "w": 3,
-    "x": "tx"
   },
   {
     "s": "bariatric_surgery",
@@ -3173,11 +3032,6 @@
   },
   {
     "s": "corticosteroid",
-    "t": "obesity",
-    "w": 1
-  },
-  {
-    "s": "corticosteroid",
     "t": "osteoporosis",
     "w": 1
   },
@@ -3197,19 +3051,9 @@
     "w": 2
   },
   {
-    "s": "obesity",
-    "t": "acanthosis_nigricans",
-    "w": 1
-  },
-  {
     "s": "insulin_resistance",
     "t": "skin_tags",
     "w": 2
-  },
-  {
-    "s": "obesity",
-    "t": "skin_tags",
-    "w": 1
   },
   {
     "s": "insulin_resistance",
@@ -3420,19 +3264,9 @@
     "w": 3
   },
   {
-    "s": "neat_reduced",
-    "t": "obesity",
-    "w": 2
-  },
-  {
     "s": "brown_adipose_low",
     "t": "visceral_fat",
     "w": 1
-  },
-  {
-    "s": "obesity",
-    "t": "pyy_impairment",
-    "w": 2
   },
   {
     "s": "bariatric_surgery",
@@ -3466,11 +3300,6 @@
     "w": 2
   },
   {
-    "s": "weight_set_point",
-    "t": "obesity",
-    "w": 3
-  },
-  {
     "s": "brown_adipose_low",
     "t": "metabolic_adaptation",
     "w": 1
@@ -3501,11 +3330,6 @@
     "t": "glucagon_dysregulation",
     "w": 2,
     "x": "tx"
-  },
-  {
-    "s": "obesity",
-    "t": "fgf21_resistance",
-    "w": 2
   },
   {
     "s": "fructose",
@@ -3595,12 +3419,6 @@
   },
   {
     "s": "retatrutide",
-    "t": "obesity",
-    "w": 3,
-    "x": "tx"
-  },
-  {
-    "s": "retatrutide",
     "t": "visceral_fat",
     "w": 2,
     "x": "tx"
@@ -3619,20 +3437,8 @@
   },
   {
     "s": "orforglipron",
-    "t": "obesity",
-    "w": 3,
-    "x": "tx"
-  },
-  {
-    "s": "orforglipron",
     "t": "t2d",
     "w": 1,
-    "x": "tx"
-  },
-  {
-    "s": "cagrilintide_semaglutide",
-    "t": "obesity",
-    "w": 3,
     "x": "tx"
   },
   {
@@ -3780,11 +3586,6 @@
     "w": 3
   },
   {
-    "s": "obesity",
-    "t": "subcutaneous_fat",
-    "w": 3
-  },
-  {
     "s": "subcutaneous_fat",
     "t": "leptin_resistance",
     "w": 2
@@ -3803,5 +3604,205 @@
     "s": "subcutaneous_fat",
     "t": "visceral_fat",
     "w": 2
+  },
+  {
+    "s": "genetic",
+    "t": "subcutaneous_fat",
+    "w": 2
+  },
+  {
+    "s": "early_life",
+    "t": "subcutaneous_fat",
+    "w": 2
+  },
+  {
+    "s": "leptin_resistance",
+    "t": "subcutaneous_fat",
+    "w": 3
+  },
+  {
+    "s": "thyroid",
+    "t": "subcutaneous_fat",
+    "w": 2
+  },
+  {
+    "s": "epigenetic",
+    "t": "subcutaneous_fat",
+    "w": 1
+  },
+  {
+    "s": "neat_reduced",
+    "t": "subcutaneous_fat",
+    "w": 2
+  },
+  {
+    "s": "weight_set_point",
+    "t": "subcutaneous_fat",
+    "w": 3
+  },
+  {
+    "s": "corticosteroid",
+    "t": "visceral_fat",
+    "w": 1
+  },
+  {
+    "s": "semaglutide",
+    "t": "subcutaneous_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "subcutaneous_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "liraglutide",
+    "t": "subcutaneous_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "orlistat",
+    "t": "subcutaneous_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "phentermine_topiramate",
+    "t": "subcutaneous_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "naltrexone_bupropion",
+    "t": "subcutaneous_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "fiber_supplement",
+    "t": "subcutaneous_fat",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "phentermine",
+    "t": "subcutaneous_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "setmelanotide",
+    "t": "subcutaneous_fat",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "apple_cider_vinegar",
+    "t": "subcutaneous_fat",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "bariatric_surgery",
+    "t": "subcutaneous_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "retatrutide",
+    "t": "subcutaneous_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "orforglipron",
+    "t": "subcutaneous_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "cagrilintide_semaglutide",
+    "t": "subcutaneous_fat",
+    "w": 3,
+    "x": "tx"
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "fgf21_resistance",
+    "w": 2
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "mobility_issues",
+    "w": 2
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "pain",
+    "w": 2
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "pyy_impairment",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "hypertension",
+    "w": 2
+  },
+  {
+    "s": "visceral_fat",
+    "t": "cancer",
+    "w": 2
+  },
+  {
+    "s": "subcutaneous_fat",
+    "t": "visible_body_fat",
+    "w": 3
+  },
+  {
+    "s": "visible_body_fat",
+    "t": "depression",
+    "w": 2
+  },
+  {
+    "s": "semaglutide",
+    "t": "visible_body_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "tirzepatide",
+    "t": "visible_body_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "liraglutide",
+    "t": "visible_body_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "orlistat",
+    "t": "visible_body_fat",
+    "w": 1,
+    "x": "tx"
+  },
+  {
+    "s": "bariatric_surgery",
+    "t": "visible_body_fat",
+    "w": 2,
+    "x": "tx"
+  },
+  {
+    "s": "retatrutide",
+    "t": "visible_body_fat",
+    "w": 2,
+    "x": "tx"
   }
 ]

@@ -294,12 +294,6 @@
     "s": 22
   },
   {
-    "i": "obesity",
-    "l": "Obesity (BMI>30)",
-    "c": "SH_BIO",
-    "s": 24
-  },
-  {
     "i": "sleep_apnea",
     "l": "Obstructive\nSleep Apnea",
     "c": "MH_SX",
@@ -1330,5 +1324,11 @@
     "l": "Subcutaneous Adipose\nAccumulation",
     "c": "SH_BIO",
     "s": 22
+  },
+  {
+    "i": "visible_body_fat",
+    "l": "Visible Body Fat",
+    "c": "MH_SX",
+    "s": 19
   }
 ]

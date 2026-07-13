@@ -91,52 +91,11 @@
     "y": 2013,
     "p": "23691095"
   },
-  "phentermine→obesity": {
-    "a": "Lewis KH et al.",
-    "t": "Safety and Effectiveness of Longer-Term Phentermine Use: Clinical Outcomes from an Electronic Health Record Cohort",
-    "j": "Obesity (Silver Spring)",
-    "y": 2019,
-    "p": "30900410"
-  },
-  "setmelanotide→obesity": {
-    "a": "Clément K et al.",
-    "t": "Efficacy and safety of setmelanotide, an MC4R agonist, in individuals with severe obesity due to LEPR or POMC deficiency (narrow monogenic population)",
-    "j": "Lancet Diabetes Endocrinol",
-    "y": 2020,
-    "p": "33137293"
-  },
-  "apple_cider_vinegar→obesity": {
-    "a": "Castagna A et al.",
-    "t": "Effect of Apple Cider Vinegar Intake on Body Composition in Humans with Type 2 Diabetes and/or Overweight: Systematic Review and Meta-Analysis of RCTs (modest effect; a widely-publicized single trial behind ACV's viral claims was later found to have statistically improbable data)",
-    "j": "Nutrients",
-    "y": 2025
-  },
   "apple_cider_vinegar→hyperglycemia": {
     "a": "Castagna A et al.",
     "t": "Effect of Apple Cider Vinegar Intake on Body Composition in Humans with Type 2 Diabetes and/or Overweight: Systematic Review and Meta-Analysis of RCTs",
     "j": "Nutrients",
     "y": 2025
-  },
-  "orlistat→obesity": {
-    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
-    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
-    "j": "Diabetes Metab Syndr Obes",
-    "y": 2023,
-    "p": "37337548"
-  },
-  "phentermine_topiramate→obesity": {
-    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
-    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
-    "j": "Diabetes Metab Syndr Obes",
-    "y": 2023,
-    "p": "37337548"
-  },
-  "naltrexone_bupropion→obesity": {
-    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
-    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
-    "j": "Diabetes Metab Syndr Obes",
-    "y": 2023,
-    "p": "37337548"
   },
   "berberine→insulin_resistance": {
     "a": "Liu D, Zhao H, Zhang Y, Hu J, Xu H",
@@ -151,13 +110,6 @@
     "j": "Front Pharmacol",
     "y": 2025,
     "p": "40740996"
-  },
-  "fiber_supplement→obesity": {
-    "a": "Thompson SV, Hannon BA, An R, Holscher HD",
-    "t": "Effects of isolated soluble fiber supplementation on body weight, glycemia, and insulinemia in adults with overweight and obesity: systematic review and meta-analysis of RCTs (glucomannan, psyllium, and other viscous fibers pooled; considerable between-study heterogeneity)",
-    "j": "Am J Clin Nutr",
-    "y": 2017,
-    "p": "29092878"
   },
   "fiber_supplement→hyperglycemia": {
     "a": "Thompson SV, Hannon BA, An R, Holscher HD",
@@ -375,13 +327,6 @@
     "j": "Addiction",
     "y": 2023,
     "p": "36349900"
-  },
-  "leptin_resistance→obesity": {
-    "a": "Münzberg H, Björnholm M, Bates SH, Myers MG",
-    "t": "Leptin receptor action and mechanisms of leptin resistance",
-    "j": "Cell Mol Life Sci",
-    "y": 2005,
-    "p": "15770417"
   },
   "fructose→hepatic_lipogenesis": {
     "a": "Softic S, Cohen DE, Kahn CR",
@@ -750,20 +695,6 @@
     "y": 2019,
     "p": "31460832"
   },
-  "obesity→insulin_resistance": {
-    "a": "Kahn SE et al.",
-    "t": "Obesity to insulin resistance and T2D",
-    "j": "Nature",
-    "y": 2006,
-    "p": "17167474"
-  },
-  "obesity→depression": {
-    "a": "Luppino FS et al.",
-    "t": "Obesity and depression",
-    "j": "Arch Gen Psychiatry",
-    "y": 2010,
-    "p": "20194822"
-  },
   "hypertension→cvd": {
     "a": "Lewington S et al.",
     "t": "Blood pressure and vascular mortality",
@@ -777,20 +708,6 @@
     "j": "Lancet",
     "y": 2010,
     "p": "20561675"
-  },
-  "semaglutide→obesity": {
-    "a": "Wilding JPH et al.",
-    "t": "Semaglutide in adults with overweight (STEP 1)",
-    "j": "N Engl J Med",
-    "y": 2021,
-    "p": "33567185"
-  },
-  "tirzepatide→obesity": {
-    "a": "Jastreboff AM et al.",
-    "t": "Tirzepatide for obesity (SURMOUNT-1)",
-    "j": "N Engl J Med",
-    "y": 2022,
-    "p": "35658024"
   },
   "metformin→insulin_resistance": {
     "a": "Bailey CJ & Turner RC",
@@ -1023,12 +940,6 @@
     "j": "Clin Pharmacol",
     "y": 2022
   },
-  "obesity→fgf21_resistance": {
-    "a": "Multiple human studies, reviewed in Nutrients 2022",
-    "t": "Elevated serum FGF21 is a consistent hallmark of obesity and metabolic syndrome despite FGF21's normally beneficial metabolic effects, suggesting a state of tissue-level FGF21 resistance analogous to leptin resistance",
-    "j": "Nutrients (secondary analysis)",
-    "y": 2022
-  },
   "fructose→fgf21_resistance": {
     "a": "Dushay J et al.; multiple human fructose-challenge studies",
     "t": "FGF21 is a liver-derived hormone acutely and robustly stimulated by fructose ingestion (up to ~4-fold rise); chronic high dietary sugar intake blunts this response in people with obesity and metabolic syndrome, consistent with acquired FGF21 resistance",
@@ -1047,28 +958,10 @@
     "j": "Mol Psychiatry (commentary) / mixed evidence",
     "y": 2022
   },
-  "retatrutide→obesity": {
-    "a": "Eli Lilly and Company",
-    "t": "Phase 3 TRIUMPH-1 trial (NCT05929066, n=2339): retatrutide, a first-in-class GIP/GLP-1/glucagon triple hormone receptor agonist, produced 28.3% mean weight loss at 80 weeks on the 12 mg dose (vs. 2.2% placebo), with 45.3% of participants losing ≥30% of body weight -- the largest Phase 3 weight-loss signal reported for a GLP-1-class compound to date. Still investigational and not yet FDA-approved as of mid-2026; discontinuation due to adverse events (12-18%) was higher than for Lilly's other obesity candidates",
-    "j": "Company press release / Phase 3 topline data",
-    "y": 2026
-  },
   "retatrutide→pain": {
     "a": "Eli Lilly and Company",
     "t": "Phase 3 TRIUMPH-4 trial in adults with obesity and knee osteoarthritis: retatrutide produced a 75.8% reduction in osteoarthritis pain at 68 weeks, with 12-14% of treated participants becoming completely pain-free versus 4.2% on placebo, alongside weight loss up to 71.2 lbs",
     "j": "Company press release / Phase 3 topline data",
-    "y": 2025
-  },
-  "orforglipron→obesity": {
-    "a": "US Food and Drug Administration; Eli Lilly and Company",
-    "t": "Orforglipron (brand name Foundayo), a non-peptide oral GLP-1 receptor agonist, received FDA approval April 1, 2026 for chronic weight management -- the first oral GLP-1 pill requiring no fasting or water-timing restrictions, delivering 12.4% average weight loss at the highest dose in trials. Because orforglipron is not pharmacologically active in rodents, it did not produce the thyroid C-cell tumors seen with peptide GLP-1 drugs in rodent studies and does not carry that boxed warning",
-    "j": "FDA Prescribing Information / Company announcement",
-    "y": 2026
-  },
-  "cagrilintide_semaglutide→obesity": {
-    "a": "Novo Nordisk; REDEFINE 1 trial investigators",
-    "t": "Phase 3 REDEFINE 1 trial (NCT05567796): once-weekly CagriSema, a fixed-dose combination of the amylin analog cagrilintide and semaglutide, produced 20.4% mean weight loss at 68 weeks (vs. 3.0% placebo), with 60% of participants losing ≥20% of body weight. Still investigational; submitted to FDA for weight management in December 2025 with a decision expected late 2026. A subsequent head-to-head trial (REDEFINE 4) found CagriSema did not meet statistical noninferiority to tirzepatide 15mg, despite substantial weight loss in both arms",
-    "j": "N Engl J Med",
     "y": 2025
   },
   "bimagrumab→muscle_wasting": {
@@ -1186,13 +1079,6 @@
     "y": 2016,
     "p": "27312935"
   },
-  "genetic→obesity": {
-    "a": "Min J, Chiu DT, Wang Y",
-    "t": "Variation in the heritability of body mass index based on diverse twin studies: a systematic review (Systematic review of 32 twin studies; BMI heritability estimates 40-75%+)",
-    "j": "Obes Rev",
-    "y": 2013,
-    "p": "23980914"
-  },
   "early_life→insulin_resistance": {
     "a": "Jimenez V, Sanchez N, Clark ELM et al.",
     "t": "Associations of adverse childhood experiences with stress physiology and insulin resistance in adolescents at risk for adult obesity (Adverse childhood experiences associated with higher BMI, waist circumference, fasting insulin, insulin resistance in at-risk adolescents)",
@@ -1206,13 +1092,6 @@
     "j": "Dev Psychobiol",
     "y": 2021,
     "p": "33249563"
-  },
-  "early_life→obesity": {
-    "a": "Zhou Y, Sun Y, Pan Y et al.",
-    "t": "Association between adverse childhood experiences and obesity, and sex differences: A systematic review and meta-analysis (Meta-analysis of 71 studies: pooled OR for ACE-obesity association 1.42 (95% CI 1.24-1.63))",
-    "j": "J Psychiatr Res",
-    "y": 2024,
-    "p": "39378571"
   },
   "hyperinsulinemia→visceral_fat": {
     "a": "Templeman NM, Skovsø S, Page MM et al.",
@@ -1283,13 +1162,6 @@
     "j": "Clin Sci (Lond)",
     "y": 2001,
     "p": "11724664"
-  },
-  "thyroid→obesity": {
-    "a": "Dharia A, Desai D, Desai K",
-    "t": "Exploring the Link Between Thyroid Disorders and Obesity: Mechanisms, Impacts, and Clinical Implications (Hypothyroidism associated with modest weight gain via reduced basal metabolic rate; relationship is bidirectionally complex)",
-    "j": "Endocr Pract",
-    "y": 2025,
-    "p": "39952472"
   },
   "adiponectin_low→insulin_resistance": {
     "a": "Han SJ, Boyko EJ, Fujimoto WY et al.",
@@ -1452,13 +1324,6 @@
     "y": 2024,
     "p": "36109307"
   },
-  "epigenetic→obesity": {
-    "a": "Ouni M, Schürmann A",
-    "t": "Epigenetic contribution to obesity (DNA methylation and microRNA changes documented in obese human/rodent models)",
-    "j": "Mamm Genome",
-    "y": 2020,
-    "p": "32279091"
-  },
   "ceramide→insulin_resistance": {
     "a": "Chavez JA, Summers SA",
     "t": "A ceramide-centric view of insulin resistance (Ceramide activates PP2A, keeping Akt/PKB dephosphorylated, directly inhibiting insulin signal transduction)",
@@ -1542,55 +1407,6 @@
     "j": "Dermatoendocrinol",
     "y": 2012,
     "p": "23467327"
-  },
-  "obesity→visceral_fat": {
-    "a": "Revelo XS, Luck H, Winer S, Winer DA",
-    "t": "Morphological and inflammatory changes in visceral adipose tissue during obesity (Chronic nutrient excess in obesity drives VAT expansion, adipocyte hypertrophy, hypoxia and inflammation)",
-    "j": "Endocr Pathol",
-    "y": 2014,
-    "p": "24356782"
-  },
-  "obesity→sleep_apnea": {
-    "a": "Esmaeili N, Gell L, Imler T et al.",
-    "t": "The relationship between obesity and obstructive sleep apnea in four community-based cohorts: an individual participant data meta-analysis of 12,860 adults (Large IPD meta-analysis (12,860 adults): obesity is a well-established risk factor for OSA)",
-    "j": "EClinicalMedicine",
-    "y": 2025,
-    "p": "40330547"
-  },
-  "obesity→chronic_inflammation": {
-    "a": "Khanna D, Khanna S, Khanna P et al.",
-    "t": "Obesity: A Chronic Low-Grade Inflammation and Its Markers (Obesity drives elevated TNF-alpha, IL-6, CRP via hypertrophic adipocyte/macrophage crosstalk)",
-    "j": "Cureus",
-    "y": 2022,
-    "p": "35386146"
-  },
-  "obesity→pain": {
-    "a": "Zheng H, Chen C",
-    "t": "Body mass index and risk of knee osteoarthritis: systematic review and meta-analysis of prospective studies (Pooled OR for knee OA in obese vs normal-weight was 2.63 (95% CI 2.28-3.05))",
-    "j": "BMJ Open",
-    "y": 2015,
-    "p": "26656979"
-  },
-  "obesity→hypertension": {
-    "a": "Deng G, Yin L, Liu W et al.",
-    "t": "Associations of anthropometric adiposity indexes with hypertension risk: A systematic review and meta-analysis including PURE-China (BMI, waist circumference, WHR, WHtR all significantly associated with increased hypertension risk)",
-    "j": "Medicine (Baltimore)",
-    "y": 2018,
-    "p": "30508913"
-  },
-  "obesity→cancer": {
-    "a": "Lauby-Secretan B, Scoccianti C, Loomis D et al.",
-    "t": "Body Fatness and Cancer--Viewpoint of the IARC Working Group (IARC review of >1000 studies: convincing evidence excess body fat causes esophageal, pancreatic, colorectal and other cancers)",
-    "j": "N Engl J Med",
-    "y": 2016,
-    "p": "27557308"
-  },
-  "obesity→mobility_issues": {
-    "a": "Vincent HK, Vincent KR, Lamb KM",
-    "t": "Obesity and mobility disability in the older adult (BMI and waist circumference are consistent predictors of onset/worsening mobility disability)",
-    "j": "Obes Rev",
-    "y": 2010,
-    "p": "20059707"
   },
   "hyperglycemia→cvd": {
     "a": "Zhang Y, Hu G, Yuan Z, Chen L",
@@ -1774,13 +1590,6 @@
     "y": 2021,
     "p": "34186022"
   },
-  "liraglutide→obesity": {
-    "a": "Pi-Sunyer X, Astrup A, Fujioka K et al.",
-    "t": "A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management (SCALE Obesity and Prediabetes RCT (n=3731): liraglutide 3.0mg produced -8.4kg vs -2.8kg placebo over 56 weeks)",
-    "j": "N Engl J Med",
-    "y": 2015,
-    "p": "26132939"
-  },
   "liraglutide→insulin_resistance": {
     "a": "Mashayekhi M, Nian H, Mayfield D et al.",
     "t": "Weight Loss-Independent Effect of Liraglutide on Insulin Sensitivity in Individuals With Obesity and Prediabetes (Liraglutide improved HOMA-IR, HOMA2, Matsuda index within 2 weeks, prior to significant weight loss)",
@@ -1858,13 +1667,6 @@
     "y": 2013,
     "p": "23641259"
   },
-  "obesity→cartilage_degradation": {
-    "a": "Issa RI, Griffin TM",
-    "t": "Pathobiology of obesity and osteoarthritis: integrating biomechanics and inflammation (Obesity-OA link via both biomechanical loading and adipokine/inflammation-mediated pathways)",
-    "j": "Pathobiol Aging Age Relat Dis",
-    "y": 2012,
-    "p": "22662293"
-  },
   "ldl_cholesterol→cvd": {
     "a": "Ference BA, Ginsberg HN, Graham I et al.",
     "t": "Low-density lipoproteins cause atherosclerotic cardiovascular disease. 1. Evidence from genetic, epidemiologic, and clinical studies. A consensus statement from the European Atherosclerosis Society Consensus Panel (EAS Consensus Panel: LDL-C is causally associated with atherosclerotic CVD; 1 mmol/L higher genetic LDL-C -> 50% higher CHD risk)",
@@ -1927,13 +1729,6 @@
     "j": "Diabetes Care",
     "y": 2011,
     "p": "21307378"
-  },
-  "bariatric_surgery→obesity": {
-    "a": "Golzarand M, Toolabi K, Farid R",
-    "t": "The bariatric surgery and weight losing: a meta-analysis in the long- and very long-term effects of laparoscopic adjustable gastric banding, laparoscopic Roux-en-Y gastric bypass and laparoscopic sleeve gastrectomy on weight loss in adults (LRYGB achieved 62.58% excess weight loss at >=5 years, sustained at >=10 years)",
-    "j": "Surg Endosc",
-    "y": 2017,
-    "p": "28378086"
   },
   "bariatric_surgery→t2d": {
     "a": "Sheng B, Truong K, Spitler H et al.",
@@ -2033,27 +1828,6 @@
     "y": 2009,
     "p": "19454391"
   },
-  "corticosteroid→obesity": {
-    "a": "Savas M, Wester VL, Staufenbiel SM et al.",
-    "t": "Systematic Evaluation of Corticosteroid Use in Obese and Non-obese Individuals: A Multi-cohort Study (Recent corticosteroid use nearly twice as prevalent in obese vs non-obese subjects (27.0% vs 11.9-14.8%))",
-    "j": "Int J Med Sci",
-    "y": 2017,
-    "p": "28824292"
-  },
-  "obesity→acanthosis_nigricans": {
-    "a": "Hermanns-Lê T, Scheen A, Piérard GE",
-    "t": "Acanthosis nigricans associated with insulin resistance : pathophysiology and management (Obesity-driven hyperinsulinemia stimulates IGF-1-mediated keratinocyte proliferation causing acanthosis nigricans)",
-    "j": "Am J Clin Dermatol",
-    "y": 2004,
-    "p": "15186199"
-  },
-  "obesity→skin_tags": {
-    "a": "Tripathy T, Singh BSTP, Kar BR",
-    "t": "Association of Skin Tag with Metabolic Syndrome and its Components: A Case-control Study from Eastern India (Case-control study: skin tags significantly associated with obesity, insulin resistance, metabolic syndrome components)",
-    "j": "Indian Dermatol Online J",
-    "y": 2019,
-    "p": "31149572"
-  },
   "insulin_resistance→sex_hormones": {
     "a": "Nestler JE",
     "t": "Sex hormone-binding globulin: a marker for hyperinsulinemia and/or insulin resistance? (Insulin resistance/hyperinsulinemia inversely associated with SHBG, driving free-androgen imbalance)",
@@ -2089,33 +1863,12 @@
     "y": 2026,
     "p": "32644576"
   },
-  "neat_reduced→obesity": {
-    "a": "Kotz CM, Levine JA",
-    "t": "Role of nonexercise activity thermogenesis (NEAT) in obesity (Low NEAT associated with, and mechanistically contributes to, obesity susceptibility)",
-    "j": "Minn Med",
-    "y": 2005,
-    "p": "16475414"
-  },
   "brown_adipose_low→visceral_fat": {
     "a": "Yoneshiro T, Matsushita M, Sakai J, Saito M",
     "t": "Brown fat thermogenesis and cold adaptation in humans (Inverse correlation between BAT activity and visceral fat area/BMI)",
     "j": "J Physiol Anthropol",
     "y": 2025,
     "p": "40259336"
-  },
-  "obesity→pyy_impairment": {
-    "a": "Hanusch-Enserer U, Roden M",
-    "t": "News in gut-brain communication: a role of peptide YY (PYY) in human obesity and following bariatric surgery? (Endogenous PYY levels are low in obese subjects, suggesting PYY deficiency contributes to obesity pathogenesis)",
-    "j": "Eur J Clin Invest",
-    "y": 2005,
-    "p": "16008543"
-  },
-  "weight_set_point→obesity": {
-    "a": "Ganipisetti VM, Bollimunta P",
-    "t": "Obesity and Set-Point Theory (Elevated body weight set point drives compensatory mechanisms that defend higher body weight)",
-    "j": "",
-    "y": 2026,
-    "p": "37276312"
   },
   "glucagon_dysregulation→hyperglycemia": {
     "a": "Girard J",
@@ -2999,13 +2752,6 @@
     "y": 2017,
     "p": "28077863"
   },
-  "obesity→subcutaneous_fat": {
-    "a": "Wajchenberg BL",
-    "t": "Subcutaneous and visceral adipose tissue: their relation to the metabolic syndrome (Canonical review: subcutaneous adipose tissue is the predominant body fat depot expanded in obesity, alongside visceral fat)",
-    "j": "Endocr Rev",
-    "y": 2000,
-    "p": "11133069"
-  },
   "subcutaneous_fat→leptin_resistance": {
     "a": "van Harmelen V, Dicker A, Rydén M et al.",
     "t": "Increased lipolysis and decreased leptin production by human omental as compared with subcutaneous preadipocytes (van Harmelen V et al: subcutaneous preadipocytes produce significantly more leptin than omental (visceral) preadipocytes; subcutaneous fat is the dominant depot driving circulating leptin levels)",
@@ -3033,5 +2779,252 @@
     "j": "Biochim Biophys Acta",
     "y": 2010,
     "p": "20056169"
+  },
+  "genetic→subcutaneous_fat": {
+    "a": "Min J, Chiu DT, Wang Y",
+    "t": "Variation in the heritability of body mass index based on diverse twin studies: a systematic review (Systematic review of 32 twin studies; BMI heritability estimates 40-75%+)",
+    "j": "Obes Rev",
+    "y": 2013,
+    "p": "23980914"
+  },
+  "early_life→subcutaneous_fat": {
+    "a": "Zhou Y, Sun Y, Pan Y et al.",
+    "t": "Association between adverse childhood experiences and obesity, and sex differences: A systematic review and meta-analysis (Meta-analysis of 71 studies: pooled OR for ACE-obesity association 1.42 (95% CI 1.24-1.63))",
+    "j": "J Psychiatr Res",
+    "y": 2024,
+    "p": "39378571"
+  },
+  "leptin_resistance→subcutaneous_fat": {
+    "a": "Münzberg H, Björnholm M, Bates SH, Myers MG",
+    "t": "Leptin receptor action and mechanisms of leptin resistance",
+    "j": "Cell Mol Life Sci",
+    "y": 2005,
+    "p": "15770417"
+  },
+  "thyroid→subcutaneous_fat": {
+    "a": "Dharia A, Desai D, Desai K",
+    "t": "Exploring the Link Between Thyroid Disorders and Obesity: Mechanisms, Impacts, and Clinical Implications (Hypothyroidism associated with modest weight gain via reduced basal metabolic rate; relationship is bidirectionally complex)",
+    "j": "Endocr Pract",
+    "y": 2025,
+    "p": "39952472"
+  },
+  "epigenetic→subcutaneous_fat": {
+    "a": "Ouni M, Schürmann A",
+    "t": "Epigenetic contribution to obesity (DNA methylation and microRNA changes documented in obese human/rodent models)",
+    "j": "Mamm Genome",
+    "y": 2020,
+    "p": "32279091"
+  },
+  "neat_reduced→subcutaneous_fat": {
+    "a": "Kotz CM, Levine JA",
+    "t": "Role of nonexercise activity thermogenesis (NEAT) in obesity (Low NEAT associated with, and mechanistically contributes to, obesity susceptibility)",
+    "j": "Minn Med",
+    "y": 2005,
+    "p": "16475414"
+  },
+  "weight_set_point→subcutaneous_fat": {
+    "a": "Ganipisetti VM, Bollimunta P",
+    "t": "Obesity and Set-Point Theory (Elevated body weight set point drives compensatory mechanisms that defend higher body weight)",
+    "j": "",
+    "y": 2026,
+    "p": "37276312"
+  },
+  "semaglutide→subcutaneous_fat": {
+    "a": "Wilding JPH et al.",
+    "t": "Semaglutide in adults with overweight (STEP 1)",
+    "j": "N Engl J Med",
+    "y": 2021,
+    "p": "33567185"
+  },
+  "tirzepatide→subcutaneous_fat": {
+    "a": "Jastreboff AM et al.",
+    "t": "Tirzepatide for obesity (SURMOUNT-1)",
+    "j": "N Engl J Med",
+    "y": 2022,
+    "p": "35658024"
+  },
+  "liraglutide→subcutaneous_fat": {
+    "a": "Pi-Sunyer X, Astrup A, Fujioka K et al.",
+    "t": "A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management (SCALE Obesity and Prediabetes RCT (n=3731): liraglutide 3.0mg produced -8.4kg vs -2.8kg placebo over 56 weeks)",
+    "j": "N Engl J Med",
+    "y": 2015,
+    "p": "26132939"
+  },
+  "orlistat→subcutaneous_fat": {
+    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
+    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
+    "j": "Diabetes Metab Syndr Obes",
+    "y": 2023,
+    "p": "37337548"
+  },
+  "phentermine_topiramate→subcutaneous_fat": {
+    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
+    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
+    "j": "Diabetes Metab Syndr Obes",
+    "y": 2023,
+    "p": "37337548"
+  },
+  "naltrexone_bupropion→subcutaneous_fat": {
+    "a": "Telci Caklili O, Cesur M, Mikhailidis DP, Rizzo M",
+    "t": "Novel Anti-obesity Therapies and their Different Effects and Safety Profiles: A Critical Overview",
+    "j": "Diabetes Metab Syndr Obes",
+    "y": 2023,
+    "p": "37337548"
+  },
+  "fiber_supplement→subcutaneous_fat": {
+    "a": "Thompson SV, Hannon BA, An R, Holscher HD",
+    "t": "Effects of isolated soluble fiber supplementation on body weight, glycemia, and insulinemia in adults with overweight and obesity: systematic review and meta-analysis of RCTs (glucomannan, psyllium, and other viscous fibers pooled; considerable between-study heterogeneity)",
+    "j": "Am J Clin Nutr",
+    "y": 2017,
+    "p": "29092878"
+  },
+  "phentermine→subcutaneous_fat": {
+    "a": "Lewis KH et al.",
+    "t": "Safety and Effectiveness of Longer-Term Phentermine Use: Clinical Outcomes from an Electronic Health Record Cohort",
+    "j": "Obesity (Silver Spring)",
+    "y": 2019,
+    "p": "30900410"
+  },
+  "setmelanotide→subcutaneous_fat": {
+    "a": "Clément K et al.",
+    "t": "Efficacy and safety of setmelanotide, an MC4R agonist, in individuals with severe obesity due to LEPR or POMC deficiency (narrow monogenic population)",
+    "j": "Lancet Diabetes Endocrinol",
+    "y": 2020,
+    "p": "33137293"
+  },
+  "apple_cider_vinegar→subcutaneous_fat": {
+    "a": "Castagna A et al.",
+    "t": "Effect of Apple Cider Vinegar Intake on Body Composition in Humans with Type 2 Diabetes and/or Overweight: Systematic Review and Meta-Analysis of RCTs (modest effect; a widely-publicized single trial behind ACV's viral claims was later found to have statistically improbable data)",
+    "j": "Nutrients",
+    "y": 2025
+  },
+  "bariatric_surgery→subcutaneous_fat": {
+    "a": "Golzarand M, Toolabi K, Farid R",
+    "t": "The bariatric surgery and weight losing: a meta-analysis in the long- and very long-term effects of laparoscopic adjustable gastric banding, laparoscopic Roux-en-Y gastric bypass and laparoscopic sleeve gastrectomy on weight loss in adults (LRYGB achieved 62.58% excess weight loss at >=5 years, sustained at >=10 years)",
+    "j": "Surg Endosc",
+    "y": 2017,
+    "p": "28378086"
+  },
+  "retatrutide→subcutaneous_fat": {
+    "a": "Eli Lilly and Company",
+    "t": "Phase 3 TRIUMPH-1 trial (NCT05929066, n=2339): retatrutide, a first-in-class GIP/GLP-1/glucagon triple hormone receptor agonist, produced 28.3% mean weight loss at 80 weeks on the 12 mg dose (vs. 2.2% placebo), with 45.3% of participants losing ≥30% of body weight -- the largest Phase 3 weight-loss signal reported for a GLP-1-class compound to date. Still investigational and not yet FDA-approved as of mid-2026; discontinuation due to adverse events (12-18%) was higher than for Lilly's other obesity candidates",
+    "j": "Company press release / Phase 3 topline data",
+    "y": 2026
+  },
+  "orforglipron→subcutaneous_fat": {
+    "a": "US Food and Drug Administration; Eli Lilly and Company",
+    "t": "Orforglipron (brand name Foundayo), a non-peptide oral GLP-1 receptor agonist, received FDA approval April 1, 2026 for chronic weight management -- the first oral GLP-1 pill requiring no fasting or water-timing restrictions, delivering 12.4% average weight loss at the highest dose in trials. Because orforglipron is not pharmacologically active in rodents, it did not produce the thyroid C-cell tumors seen with peptide GLP-1 drugs in rodent studies and does not carry that boxed warning",
+    "j": "FDA Prescribing Information / Company announcement",
+    "y": 2026
+  },
+  "cagrilintide_semaglutide→subcutaneous_fat": {
+    "a": "Novo Nordisk; REDEFINE 1 trial investigators",
+    "t": "Phase 3 REDEFINE 1 trial (NCT05567796): once-weekly CagriSema, a fixed-dose combination of the amylin analog cagrilintide and semaglutide, produced 20.4% mean weight loss at 68 weeks (vs. 3.0% placebo), with 60% of participants losing ≥20% of body weight. Still investigational; submitted to FDA for weight management in December 2025 with a decision expected late 2026. A subsequent head-to-head trial (REDEFINE 4) found CagriSema did not meet statistical noninferiority to tirzepatide 15mg, despite substantial weight loss in both arms",
+    "j": "N Engl J Med",
+    "y": 2025
+  },
+  "subcutaneous_fat→pain": {
+    "a": "Zheng H, Chen C",
+    "t": "Body mass index and risk of knee osteoarthritis: systematic review and meta-analysis of prospective studies (Pooled OR for knee OA in obese vs normal-weight was 2.63 (95% CI 2.28-3.05))",
+    "j": "BMJ Open",
+    "y": 2015,
+    "p": "26656979"
+  },
+  "subcutaneous_fat→mobility_issues": {
+    "a": "Vincent HK, Vincent KR, Lamb KM",
+    "t": "Obesity and mobility disability in the older adult (BMI and waist circumference are consistent predictors of onset/worsening mobility disability)",
+    "j": "Obes Rev",
+    "y": 2010,
+    "p": "20059707"
+  },
+  "subcutaneous_fat→pyy_impairment": {
+    "a": "Hanusch-Enserer U, Roden M",
+    "t": "News in gut-brain communication: a role of peptide YY (PYY) in human obesity and following bariatric surgery? (Endogenous PYY levels are low in obese subjects, suggesting PYY deficiency contributes to obesity pathogenesis)",
+    "j": "Eur J Clin Invest",
+    "y": 2005,
+    "p": "16008543"
+  },
+  "subcutaneous_fat→fgf21_resistance": {
+    "a": "Multiple human studies, reviewed in Nutrients 2022",
+    "t": "Elevated serum FGF21 is a consistent hallmark of obesity and metabolic syndrome despite FGF21's normally beneficial metabolic effects, suggesting a state of tissue-level FGF21 resistance analogous to leptin resistance",
+    "j": "Nutrients (secondary analysis)",
+    "y": 2022
+  },
+  "corticosteroid→visceral_fat": {
+    "a": "Ferraù F, Korbonits M",
+    "t": "Metabolic comorbidities in Cushing's syndrome (Ferrau F, Korbonits M: Cushing syndrome/glucocorticoid excess produces fat redistribution resulting in accumulation of central (visceral) adipose tissue)",
+    "j": "Eur J Endocrinol",
+    "y": 2015,
+    "p": "26060052"
+  },
+  "visceral_fat→hypertension": {
+    "a": "Wang G, Qiu L, Wang Z, Liu J",
+    "t": "Association between the Metabolic Score for Visceral Fat (METS-VF) and incident hypertension in middle-aged and older Chinese adults: a nationwide prospective cohort study (Nationwide prospective cohort study: Metabolic Score for Visceral Fat (METS-VF) independently predicted incident hypertension in middle-aged and older adults)",
+    "j": "BMC Public Health",
+    "y": 2026,
+    "p": "41618257"
+  },
+  "visceral_fat→cancer": {
+    "a": "Piovani D, Figlioli G, Nikolopoulos GK et al.",
+    "t": "Global, regional, and national burden of colorectal cancer attributable to central obesity: a population attributable fraction analysis (Population attributable fraction analysis: substantial global burden of colorectal cancer is attributable to central (visceral) obesity)",
+    "j": "BMC Med",
+    "y": 2026,
+    "p": "41963940"
+  },
+  "subcutaneous_fat→visible_body_fat": {
+    "a": "Weinberger NA, Kersting A, Riedel-Heller SG, Luck-Sikorski C",
+    "t": "Body Dissatisfaction in Individuals with Obesity Compared to Normal-Weight Individuals: A Systematic Review and Meta-Analysis (Weinberger NA, Kersting A, Riedel-Heller SG, Luck-Sikorski C: meta-analysis confirms individuals with obesity/excess body fat report significantly greater body dissatisfaction than normal-weight individuals)",
+    "j": "Obes Facts",
+    "y": 2016,
+    "p": "28013298"
+  },
+  "visible_body_fat→depression": {
+    "a": "Moradi M, Mozaffari H, Askari M, Azadbakht L",
+    "t": "Association between overweight/obesity with depression, anxiety, low self-esteem, and body dissatisfaction in children and adolescents: a systematic review and meta-analysis of observational studies (Moradi M, Mozaffari H, Askari M, Azadbakht L: meta-analysis of observational studies links overweight/obesity-driven body dissatisfaction to depression, anxiety, and low self-esteem)",
+    "j": "Crit Rev Food Sci Nutr",
+    "y": 2022,
+    "p": "32981330"
+  },
+  "semaglutide→visible_body_fat": {
+    "a": "Heerspink HJL, Soler M, Beernink JM et al.",
+    "t": "Effects of Semaglutide on Body Composition and GFR: A Prespecified Analysis of the SMART Trial (SMART trial prespecified analysis: semaglutide produced significant reductions in body fat mass (not just weight) on DXA)",
+    "j": "Clin J Am Soc Nephrol",
+    "y": 2026,
+    "p": "42308057"
+  },
+  "tirzepatide→visible_body_fat": {
+    "a": "Look M, Dunn JP, Kushner RF et al.",
+    "t": "Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study of adults with obesity or overweight (SURMOUNT-1 body composition substudy: tirzepatide produced significant DXA-measured fat mass reduction alongside weight loss)",
+    "j": "Diabetes Obes Metab",
+    "y": 2025,
+    "p": "39996356"
+  },
+  "liraglutide→visible_body_fat": {
+    "a": "Sawicka-Gutaj N, Gruszczyński D, Nijakowski K et al.",
+    "t": "GLP-1 agonists and changes in body mass and composition in adults with overweight or obesity with or without type 2 diabetes mellitus: a systematic review and meta-analysis (Systematic review meta-analysis: GLP-1 receptor agonists (including liraglutide) produce measurable reductions in fat mass on body composition analysis)",
+    "j": "Int J Obes (Lond)",
+    "y": 2026,
+    "p": "42034831"
+  },
+  "orlistat→visible_body_fat": {
+    "a": "Sjöström L, Rissanen A, Andersen T et al.",
+    "t": "Randomised placebo-controlled trial of orlistat for weight loss and prevention of weight regain in obese patients. European Multicentre Orlistat Study Group (Sjostrom L et al, European Multicentre Orlistat Study Group: landmark RCT establishing orlistat-induced fat malabsorption produces significant, sustained body fat loss)",
+    "j": "Lancet",
+    "y": 1998,
+    "p": "9683204"
+  },
+  "bariatric_surgery→visible_body_fat": {
+    "a": "Lehmann S, Linder N, Retschlag U et al.",
+    "t": "MRI assessment of changes in adipose tissue parameters after bariatric surgery (MRI assessment confirms bariatric surgery produces substantial, visible reductions in adipose tissue volume)",
+    "j": "PLoS One",
+    "y": 2018,
+    "p": "30388152"
+  },
+  "retatrutide→visible_body_fat": {
+    "a": "Coskun T, Wu Q, Schloot NC et al.",
+    "t": "Effects of retatrutide on body composition in people with type 2 diabetes: a substudy of a phase 2, double-blind, parallel-group, placebo-controlled, randomised trial (Coskun T et al: phase 2 substudy shows retatrutide produces the largest DXA-measured fat mass reductions reported for a GLP-1-class compound to date)",
+    "j": "Lancet Diabetes Endocrinol",
+    "y": 2025,
+    "p": "40609566"
   }
 }

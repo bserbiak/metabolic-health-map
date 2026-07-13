@@ -206,6 +206,8 @@ body.hover-tips-off .tooltip-trigger .tip{display:none !important}
 <div id="legend" style="overflow-y:auto;flex:1"></div>
 </div><div id="degree-legend"></div>
 <div id="controls">
+  <div class="control-group" style="padding:5px 10px">
+    <div id="reset-btn" style="margin-top:4px;padding:4px 0;font-size:9px;text-align:center;cursor:pointer;border-radius:4px;border:1px solid #ced0d9;background:#f4f5f8;color:#74747e;font-family:inherit;letter-spacing:.5px;transition:all .15s;user-select:none" title="Resets all nodes into a 3-column layout (MH left, Shared center, WH right), clears all searches and paths, and re-centers the view.">RESET LAYOUT</div></div>
   <div class="control-group"><div class="control-group-title tooltip-trigger">Map Physics<span class="tip-icon">?</span>
 <div class="tip" style="width:230px">Live-tune the force simulation. Changes apply immediately and gently reheat the layout. Reset Layout above will snap everything back to the default grid regardless of these settings.</div>
 <div id="physics-tray-toggle" title="Expand" onclick="togglePhysicsTray()">+</div></div>
@@ -217,12 +219,10 @@ body.hover-tips-off .tooltip-trigger .tip{display:none !important}
     <div id="physics-reset-btn" onclick="physResetDefaults()">Reset to defaults</div>
     </div>
   </div>
-  <div class="control-group" style="padding:5px 10px">
-    <div id="reset-btn" style="margin-top:4px;padding:4px 0;font-size:9px;text-align:center;cursor:pointer;border-radius:4px;border:1px solid #ced0d9;background:#f4f5f8;color:#74747e;font-family:inherit;letter-spacing:.5px;transition:all .15s;user-select:none" title="Resets all nodes into a 3-column layout (MH left, Shared center, WH right), clears all searches and paths, and re-centers the view.">RESET LAYOUT</div></div>
   <div class="control-group"><div class="control-group-title tooltip-trigger">Priority Platforms<span class="tip-icon">?</span>
 <div class="tip">Kenvue's 4 Opportunity Platforms with their underlying Metabolic Health Functional Needs (per the 07/09 Metabolic Health Catch-Up deck), each expanded one hop through the causal map. Click a platform to highlight its full territory; click a functional need underneath to zoom into that specific area. Bright glowing nodes are curated core; pale dashed-ring nodes are pulled in automatically. White rings mark bridge nodes shared by multiple active selections.</div>
-<div id="platform-tray-toggle" title="Collapse" onclick="togglePlatformTray()">–</div></div>
-    <div id="platform-tray-body">
+<div id="platform-tray-toggle" title="Expand" onclick="togglePlatformTray()">+</div></div>
+    <div id="platform-tray-body" class="collapsed">
     <div class="platform-block">
       <div class="platform-btn platform-main" data-pf="weight_mgmt" style="--pf-color:#EF476F">Taking Control of My Weight Management Journey</div>
       <div class="vertical-grid">
