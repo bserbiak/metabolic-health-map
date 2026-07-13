@@ -152,7 +152,8 @@
       "testosterone_replacement",
       "serotonin_dysregulation",
       "crp_elevated",
-      "myostatin"
+      "myostatin",
+      "thyroid_hormone_replacement"
     ]
   },
   "weight_mgmt__weight": {
@@ -206,10 +207,8 @@
       "hyperinsulinemia",
       "hepatic_lipogenesis",
       "sex_hormones",
-      "skin_sagging",
       "mobility_issues",
       "pain",
-      "visible_body_fat",
       "chronic_stress",
       "cortisol",
       "chronic_inflammation",
@@ -224,10 +223,6 @@
       "cancer",
       "endocrine_disruptors",
       "linoleic_acid",
-      "beta_cell",
-      "dyslipidemia",
-      "sult1a1_activity",
-      "gut_dysbiosis",
       "sleep_disruption",
       "sarcopenia",
       "depression",
@@ -280,9 +275,7 @@
       "insulin_resistance",
       "depression",
       "mood_instability",
-      "hyperglycemia",
-      "beta_cell",
-      "gut_dysbiosis"
+      "hyperglycemia"
     ]
   },
   "weight_mgmt__metabolism": {
@@ -308,21 +301,13 @@
       "sedentary",
       "thyroid_hormone_replacement",
       "nutrient_deficiency",
-      "oxidative_stress",
       "fatigue",
       "insulin_resistance",
-      "brain_fog",
-      "ceramide",
       "endocrine_disruptors",
-      "thinning_hair",
-      "premature_greying",
       "sarcopenia",
-      "bone_density_loss",
       "depression",
       "pain",
-      "mobility_issues",
-      "osteopenia",
-      "igf1"
+      "mobility_issues"
     ]
   },
   "metabolic_fuel": {
@@ -623,7 +608,6 @@
       "mobility_issues",
       "low_testosterone",
       "serotonin_dysregulation",
-      "visible_body_fat",
       "naltrexone_bupropion",
       "blood_sugar_spikes",
       "tooth_loss"
@@ -879,7 +863,8 @@
       "neat_reduced",
       "retatrutide",
       "bimagrumab",
-      "rapid_weight_loss"
+      "rapid_weight_loss",
+      "premature_greying"
     ]
   },
   "recovery_tissue__inflammation": {
@@ -960,31 +945,16 @@
       "periodontitis",
       "oral_dysbiosis",
       "mitochondrial",
-      "iron_overload",
       "hyperglycemia",
-      "sleep_apnea",
       "thinning_hair",
       "retatrutide",
       "arterial_stiffness",
       "heart_failure",
       "ckd_early",
       "cvd",
-      "endocrine_disruptors",
-      "leptin_resistance",
-      "sns_activation",
-      "raas",
       "hypertension",
-      "ed",
-      "pad",
-      "dyslipidemia",
-      "ldl_cholesterol",
-      "homocysteine_elevated",
       "fructose",
-      "retinopathy",
       "skin_elasticity",
-      "delayed_wound_healing",
-      "thyroid",
-      "b12_deficiency",
       "retinol_otc",
       "sex_hormones",
       "subcutaneous_fat",
@@ -1612,7 +1582,6 @@
       "gastric_emptying_delayed",
       "rapid_weight_loss",
       "gallbladder_motility_reduced",
-      "visible_body_fat",
       "pain",
       "crp_elevated"
     ]

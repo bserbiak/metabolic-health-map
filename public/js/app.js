@@ -140,12 +140,6 @@ function tierRank(t){return t==='short'?0:(t==='long'?1:2);}
 function renderPlatformMode(){
   const memberSet=new Set();
   activePF.forEach(pid=>PF[pid].nodes.forEach(nid=>memberSet.add(nid)));
-  // Subplatforms (tier 'long') are the granular groupings the tray exposes under
-  // each top-level priority platform. When any of those are active, the view
-  // shifts from "highlighted node bubbles" to an edge overlay: node fills go
-  // near-transparent so the web of edges reads as a bundle passing through the
-  // node centers, rather than nodes competing visually with the edges.
-  const anySub=[...activePF].some(pid=>PF[pid].tier==='long');
   nodeG.each(function(d){
     if(!nodeVis(d))return;
     const el=d3.select(this);
@@ -157,13 +151,13 @@ function renderPlatformMode(){
       const bestTier=core.map(p=>PF[p].tier).sort((a,b)=>tierRank(a)-tierRank(b))[0];
       const dash=bestTier==='short'?'none':(bestTier==='long'?'3,2':'1,3');
       const isDepr=bestTier==='deprioritized';
-      el.select('.nc').attr('fill-opacity',anySub?.1:(isDepr?.35:.55)).attr('stroke-opacity',isDepr?.7:1).attr('filter',(!anySub&&!isDepr)?'url(#gw)':null).attr('stroke',col);
+      el.select('.nc').attr('fill-opacity',isDepr?.35:.55).attr('stroke-opacity',isDepr?.7:1).attr('filter',isDepr?null:'url(#gw)').attr('stroke',col);
       el.select('.dr').attr('stroke',col).attr('stroke-opacity',isDepr?.55:.85).attr('stroke-width',bridge?3:2.5).attr('stroke-dasharray',dash);
       el.selectAll('text').attr('fill-opacity',isDepr?.7:1);
     }else if(all.length){
       const bridge=all.length>1;
       const col=bridge?'#2a2a30':PF[all[0]].color;
-      el.select('.nc').attr('fill-opacity',anySub?.06:.26).attr('stroke-opacity',.5).attr('filter',null).attr('stroke',col);
+      el.select('.nc').attr('fill-opacity',.26).attr('stroke-opacity',.5).attr('filter',null).attr('stroke',col);
       el.select('.dr').attr('stroke',col).attr('stroke-opacity',.4).attr('stroke-width',1.4).attr('stroke-dasharray','2,3');
       el.selectAll('text').attr('fill-opacity',.55);
     }else{
@@ -181,7 +175,7 @@ function renderPlatformMode(){
     if(!edgeVis(d))return;
     const{s,t}=eid(d);
     const on=memberSet.has(s)&&memberSet.has(t);
-    d3.select(this).attr('stroke-opacity',on?(anySub?.85:.6):.03).attr('stroke',on?valenceColor(d):'#a9aab3').attr('stroke-width',on?Math.max(d.w*(anySub?1.6:1.1),anySub?2.2:1.6):d.w*.65).attr('stroke-dasharray','none').attr('marker-end',d.x==='tx'?'url(#atx)':'url(#ar)').attr('marker-start',msMarker);
+    d3.select(this).attr('stroke-opacity',on?.6:.03).attr('stroke',on?valenceColor(d):'#a9aab3').attr('stroke-width',on?Math.max(d.w*1.1,1.6):d.w*.65).attr('stroke-dasharray','none').attr('marker-end',d.x==='tx'?'url(#atx)':'url(#ar)').attr('marker-start',msMarker);
   });
   rdl(false);
   document.getElementById('info-panel').style.display='none';
