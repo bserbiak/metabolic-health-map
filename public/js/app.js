@@ -374,6 +374,7 @@ function toggleHoverTips(){
   hoverTipsOn=!hoverTipsOn;
   document.getElementById('hover-toggle-btn').classList.toggle('off',!hoverTipsOn);
   document.getElementById('hb-label').textContent='Hover Tooltips: '+(hoverTipsOn?'On':'Off');
+  document.body.classList.toggle('hover-tips-off',!hoverTipsOn);
   hoverTipEl.style.display='none';
   applyHoverBinding();
 }

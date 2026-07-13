@@ -114,6 +114,8 @@ body{background:#eef0f3;color:#26262e;font-family:'JetBrains Mono','SF Mono',mon
 .tip-icon:hover + .tip{display:block}
 .tooltip-trigger .tip-icon{display:inline-block;width:13px;height:13px;border-radius:50%;border:1px solid #c6c7d0;color:#85858f;font-size:10px;text-align:center;line-height:13px;cursor:help;margin-left:6px;flex-shrink:0}
 .tooltip-trigger:hover .tip-icon{border-color:#74747e;color:#5c5c66}
+body.hover-tips-off .tip-icon{display:none}
+body.hover-tips-off .tooltip-trigger .tip{display:none !important}
 #reset-btn:hover{color:#34343d;border-color:#85858f;background:#e2e3ea}
 #path-result{margin-top:6px;display:none;max-height:30vh;overflow-y:auto}
 #path-result::-webkit-scrollbar{width:3px}
